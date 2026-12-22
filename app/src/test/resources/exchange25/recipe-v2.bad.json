@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "type": "recipe",
+  "payload": {
+    "id": "r1",
+    "title": "Mixed oats",
+    "cookedGrams": 0,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "oats",
+        "name": "Oats",
+        "grams": 50,
+        "energyKcal": 190,
+        "proteinG": 6,
+        "fatG": 3,
+        "carbsG": 34
+      },
+      {
+        "id": "water",
+        "name": "Water",
+        "grams": 130,
+        "energyKcal": null
+      }
+    ]
+  }
+}

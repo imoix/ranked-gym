@@ -1,0 +1,149 @@
+--- a/app/src/main/java/dev/rankedgym/Widgets.kt
++++ b/app/src/main/java/dev/rankedgym/Widgets.kt
+@@ -68,80 +68,6 @@
+             Water21Widgets.receive(context,javaClass,intent,goAsync())
+             return
+         }
+-        val result = goAsync()
+-        CoroutineScope(Dispatchers.IO).launch {
+-            try {
+-                val c = context.applicationContext
+-                val prefs = c.prefs()
+-                val db=GymDb.get(c)
+-                val journal=db.journal()
+-                // If app restore was interrupted, finish its durable preferences before any widget write/read.
+-                journal.finishRestore(prefs)
+-                val en = prefs.getBoolean("en", false)
+-                val manager = AppWidgetManager.getInstance(c)
+-                val component = ComponentName(c, this@DashboardWidget.javaClass)
+-                val ids = manager.getAppWidgetIds(component)
+-                if (ids.isEmpty()) return@launch
+-                val today = LocalDate.now()
+-                val day = today.toString()
+-                val view = RemoteViews(c.packageName, R.layout.widget)
+-                val flags = PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
+-                view.setOnClickPendingIntent(
+-                    R.id.widgetroot,
+-                    PendingIntent.getActivity(c, 0, Intent(c, MainActivity::class.java), flags),
+-                )
+-                val target: Int
+-                val n: Int
+-                val label: String
+-                var showProgress=true
+-                view.setViewVisibility(R.id.drink, android.view.View.GONE)
+-                if (this@DashboardWidget is KcalWidget) {
+-                    val projection=db.withTransaction {
+-                        val food=db.foodJournal20()
+-                        val base=dailyFood20(day,food.mealsForDay20(day),journal.readEntriesForDay20(day))
+-                        val totals=base.withSupplementEnergy21(supplementEnergy21(db.supplements21().takenSupplementEvents21(day),day))
+-                        foodWidgetValue20(totals,food.goalForDay20(day),prefs.getInt("kcal",0),en)
+-                    }
+-                    n=projection.progress
+-                    target=projection.max
+-                    label=projection.summary
+-                    showProgress=projection.showProgress
+-                } else {
+-                    target = 3
+-                    val weeks =
+-                        journal
+-                            .sessions()
+-                            .first()
+-                            .filter { it.ended != null && it.deletedAt == null }
+-                            .groupingBy { it.started.day().with(DayOfWeek.MONDAY) }
+-                            .eachCount()
+-                    val monday = today.with(DayOfWeek.MONDAY)
+-                    n = weeks[monday] ?: 0
+-                    var cursor = if (n >= target) monday else monday.minusWeeks(1)
+-                    var count = 0
+-                    while ((weeks[cursor] ?: 0) >= target) {
+-                        count++
+-                        cursor = cursor.minusWeeks(1)
+-                    }
+-                    label =
+-                        if (en) "Weekly streak: $count   ·   $n/3"
+-                        else "Недель подряд: $count   ·   $n/3"
+-                }
+-                view.setTextViewText(R.id.summary, label)
+-                view.setProgressBar(
+-                    R.id.progress,
+-                    target.coerceAtLeast(1),
+-                    n.coerceIn(0,target.coerceAtLeast(1)),
+-                    false,
+-                )
+-                view.setViewVisibility(
+-                    R.id.progress,
+-                    if (target > 0 && showProgress) android.view.View.VISIBLE else android.view.View.GONE,
+-                )
+-                manager.updateAppWidget(ids, view)
+-            } finally {
+-                result.finish()
+-            }
+-        }
++        Widgets23.receive(context,javaClass,goAsync())
+     }
+ }
+--- a/app/src/main/java/dev/rankedgym/Water21Widgets.kt
++++ b/app/src/main/java/dev/rankedgym/Water21Widgets.kt
+@@ -48,7 +48,12 @@
+                         val removed=intent.getIntExtra(AppWidgetManager.EXTRA_APPWIDGET_ID,AppWidgetManager.INVALID_APPWIDGET_ID)
+                         if(removed !in active) commands.forgetButton(removed)
+                     }
++                    widgetWake23(app)
+                     if(active.isEmpty()) return@withLock
++                    if(paintPrivateWidgets23(app,manager,active)) {
++                        active.forEach { commands.forgetButton(it) }
++                        return@withLock
++                    }
+ 
+                     db.journal().finishRestore(app.prefs())
+                     val settings=app.profileStore14().read().settings
+@@ -73,7 +78,10 @@
+                     providers.forEach { (type,ids) ->
+                         val component=ComponentName(app,type)
+                         ids.forEach { id ->
+-                            val compact=type==WaterSmall::class.java
++                            val options=manager.getAppWidgetOptions(id)
++                            val width=options.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH)
++                            val compact=if(width>0) width<(200*app.resources.configuration.fontScale.coerceIn(1f,1.5f)).toInt()
++                                else type==WaterSmall::class.java
+                             val token=commands.buttonToken(id)
+                             val view=RemoteViews(app.packageName,R.layout.widget)
+                             view.setTextViewText(R.id.summary,if(compact) amount else
+@@ -91,7 +99,7 @@
+                                     .putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID,id)
+                                     .setData(Uri.Builder().scheme("rankedgym-water").authority("glass")
+                                         .appendPath(token).build()),flags))
+-                            manager.updateAppWidget(id,view)
++                            if(!paintPrivateWidgets23(app,manager,listOf(id))) manager.updateAppWidget(id,view)
+                         }
+                     }
+                     // Inexact by design: no new permissions. Host's periodic updates also catch up.
+--- a/app/src/main/AndroidManifest.xml
++++ b/app/src/main/AndroidManifest.xml
+@@ -18,6 +18,16 @@
+                 <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                 <action android:name="android.intent.action.TIME_SET"/>
+                 <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
++            </intent-filter>
++        </receiver>
++        <receiver android:name=".Widgets23ClockReceiver" android:exported="false">
++            <intent-filter>
++                <action android:name="android.intent.action.BOOT_COMPLETED"/>
++                <action android:name="android.intent.action.USER_UNLOCKED"/>
++                <action android:name="android.intent.action.DATE_CHANGED"/>
++                <action android:name="android.intent.action.TIME_SET"/>
++                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
++                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+             </intent-filter>
+         </receiver>
+         <receiver android:name=".Water21DateReceiver" android:exported="false">
+--- a/app/src/main/java/dev/rankedgym/Pages.kt
++++ b/app/src/main/java/dev/rankedgym/Pages.kt
+@@ -227,6 +227,7 @@
+     var share by remember { mutableStateOf(false) }
+     var license by remember { mutableStateOf<String?>(null) }
+     Page(tr("Профиль", "Profile")) {
++        Widgets23PrivacyControl()
+         Panel {
+             Txt(
+                 profile.name.orEmpty().ifBlank { tr("Мой профиль", "My profile") },

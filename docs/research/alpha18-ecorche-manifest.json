@@ -1,0 +1,95 @@
+{
+  "manifestVersion": 1,
+  "assetKind": "unmodified-upstream-static-source",
+  "path": "app/src/main/assets/ecorche.glb",
+  "origin": "https://github.com/Charleeh/ecorche/blob/main/model/ecorche.glb",
+  "sha256": "9744d3dffced835961104447d23a781ad469588289ce322d84d000e0d498326c",
+  "bytes": 14314536,
+  "binaryBytes": 13684208,
+  "licence": "CC-BY-SA-4.0",
+  "attributionSource": "https://github.com/Charleeh/ecorche/blob/main/ATTRIBUTION.md",
+  "bundledAttribution": "app/src/main/assets/credits/ATTRIBUTION.md",
+  "bundledLicence": "app/src/main/assets/credits/CC-BY-SA-4.0.txt",
+  "originFrameDocumentation": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "metres"
+  },
+  "rawSnappedUnitMetres": 0.0001,
+  "worldBoundsMetres": {
+    "min": [
+      -0.3239,
+      0.0041,
+      -0.1051
+    ],
+    "max": [
+      0.3239,
+      1.7144,
+      0.1567
+    ]
+  },
+  "nodes": 638,
+  "meshes": 634,
+  "triangles": 984688,
+  "vertices": 486005,
+  "skins": 0,
+  "jointAttributes": 0,
+  "morphTargets": 0,
+  "animationClips": 0,
+  "materialMeshCounts": {
+    "Bone": 272,
+    "Muscle": 362
+  },
+  "layerMeshCounts": {
+    "deep muscles": 159,
+    "skeleton": 272,
+    "superficial muscles": 203
+  },
+  "sideMeshCounts": {
+    "left": 287,
+    "midline": 60,
+    "right": 287
+  },
+  "sourceMeshCounts": {
+    "BodyParts3D": 574,
+    "Z-Anatomy": 60
+  },
+  "muscleRegexCounts": {
+    "ABS": 3,
+    "ADDUCTORS": 12,
+    "BACK": 10,
+    "BICEPS": 4,
+    "BRACHIALIS": 2,
+    "CALVES": 8,
+    "CHEST": 8,
+    "FOREARMS": 34,
+    "GLUTES": 6,
+    "HAMS": 8,
+    "LATS": 4,
+    "LOWER": 16,
+    "NECK": 38,
+    "OBLIQUES": 6,
+    "QUADS": 8,
+    "SERRATUS": 2,
+    "SHINS": 4,
+    "SHOULDERS": 6,
+    "TRAPS": 6,
+    "TRICEPS": 6,
+    "unmapped": 171
+  },
+  "jointLandmarkReferenceMeshesNotJointNodes": [
+    "Left scapula",
+    "Left humerus",
+    "Left radius",
+    "Left ulna",
+    "Left femur",
+    "Left patella",
+    "Left tibia",
+    "Right femur",
+    "Right talus"
+  ],
+  "muscleMap": {
+    "source": "domain/src/main/kotlin/dev/rankedgym/Metrics.kt",
+    "version": "static-mesh-name-regex-v1"
+  }
+}

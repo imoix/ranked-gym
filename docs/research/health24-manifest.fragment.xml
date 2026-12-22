@@ -1,0 +1,22 @@
+<!-- Merge under <manifest>, not an additional app manifest. No internet or background access. -->
+<uses-permission android:name="android.permission.health.READ_SLEEP"/>
+<uses-permission android:name="android.permission.health.READ_HEART_RATE"/>
+<uses-permission android:name="android.permission.health.READ_HEART_RATE_VARIABILITY"/>
+<uses-permission android:name="android.permission.health.READ_STEPS"/>
+<uses-permission android:name="android.permission.health.READ_WEIGHT"/>
+<uses-permission android:name="android.permission.health.READ_BODY_FAT"/>
+<uses-permission android:name="android.permission.health.READ_LEAN_BODY_MASS"/>
+<uses-permission android:name="android.permission.health.WRITE_EXERCISE"/>
+
+<!-- Merge under <application>; target must appear BEFORE alias. -->
+<activity android:name=".HealthPermissionRationale24" android:exported="false" />
+<activity-alias
+    android:name=".HealthPermissionRationaleEntry24"
+    android:targetActivity=".HealthPermissionRationale24"
+    android:exported="true"
+    android:permission="android.permission.START_VIEW_PERMISSION_USAGE">
+    <intent-filter>
+        <action android:name="android.intent.action.VIEW_PERMISSION_USAGE" />
+        <category android:name="android.intent.category.HEALTH_PERMISSIONS" />
+    </intent-filter>
+</activity-alias>

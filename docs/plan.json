@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "days": [
+    {"title":"Push","items":[{"exercise":"Bench press","sets":3,"reps":8}]},
+    {"title":"Pull","items":[{"exercise":"Cable row","sets":3,"reps":10}]},
+    {"title":"Legs","items":[{"exercise":"Leg press","sets":3,"reps":10}]}
+  ]
+}

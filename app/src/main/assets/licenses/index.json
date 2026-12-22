@@ -1,0 +1,4096 @@
+{
+  "format": 1,
+  "runtimeSource": "Beta01 resolved artifact hashes, exact native comparison repeated against local 1.0.0; upstream references refreshed for GitHub preparation.",
+  "sampleName": "Ranked-gym-1.0.0.apk (prior local baseline; not this public artifact)",
+  "sampleSha256": "4e0814809f4ea21167a862f7a02c38ac36daf3ea28aadf81dce9ebde226f79f2",
+  "sampleNotices": [
+    "META-INF/androidx/annotation/annotation/LICENSE.txt · 809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+    "META-INF/androidx/collection/collection-ktx/LICENSE.txt · 809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+    "META-INF/androidx/collection/collection/LICENSE.txt · 809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+    "META-INF/androidx/datastore/datastore-core-okio/LICENSE.txt · 809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+    "META-INF/androidx/datastore/datastore-preferences-external-protobuf/LICENSE.txt · a01b712fbb30f80b86851468b6fa58e80eab68f69f325e88bbc7ddf47cf1b063",
+    "META-INF/androidx/datastore/datastore-preferences-proto/LICENSE.txt · 809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+    "META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt · 809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+    "META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt · 809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+    "META-INF/androidx/room/room-common/LICENSE.txt · 809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+  ],
+  "entries": [
+    {
+      "kind": "ASSET",
+      "id": "assets/archive26/coverage.md",
+      "file": "coverage.md",
+      "bytes": 4828,
+      "sha256": "16a307e58fef19326153e4e1fd3baaff2621915d6683cf973a82e0a345d4e373",
+      "status": "PROJECT_UNVERIFIED",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · Project resource; verify author and terms explicitly before release"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/credits/ATTRIBUTION.md",
+      "file": "ATTRIBUTION.md",
+      "bytes": 4776,
+      "sha256": "a0bc715a3813df286c424d131efbea942935ac52e21ec1cabddead8e8fefac12",
+      "status": "SOURCE_NOTICE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [
+        {
+          "display": "credits/ATTRIBUTION.md",
+          "path": "credits/ATTRIBUTION.md",
+          "sha256": "a0bc715a3813df286c424d131efbea942935ac52e21ec1cabddead8e8fefac12"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · Original packaged notice retained"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/credits/CC-BY-SA-4.0.txt",
+      "file": "CC-BY-SA-4.0.txt",
+      "bytes": 20639,
+      "sha256": "d87563a1bf93ff0e5bda805d0e4e68ab29bf3e1e189b973ecac4b7f740cd05c7",
+      "status": "SOURCE_NOTICE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [
+        {
+          "display": "credits/CC-BY-SA-4.0.txt",
+          "path": "credits/CC-BY-SA-4.0.txt",
+          "sha256": "d87563a1bf93ff0e5bda805d0e4e68ab29bf3e1e189b973ecac4b7f740cd05c7"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · Original packaged notice retained"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/credits/inter-OFL.txt",
+      "file": "inter-OFL.txt",
+      "bytes": 4470,
+      "sha256": "f14f2b95a38f4f20cad4d27f7710593f37534c046641be0348da7c28365f4e39",
+      "status": "SOURCE_NOTICE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [
+        {
+          "display": "credits/inter-OFL.txt",
+          "path": "credits/inter-OFL.txt",
+          "sha256": "f14f2b95a38f4f20cad4d27f7710593f37534c046641be0348da7c28365f4e39"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · Original packaged notice retained"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/credits/manrope-OFL.txt",
+      "file": "manrope-OFL.txt",
+      "bytes": 4480,
+      "sha256": "4b8929f05a122b7abb9059501dc7dc4df86f8c97d5a1769d60d82cf2d2795dde",
+      "status": "SOURCE_NOTICE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [
+        {
+          "display": "credits/manrope-OFL.txt",
+          "path": "credits/manrope-OFL.txt",
+          "sha256": "4b8929f05a122b7abb9059501dc7dc4df86f8c97d5a1769d60d82cf2d2795dde"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · Original packaged notice retained"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/ecorche.glb",
+      "file": "ecorche.glb",
+      "bytes": 14314536,
+      "sha256": "9744d3dffced835961104447d23a781ad469588289ce322d84d000e0d498326c",
+      "status": "SOURCE_NOTICE",
+      "source": "https://github.com/Charleeh/ecorche",
+      "terms": [
+        "CC BY-SA 4.0; upstream credits and terms in attribution"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "credits/ATTRIBUTION.md",
+          "path": "credits/ATTRIBUTION.md",
+          "sha256": "a0bc715a3813df286c424d131efbea942935ac52e21ec1cabddead8e8fefac12"
+        },
+        {
+          "display": "credits/CC-BY-SA-4.0.txt",
+          "path": "credits/CC-BY-SA-4.0.txt",
+          "sha256": "d87563a1bf93ff0e5bda805d0e4e68ab29bf3e1e189b973ecac4b7f740cd05c7"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · Écorché baseline; see credit and upstream changes"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/exchange25/compatibility.md",
+      "file": "compatibility.md",
+      "bytes": 6994,
+      "sha256": "f4e2d412ce37d4cabc16a7446853397f7add2c5138a72a57037634abd2449667",
+      "status": "PROJECT_UNVERIFIED",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · Project resource; verify author and terms explicitly before release"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/exchange25/v1.schema.json",
+      "file": "v1.schema.json",
+      "bytes": 3524,
+      "sha256": "b4e65c49d2ad9b225ab276705aed2383ba188c517afe6dfb65f15c5aaeac7357",
+      "status": "PROJECT_UNVERIFIED",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · Project resource; verify author and terms explicitly before release"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/exchange25/v2.schema.json",
+      "file": "v2.schema.json",
+      "bytes": 15040,
+      "sha256": "0c055e0807f8a635c5187635140b179d8b681835dedba0f669ea74c1ce8a9e28",
+      "status": "PROJECT_UNVERIFIED",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · Project resource; verify author and terms explicitly before release"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/fdc_sr_legacy_2018_04.json",
+      "file": "fdc_sr_legacy_2018_04.json",
+      "bytes": 1117683,
+      "sha256": "f6bd4df295621722ad796024da4ae4fdab2eee09c2b248c2d39837e9f1d7da02",
+      "status": "SOURCE_REFERENCE",
+      "source": "https://fdc.nal.usda.gov/api-guide/#licensing",
+      "terms": [
+        "CC0-1.0 per USDA"
+      ],
+      "parent": "",
+      "notices": [],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · USDA ARS FoodData Central, SR Legacy 2018-04"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/fdc_sr_legacy_2018_04_micro21.tsv",
+      "file": "fdc_sr_legacy_2018_04_micro21.tsv",
+      "bytes": 933503,
+      "sha256": "bbaac0a8b74955ec6ed4b0c4048a9e694f3a2de743e5e453b4d3948e68adaf61",
+      "status": "SOURCE_REFERENCE",
+      "source": "https://fdc.nal.usda.gov/api-guide/#licensing",
+      "terms": [
+        "CC0-1.0 per USDA"
+      ],
+      "parent": "",
+      "notices": [],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · USDA ARS FoodData Central, SR Legacy 2018-04"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/label21/tessdata/LICENSE",
+      "file": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "status": "SOURCE_NOTICE",
+      "source": "https://github.com/tesseract-ocr/tessdata_fast/releases/tag/4.1.0",
+      "terms": [
+        "Apache-2.0"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "label21/tessdata/LICENSE",
+          "path": "label21/tessdata/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · tessdata_fast 4.1.0"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/label21/tessdata/eng.traineddata",
+      "file": "eng.traineddata",
+      "bytes": 4113088,
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+      "status": "SOURCE_NOTICE",
+      "source": "https://github.com/tesseract-ocr/tessdata_fast/releases/tag/4.1.0",
+      "terms": [
+        "Apache-2.0"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "label21/tessdata/LICENSE",
+          "path": "label21/tessdata/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · tessdata_fast 4.1.0"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/label21/tessdata/rus.traineddata",
+      "file": "rus.traineddata",
+      "bytes": 3861738,
+      "sha256": "e16e5e036cce1d9ec2b00063cf8b54472625b9e14d893a169e2b0dedeb4df225",
+      "status": "SOURCE_NOTICE",
+      "source": "https://github.com/tesseract-ocr/tessdata_fast/releases/tag/4.1.0",
+      "terms": [
+        "Apache-2.0"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "label21/tessdata/LICENSE",
+          "path": "label21/tessdata/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · tessdata_fast 4.1.0"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/rig/ATTRIBUTION.md",
+      "file": "ATTRIBUTION.md",
+      "bytes": 1544,
+      "sha256": "d5a92afd83dd7dd9b521475f37e20dfc3493a8f2a7a77f4162c99b74e017bbd3",
+      "status": "SOURCE_NOTICE",
+      "source": "https://github.com/Charleeh/ecorche",
+      "terms": [
+        "CC BY-SA 4.0"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "rig/ATTRIBUTION.md",
+          "path": "rig/ATTRIBUTION.md",
+          "sha256": "d5a92afd83dd7dd9b521475f37e20dfc3493a8f2a7a77f4162c99b74e017bbd3"
+        },
+        {
+          "display": "credits/CC-BY-SA-4.0.txt",
+          "path": "credits/CC-BY-SA-4.0.txt",
+          "sha256": "d87563a1bf93ff0e5bda805d0e4e68ab29bf3e1e189b973ecac4b7f740cd05c7"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · ecorche-ranked-rig-v1; derivative"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/rig/lod18.bin",
+      "file": "lod18.bin",
+      "bytes": 2719800,
+      "sha256": "adb89c14b808e47408bd6eb191b93e91455ac181c54a89fb76ca756023d5d4c5",
+      "status": "SOURCE_NOTICE",
+      "source": "https://github.com/Charleeh/ecorche",
+      "terms": [
+        "CC BY-SA 4.0"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "rig/ATTRIBUTION.md",
+          "path": "rig/ATTRIBUTION.md",
+          "sha256": "d5a92afd83dd7dd9b521475f37e20dfc3493a8f2a7a77f4162c99b74e017bbd3"
+        },
+        {
+          "display": "credits/CC-BY-SA-4.0.txt",
+          "path": "credits/CC-BY-SA-4.0.txt",
+          "sha256": "d87563a1bf93ff0e5bda805d0e4e68ab29bf3e1e189b973ecac4b7f740cd05c7"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · ecorche-ranked-rig-v1; derivative"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/rig/lod18.json",
+      "file": "lod18.json",
+      "bytes": 76866,
+      "sha256": "79db0bdf4e7ebe6440abc9bab94cf481e388e105ba4bcaacf5b648ea8a47cc5e",
+      "status": "SOURCE_NOTICE",
+      "source": "https://github.com/Charleeh/ecorche",
+      "terms": [
+        "CC BY-SA 4.0"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "rig/ATTRIBUTION.md",
+          "path": "rig/ATTRIBUTION.md",
+          "sha256": "d5a92afd83dd7dd9b521475f37e20dfc3493a8f2a7a77f4162c99b74e017bbd3"
+        },
+        {
+          "display": "credits/CC-BY-SA-4.0.txt",
+          "path": "credits/CC-BY-SA-4.0.txt",
+          "sha256": "d87563a1bf93ff0e5bda805d0e4e68ab29bf3e1e189b973ecac4b7f740cd05c7"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · ecorche-ranked-rig-v1; derivative"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/rig/rig18.json",
+      "file": "rig18.json",
+      "bytes": 84215,
+      "sha256": "09789f53f3dc0203b30531d226555f2764eea948587395bc706fcc826f0cb311",
+      "status": "SOURCE_NOTICE",
+      "source": "https://github.com/Charleeh/ecorche",
+      "terms": [
+        "CC BY-SA 4.0"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "rig/ATTRIBUTION.md",
+          "path": "rig/ATTRIBUTION.md",
+          "sha256": "d5a92afd83dd7dd9b521475f37e20dfc3493a8f2a7a77f4162c99b74e017bbd3"
+        },
+        {
+          "display": "credits/CC-BY-SA-4.0.txt",
+          "path": "credits/CC-BY-SA-4.0.txt",
+          "sha256": "d87563a1bf93ff0e5bda805d0e4e68ab29bf3e1e189b973ecac4b7f740cd05c7"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · ecorche-ranked-rig-v1; derivative"
+    },
+    {
+      "kind": "ASSET",
+      "id": "assets/rig/weights.bin",
+      "file": "weights.bin",
+      "bytes": 1944020,
+      "sha256": "adc388e80852928c4d114941bda645dc57a392a383d85e8d3d1962c93b6ffdf3",
+      "status": "SOURCE_NOTICE",
+      "source": "https://github.com/Charleeh/ecorche",
+      "terms": [
+        "CC BY-SA 4.0"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "rig/ATTRIBUTION.md",
+          "path": "rig/ATTRIBUTION.md",
+          "sha256": "d5a92afd83dd7dd9b521475f37e20dfc3493a8f2a7a77f4162c99b74e017bbd3"
+        },
+        {
+          "display": "credits/CC-BY-SA-4.0.txt",
+          "path": "credits/CC-BY-SA-4.0.txt",
+          "sha256": "d87563a1bf93ff0e5bda805d0e4e68ab29bf3e1e189b973ecac4b7f740cd05c7"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · ecorche-ranked-rig-v1; derivative"
+    },
+    {
+      "kind": "ASSET",
+      "id": "res/drawable/panel.xml",
+      "file": "panel.xml",
+      "bytes": 193,
+      "sha256": "bbf86939759db510e0c7a476ad9f0ec75ee5d5477338dd52cf1112f972341ad5",
+      "status": "PROJECT_UNVERIFIED",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [],
+      "details": "SAMPLE_COMPILED_RESOURCE_PATH · Project resource; verify author and terms explicitly before release"
+    },
+    {
+      "kind": "ASSET",
+      "id": "res/drawable/rest_icon.xml",
+      "file": "rest_icon.xml",
+      "bytes": 346,
+      "sha256": "51caf05ada11fcc7eafbbd0d07e308a76427ac592a1a71e8da5000acf3b9f308",
+      "status": "PROJECT_UNVERIFIED",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [],
+      "details": "SAMPLE_COMPILED_RESOURCE_PATH · Project resource; verify author and terms explicitly before release"
+    },
+    {
+      "kind": "ASSET",
+      "id": "res/drawable/rg.xml",
+      "file": "rg.xml",
+      "bytes": 468,
+      "sha256": "09da2e0eda1dc9e79ef4243dfee7c068911dbe7abcef489483373b10a44eb5fc",
+      "status": "PROJECT_UNVERIFIED",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [],
+      "details": "SAMPLE_COMPILED_RESOURCE_PATH · Project resource; verify author and terms explicitly before release"
+    },
+    {
+      "kind": "ASSET",
+      "id": "res/font/inter.ttf",
+      "file": "inter.ttf",
+      "bytes": 876576,
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+      "status": "SOURCE_NOTICE",
+      "source": "https://github.com/rsms/inter",
+      "terms": [
+        "SIL OFL 1.1"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "credits/inter-OFL.txt",
+          "path": "credits/inter-OFL.txt",
+          "sha256": "f14f2b95a38f4f20cad4d27f7710593f37534c046641be0348da7c28365f4e39"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · TTF name ID 5: Version 4.001;git-66647c0bb; exact upstream binary pin not traced"
+    },
+    {
+      "kind": "ASSET",
+      "id": "res/font/manrope.ttf",
+      "file": "manrope.ttf",
+      "bytes": 164700,
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+      "status": "SOURCE_NOTICE",
+      "source": "https://github.com/googlefonts/manrope",
+      "terms": [
+        "SIL OFL 1.1"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "credits/manrope-OFL.txt",
+          "path": "credits/manrope-OFL.txt",
+          "sha256": "4b8929f05a122b7abb9059501dc7dc4df86f8c97d5a1769d60d82cf2d2795dde"
+        }
+      ],
+      "candidates": [],
+      "details": "EXACT_SAMPLE_BYTES · TTF name ID 5: Version 4.505; exact upstream binary pin not traced"
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "file": "libandroidx.graphics.path.so",
+      "bytes": 10096,
+      "sha256": "41e9a793c43a0f4fddb19e33f346bace464f30f888ba7b9eaf96294ea115bfb6",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.graphics:graphics-path:1.0.1 · graphics-path-1.0.1.aar!jni/arm64-v8a/libandroidx.graphics.path.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/arm64-v8a/libdatastore_shared_counter.so",
+      "file": "libdatastore_shared_counter.so",
+      "bytes": 10360,
+      "sha256": "deed4546c8dafad0e68ea2c25e4c0a62ca97343614ae386b7ed2af6abb7fa999",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.datastore:datastore-core-android:1.2.1 · datastore-core.aar!jni/arm64-v8a/libdatastore_shared_counter.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/arm64-v8a/libimage_processing_util_jni.so",
+      "file": "libimage_processing_util_jni.so",
+      "bytes": 32544,
+      "sha256": "f0e4611db0d6b68942d8ba6977519f3dd1cdbffa87b7fc16d8006696ba954af4",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.camera:camera-core:1.5.1 · camera-core-1.5.1.aar!jni/arm64-v8a/libimage_processing_util_jni.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/arm64-v8a/libjnijavacpp.so",
+      "file": "libjnijavacpp.so",
+      "bytes": 503400,
+      "sha256": "8eb59b63a85575692d803be379593a08059d92321b8b3f1f642dc95acebd281f",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [
+        {
+          "display": "javacpp-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        }
+      ],
+      "candidates": [
+        "org.bytedeco:javacpp:1.5.14 · javacpp-1.5.14-android-arm64.jar!lib/arm64-v8a/libjnijavacpp.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/arm64-v8a/libjnileptonica.so",
+      "file": "libjnileptonica.so",
+      "bytes": 4009144,
+      "sha256": "9c185884c84457f4304b56d4df3335d1b6af8f94cf96bc2d8d1171669ad483d6",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [
+        "Upstream Leptonica and codec notices; see 1.5.14 preset build recipe.",
+        "This software is based in part on the work of the Independent JPEG Group."
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [
+        "org.bytedeco:leptonica:1.87.0-1.5.14 · leptonica-1.87.0-1.5.14-android-arm64.jar!lib/arm64-v8a/libjnileptonica.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/arm64-v8a/libjnitesseract.so",
+      "file": "libjnitesseract.so",
+      "bytes": 657720,
+      "sha256": "7acde78f3f96a2cbeb0d07336192b76c879caf43854b1e8f20f5bbcd65b502c0",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [
+        "Tesseract Apache-2.0; wrapper terms and dependent codec notices."
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [
+        "org.bytedeco:tesseract:5.5.3-1.5.14 · tesseract-5.5.3-1.5.14-android-arm64.jar!lib/arm64-v8a/libjnitesseract.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/arm64-v8a/libleptonica.so",
+      "file": "libleptonica.so",
+      "bytes": 5084384,
+      "sha256": "81312282484e6b48251d1f199d7245896703fbae371e82ba7d272492b49c2248",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [
+        "Upstream Leptonica and codec notices; see 1.5.14 preset build recipe.",
+        "This software is based in part on the work of the Independent JPEG Group."
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [
+        "org.bytedeco:leptonica:1.87.0-1.5.14 · leptonica-1.87.0-1.5.14-android-arm64.jar!lib/arm64-v8a/libleptonica.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/arm64-v8a/libsurface_util_jni.so",
+      "file": "libsurface_util_jni.so",
+      "bytes": 4896,
+      "sha256": "6cb2eac3c68e6a82ce2a5ea5aba86749eb8c609914392e125f6cdfbc208992f8",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.camera:camera-core:1.5.1 · camera-core-1.5.1.aar!jni/arm64-v8a/libsurface_util_jni.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/arm64-v8a/libtesseract.so",
+      "file": "libtesseract.so",
+      "bytes": 4213832,
+      "sha256": "51f9b6a1cfd510f4b717a1d55fc83a3a50338d8a0c5764c234e8a26884222b3b",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [
+        "Tesseract Apache-2.0; wrapper terms and dependent codec notices."
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [
+        "org.bytedeco:tesseract:5.5.3-1.5.14 · tesseract-5.5.3-1.5.14-android-arm64.jar!lib/arm64-v8a/libtesseract.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/armeabi-v7a/libandroidx.graphics.path.so",
+      "file": "libandroidx.graphics.path.so",
+      "bytes": 7252,
+      "sha256": "41399eba6fc2a60f6f14642375c1824f3cf25eb8fec7397d753730a3ceda3e2b",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.graphics:graphics-path:1.0.1 · graphics-path-1.0.1.aar!jni/armeabi-v7a/libandroidx.graphics.path.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/armeabi-v7a/libdatastore_shared_counter.so",
+      "file": "libdatastore_shared_counter.so",
+      "bytes": 8432,
+      "sha256": "f51d0b6801896a20be66bd389a024f30be3284b757ac02377833d20e70b9c628",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.datastore:datastore-core-android:1.2.1 · datastore-core.aar!jni/armeabi-v7a/libdatastore_shared_counter.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/armeabi-v7a/libimage_processing_util_jni.so",
+      "file": "libimage_processing_util_jni.so",
+      "bytes": 24448,
+      "sha256": "7467e79ba28f412ce46f24dfae5a0479e0bd20b94d834963d1ac4fdb19e406c1",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.camera:camera-core:1.5.1 · camera-core-1.5.1.aar!jni/armeabi-v7a/libimage_processing_util_jni.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/armeabi-v7a/libsurface_util_jni.so",
+      "file": "libsurface_util_jni.so",
+      "bytes": 3460,
+      "sha256": "ee762c748052666a20c3cffbffb8acef9a405b873d13fb1479cef63fff7aaea0",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.camera:camera-core:1.5.1 · camera-core-1.5.1.aar!jni/armeabi-v7a/libsurface_util_jni.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/x86/libandroidx.graphics.path.so",
+      "file": "libandroidx.graphics.path.so",
+      "bytes": 9284,
+      "sha256": "eb0570b41fd3bff25d8204a967c03bd7550719e768b791f680cc40cbe35f29af",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.graphics:graphics-path:1.0.1 · graphics-path-1.0.1.aar!jni/x86/libandroidx.graphics.path.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/x86/libdatastore_shared_counter.so",
+      "file": "libdatastore_shared_counter.so",
+      "bytes": 7976,
+      "sha256": "c38104bd173ef2e405d32e90ef753725c54aaeca08f2e9a57820df8782f4d790",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.datastore:datastore-core-android:1.2.1 · datastore-core.aar!jni/x86/libdatastore_shared_counter.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/x86/libimage_processing_util_jni.so",
+      "file": "libimage_processing_util_jni.so",
+      "bytes": 41276,
+      "sha256": "c7164d82c027179a1c7448b9805a555769a2c6789709bb8fbc29311e4d0437e3",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.camera:camera-core:1.5.1 · camera-core-1.5.1.aar!jni/x86/libimage_processing_util_jni.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/x86/libsurface_util_jni.so",
+      "file": "libsurface_util_jni.so",
+      "bytes": 3812,
+      "sha256": "516fc48059f0b1064057eaaf0c9916e28610dec07b73839ab345bc9feee9a598",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.camera:camera-core:1.5.1 · camera-core-1.5.1.aar!jni/x86/libsurface_util_jni.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/x86_64/libandroidx.graphics.path.so",
+      "file": "libandroidx.graphics.path.so",
+      "bytes": 10760,
+      "sha256": "4e56c996f13670e70082658de7880c4020eabf4f25e43387f88ed78a713fc9f0",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.graphics:graphics-path:1.0.1 · graphics-path-1.0.1.aar!jni/x86_64/libandroidx.graphics.path.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/x86_64/libdatastore_shared_counter.so",
+      "file": "libdatastore_shared_counter.so",
+      "bytes": 9424,
+      "sha256": "c3973140a0e6144a83e7dd7ee3c4e161f42181591feda254e12c8395d3bbacd0",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.datastore:datastore-core-android:1.2.1 · datastore-core.aar!jni/x86_64/libdatastore_shared_counter.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/x86_64/libimage_processing_util_jni.so",
+      "file": "libimage_processing_util_jni.so",
+      "bytes": 49496,
+      "sha256": "f5d02c9c50c33a45c2125f63f4d6c954aec0e9b1a6ade25074f146ed92264efe",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.camera:camera-core:1.5.1 · camera-core-1.5.1.aar!jni/x86_64/libimage_processing_util_jni.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/x86_64/libjnijavacpp.so",
+      "file": "libjnijavacpp.so",
+      "bytes": 479568,
+      "sha256": "a1f0717bbdafceeaff5cf29e3f415e35aaa67953c3d4ec7d40e7c93c6b23ea94",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [
+        {
+          "display": "javacpp-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        }
+      ],
+      "candidates": [
+        "org.bytedeco:javacpp:1.5.14 · javacpp-1.5.14-android-x86_64.jar!lib/x86_64/libjnijavacpp.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/x86_64/libjnileptonica.so",
+      "file": "libjnileptonica.so",
+      "bytes": 3753984,
+      "sha256": "2b9350bae22b21ebef628704b9bf0eae20f5fe2f52adecf2138a2f0c10ccc625",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [
+        "Upstream Leptonica and codec notices; see 1.5.14 preset build recipe.",
+        "This software is based in part on the work of the Independent JPEG Group."
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [
+        "org.bytedeco:leptonica:1.87.0-1.5.14 · leptonica-1.87.0-1.5.14-android-x86_64.jar!lib/x86_64/libjnileptonica.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/x86_64/libjnitesseract.so",
+      "file": "libjnitesseract.so",
+      "bytes": 612920,
+      "sha256": "7138ff5721ff317cebdd51dc422f6e15b6d2b2080f007f3ed580a45260a83633",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [
+        "Tesseract Apache-2.0; wrapper terms and dependent codec notices."
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [
+        "org.bytedeco:tesseract:5.5.3-1.5.14 · tesseract-5.5.3-1.5.14-android-x86_64.jar!lib/x86_64/libjnitesseract.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/x86_64/libleptonica.so",
+      "file": "libleptonica.so",
+      "bytes": 5889080,
+      "sha256": "c731c351be3741de8cd9faf73681993f306f2315557599d48661743625f9ab36",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [
+        "Upstream Leptonica and codec notices; see 1.5.14 preset build recipe.",
+        "This software is based in part on the work of the Independent JPEG Group."
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [
+        "org.bytedeco:leptonica:1.87.0-1.5.14 · leptonica-1.87.0-1.5.14-android-x86_64.jar!lib/x86_64/libleptonica.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/x86_64/libsurface_util_jni.so",
+      "file": "libsurface_util_jni.so",
+      "bytes": 4912,
+      "sha256": "84d8ca201f2160b2ca3a5bd2886994f7287ee7cd09fe73b081f5b236dda8496d",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [],
+      "parent": "",
+      "notices": [],
+      "candidates": [
+        "androidx.camera:camera-core:1.5.1 · camera-core-1.5.1.aar!jni/x86_64/libsurface_util_jni.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "NATIVE",
+      "id": "lib/x86_64/libtesseract.so",
+      "file": "libtesseract.so",
+      "bytes": 4313432,
+      "sha256": "586d12fe1fae05f05d1e94f0729964e5091b49c1663b1b894b8e6f64653e0218",
+      "status": "NATIVE_EXACT_SAMPLE",
+      "source": "",
+      "terms": [
+        "Tesseract Apache-2.0; wrapper terms and dependent codec notices."
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [
+        "org.bytedeco:tesseract:5.5.3-1.5.14 · tesseract-5.5.3-1.5.14-android-x86_64.jar!lib/x86_64/libtesseract.so"
+      ],
+      "details": "Exact binary also matched the local 1.0.0 baseline; this does not prove complete native notices."
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.activity:activity-compose:1.11.0",
+      "file": "activity-compose-1.11.0.aar",
+      "bytes": 1057910,
+      "sha256": "03d5232a9371338475a3d9e40cabeb072faab16dd01d94b481c1ebf13535c59a",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/activity/activity-compose/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.activity:activity-ktx:1.11.0",
+      "file": "activity-ktx-1.11.0.aar",
+      "bytes": 5744,
+      "sha256": "3663f6811a3c6c0c28f8ba82ba5e9f363f4bc12ee53155794f456d3c5b2acae3",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/activity/activity-ktx/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.activity:activity:1.11.0",
+      "file": "activity-1.11.0.aar",
+      "bytes": 221073,
+      "sha256": "26726186b34f90b0fe55bbf0ebbf640ade99915bc35f4cb0153ddcf751499bd3",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/activity/activity/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.annotation:annotation-experimental:1.5.0",
+      "file": "annotation-experimental-1.5.0.aar",
+      "bytes": 45139,
+      "sha256": "02b0a4256618f85386c92e5cec166dc7f300820888a290227a3c0c65b82cbb36",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/annotation/annotation-experimental/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.annotation:annotation-jvm:1.9.1",
+      "file": "annotation-jvm-1.9.1.jar",
+      "bytes": 60577,
+      "sha256": "1e343917ebf27ba96fe4dc52b1cad7fd32b738fbc6355bb6cd5b3b305d7212d0",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/annotation/annotation/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.appcompat:appcompat-resources:1.1.0",
+      "file": "appcompat-resources-1.1.0.aar",
+      "bytes": 63726,
+      "sha256": "19944d32b46551a17c347e21894b95837fbd7baaafc9e2082794344f222f7361",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.appcompat:appcompat:1.1.0",
+      "file": "appcompat-1.1.0.aar",
+      "bytes": 1068080,
+      "sha256": "8d7299bca44cb3bdf17f5595766acbf459fc81fee223e8686cc6acd3a42ab5c0",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.arch.core:core-common:2.2.0",
+      "file": "core-common-2.2.0.jar",
+      "bytes": 11657,
+      "sha256": "65308a06b1c00ee186cb9e19321383f043b993813f1522c47f4a3e3303bdba41",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.arch.core:core-runtime:2.2.0",
+      "file": "core-runtime-2.2.0.aar",
+      "bytes": 7577,
+      "sha256": "a1be5e0caa2b07623862af6ae21b3ab0718123245184d0e30dea81b53f990a47",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.autofill:autofill:1.0.0",
+      "file": "autofill-1.0.0.aar",
+      "bytes": 4280,
+      "sha256": "c9468f56e05006ea151a426c54957cd0799b8b83a579d2846dd22061f33e5ecd",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.camera.featurecombinationquery:featurecombinationquery:1.5.1",
+      "file": "featurecombinationquery-1.5.1.aar",
+      "bytes": 18525,
+      "sha256": "9cc6cef4a7072d99b9edac3ab07aca863790e391a55096a12896963fed980657",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/camera/featurecombinationquery/featurecombinationquery/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.camera:camera-camera2:1.5.1",
+      "file": "camera-camera2-1.5.1.aar",
+      "bytes": 603810,
+      "sha256": "8e4f0c6bf49747132c0a2815f5a9cad68aef93345b165674c4df2ca6472a8036",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/camera/camera-camera2/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.camera:camera-core:1.5.1",
+      "file": "camera-core-1.5.1.aar",
+      "bytes": 1183390,
+      "sha256": "c6be2ce104005b18d3e777b632d542ffc23549a35e498a294f461b2e2fc03217",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt",
+        "BSD License · https://chromium.googlesource.com/libyuv/libyuv/+/refs/heads/main/README.chromium"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/camera/camera-core/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.camera:camera-lifecycle:1.5.1",
+      "file": "camera-lifecycle-1.5.1.aar",
+      "bytes": 50554,
+      "sha256": "7c2044e21f9cf88816eff2b9cb87a6579bd87387e065898adf4f9c99b1ebc411",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/camera/camera-lifecycle/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.camera:camera-video:1.5.1",
+      "file": "camera-video-1.5.1.aar",
+      "bytes": 455898,
+      "sha256": "4ac4575be927bb7ea09d70994f8346cfc5d5a1d36b90d8fee48c245fa273695b",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/camera/camera-video/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.camera:camera-view:1.5.1",
+      "file": "camera-view-1.5.1.aar",
+      "bytes": 122488,
+      "sha256": "669370798252027233d6e9bde7d5e32f11073aa9bce4355f0621a719edc00fe5",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/camera/camera-view/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.collection:collection-jvm:1.5.0",
+      "file": "collection-jvm-1.5.0.jar",
+      "bytes": 877998,
+      "sha256": "70b35924e4babcdffa37d0e575ee039c56a2d97123342624c48b603233704341",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/collection/collection/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.collection:collection-ktx:1.5.0",
+      "file": "collection-ktx-1.5.0.jar",
+      "bytes": 4799,
+      "sha256": "939b4a8697640e77d83e4e8b4c4a9d18f8130198c5961194af8dd9db9dc7c353",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/collection/collection-ktx/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.animation:animation-android:1.9.4",
+      "file": "animation.aar",
+      "bytes": 1448173,
+      "sha256": "5f73c368c07c0a83f65f9d5c2aa9fb05e8e36819a071c4225d591c016e01869e",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/animation/animation/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.animation:animation-core-android:1.9.4",
+      "file": "animation-core.aar",
+      "bytes": 1341412,
+      "sha256": "28f69959521b86dd47a66d9138f709bf16e51b8479c7e163905fc9f5c8acef66",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/animation/animation-core/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.foundation:foundation-android:1.9.4",
+      "file": "foundation-release.aar",
+      "bytes": 5154108,
+      "sha256": "1b566a1c9f1e741bea937a812b3af628a51fbf0c7151b4587381e2645d6f9729",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/foundation/foundation/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.foundation:foundation-layout-android:1.9.4",
+      "file": "foundation-layout.aar",
+      "bytes": 590372,
+      "sha256": "f4a594f3e9966db6eadea24142acf267c324933958133f2a5955ca6c725ae3c1",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/foundation/foundation-layout/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.material3:material3-android:1.4.0",
+      "file": "material3.aar",
+      "bytes": 5167765,
+      "sha256": "3a37e8b36df3822fe1e6059f0f9fafda8800388860477624ac1b9422c418a36e",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/material3/material3/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.material:material-ripple-android:1.9.4",
+      "file": "material-ripple.aar",
+      "bytes": 96342,
+      "sha256": "175bdfd522b2d2f6f9674f0fc6edea91f764ec35979c471ac0598d940554a648",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/material/material-ripple/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.runtime:runtime-android:1.9.4",
+      "file": "runtime.aar",
+      "bytes": 2456086,
+      "sha256": "caf1bfc6a83ed9e6cc7c8d7cc15f9fd8522955304f4e5d878473541814a23f67",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/runtime/runtime/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.runtime:runtime-annotation-android:1.9.4",
+      "file": "runtime-annotation.aar",
+      "bytes": 9075,
+      "sha256": "a23f74b8aa389e27145544bb4e91a3de1c75e200351211a57965533eb4b41cf0",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/runtime/runtime-annotation/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.runtime:runtime-saveable-android:1.9.4",
+      "file": "runtime-saveable.aar",
+      "bytes": 1032326,
+      "sha256": "da0880a83e8c9f841bfe3d67b03b0eed1e4476499ecd6fae814e8531809c9128",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/runtime/runtime-saveable/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.ui:ui-android:1.9.4",
+      "file": "ui-release.aar",
+      "bytes": 5735706,
+      "sha256": "f49671f5b9174cc9f25206ff23d5234ef0b927ef04b2a847bd361e12c79c9cee",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/ui/ui/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.ui:ui-geometry-android:1.9.4",
+      "file": "ui-geometry.aar",
+      "bytes": 59151,
+      "sha256": "ee3f89f74ef72a9f69608211c1af9124febe7498f0c448a7a1e4734b50564fa4",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/ui/ui-geometry/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.ui:ui-graphics-android:1.9.4",
+      "file": "ui-graphics-release.aar",
+      "bytes": 1675814,
+      "sha256": "9f07bc209a07e8655e66a5aca4668cf700d9ce292f358874f498be305565f4e7",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/ui/ui-graphics/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.ui:ui-text-android:1.9.4",
+      "file": "ui-text.aar",
+      "bytes": 802459,
+      "sha256": "c456cbff1eb863b3fda101330f962268f7df1984f7f9b0f5302ebe6461b055aa",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/ui/ui-text/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.ui:ui-tooling-preview-android:1.9.4",
+      "file": "ui-tooling-preview.aar",
+      "bytes": 21157,
+      "sha256": "8b3ba9329308ff61e0f69554fd7b5462757cf8b1b4a186c1fb9c201b60e78837",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/ui/ui-tooling-preview/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.ui:ui-unit-android:1.9.4",
+      "file": "ui-unit.aar",
+      "bytes": 98886,
+      "sha256": "26e943da2cbaa4b6c9c20c4b12cc390f64dbc66f3991834665f185da31bd33a5",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/ui/ui-unit/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.compose.ui:ui-util-android:1.9.4",
+      "file": "ui-util.aar",
+      "bytes": 22837,
+      "sha256": "50f8fd06f7827c36bbe39b55f26c009633456fd1d520791cd1dbec024733d2c5",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/compose/ui/ui-util/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.concurrent:concurrent-futures-ktx:1.1.0",
+      "file": "concurrent-futures-ktx-1.1.0.jar",
+      "bytes": 5605,
+      "sha256": "1968bf52039e38636aa6f114cd17d7256919d1e8997417716fef9d1da1f24d85",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.concurrent:concurrent-futures:1.1.0",
+      "file": "concurrent-futures-1.1.0.jar",
+      "bytes": 25987,
+      "sha256": "0ce067c514a0d1049d1bebdf709e344ed3266fe9744275682937cdcb13334e9e",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.core:core-ktx:1.15.0",
+      "file": "core-ktx-1.15.0.aar",
+      "bytes": 175963,
+      "sha256": "c72c97ff4a32308bcaf3061eea5ddf33455ce413cee4aa1d5c82440c5759d4bc",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/core/core-ktx/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.core:core-viewtree:1.0.0",
+      "file": "core-viewtree-1.0.0.aar",
+      "bytes": 6980,
+      "sha256": "dc1b678d58ebcf2bfa1587be68ff826694ce3d221251b9ef30d4d4b36297e6de",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/core/core-viewtree/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.core:core:1.15.0",
+      "file": "core-1.15.0.aar",
+      "bytes": 1336135,
+      "sha256": "432b85a1974076e14b487ece4a28c59a84f1b9efc3fc8be72cd7f05d32055e51",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/core/core/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.cursoradapter:cursoradapter:1.0.0",
+      "file": "cursoradapter-1.0.0.aar",
+      "bytes": 10591,
+      "sha256": "a81c8fe78815fa47df5b749deb52727ad11f9397da58b16017f4eb2c11e28564",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.customview:customview-poolingcontainer:1.0.0",
+      "file": "customview-poolingcontainer-1.0.0.aar",
+      "bytes": 6608,
+      "sha256": "3584102fc49bf399c56e3b7be4bfe12000c46112320cd8cf85cc0a8f93f3e752",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.customview:customview:1.0.0",
+      "file": "customview-1.0.0.aar",
+      "bytes": 33238,
+      "sha256": "20e5b8f6526a34595a604f56718da81167c0b40a7a94a57daa355663f2594df2",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.datastore:datastore-android:1.2.1",
+      "file": "datastore.aar",
+      "bytes": 27934,
+      "sha256": "c4cc022986cce743a70ef6d0b6f8904c8fcab48ed3a5ff784202788400e0f679",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/datastore/datastore/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.datastore:datastore-core-android:1.2.1",
+      "file": "datastore-core.aar",
+      "bytes": 210313,
+      "sha256": "435edad7bcb1fbb1a2a46de7be4d6daf299479b3328ebf757ebdfe02810cbdd8",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/datastore/datastore-core/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.datastore:datastore-core-okio-jvm:1.2.1",
+      "file": "datastore-core-okio-jvm-1.2.1.jar",
+      "bytes": 31870,
+      "sha256": "7ade6239a67674834f5724428e772c4176229ed30be253ac7e52082a2907ee05",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/datastore/datastore-core-okio/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.datastore:datastore-preferences-android:1.2.1",
+      "file": "datastore-preferences.aar",
+      "bytes": 18741,
+      "sha256": "de190899336602569b33a31b7fab616a457747a80fc01efc1b0c9f7228d80260",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/datastore/datastore-preferences/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.datastore:datastore-preferences-core-android:1.2.1",
+      "file": "datastore-preferences-core.aar",
+      "bytes": 37489,
+      "sha256": "48c2235e576fb015f861726e79ee9474948e37da31d2c887c16ebeb46817059f",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/datastore/datastore-preferences-core/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.datastore:datastore-preferences-external-protobuf:1.2.1",
+      "file": "datastore-preferences-external-protobuf-1.2.1.jar",
+      "bytes": 1050687,
+      "sha256": "4f09ba7fca2a073a5c5527a9b637582b93e262c2b6a89977c584d28cea838ebc",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "BSD-3-Clause · https://opensource.org/licenses/BSD-3-Clause"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/datastore/datastore-preferences-external-protobuf/LICENSE.txt",
+          "path": "licenses/notices/a01b712fbb30f80b86851468b6fa58e80eab68f69f325e88bbc7ddf47cf1b063.txt",
+          "sha256": "a01b712fbb30f80b86851468b6fa58e80eab68f69f325e88bbc7ddf47cf1b063"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.datastore:datastore-preferences-proto:1.2.1",
+      "file": "datastore-preferences-proto-1.2.1.jar",
+      "bytes": 30364,
+      "sha256": "d9bbd94f78e9a6c93308eed26b8a7ed46b1f128a19c282fe36f96804e9d7c184",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/datastore/datastore-preferences-proto/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.drawerlayout:drawerlayout:1.0.0",
+      "file": "drawerlayout-1.0.0.aar",
+      "bytes": 32470,
+      "sha256": "9402442cdc5a43cf62fb14f8cf98c63342d4d9d9b805c8033c6cf7e802749ac1",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.emoji2:emoji2:1.4.0",
+      "file": "emoji2-1.4.0.aar",
+      "bytes": 143546,
+      "sha256": "433febd3434a45667176c76a64f3f205ca6335a6b544c5b5d57f25a38a375242",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.exifinterface:exifinterface:1.3.2",
+      "file": "exifinterface-1.3.2.aar",
+      "bytes": 60708,
+      "sha256": "8770c180103e0b8c04a07eb4c59153af639b09eca25deae9bdcdaf869d1e5b6b",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.fragment:fragment:1.1.0",
+      "file": "fragment-1.1.0.aar",
+      "bytes": 166608,
+      "sha256": "a14c8b8f2153f128e800fbd266a6beab1c283982a29ec570d2cc05d307d81496",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.graphics:graphics-path:1.0.1",
+      "file": "graphics-path-1.0.1.aar",
+      "bytes": 39380,
+      "sha256": "8ca4032b6d79b351f0b59ad4b580eddbb9423e1652f7c958830687f1eee2ec03",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.interpolator:interpolator:1.0.0",
+      "file": "interpolator-1.0.0.aar",
+      "bytes": 7669,
+      "sha256": "33193135a64fe21fa2c35eec6688f1a76e512606c0fc83dc1b689e37add7732a",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-common-java8:2.9.4",
+      "file": "lifecycle-common-java8-2.9.4.jar",
+      "bytes": 4839,
+      "sha256": "497dd84de9f2fd46324f25f9a3af032d3a23d087e87af515c4b19435f6d6a651",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-common-jvm:2.9.4",
+      "file": "lifecycle-common-jvm-2.9.4.jar",
+      "bytes": 60804,
+      "sha256": "37d89b2101f074ac6c260917dabb185607645ee200aa3018c7c5bde70edcf184",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4",
+      "file": "lifecycle-livedata-core-ktx-2.9.4.aar",
+      "bytes": 5832,
+      "sha256": "f55b7a8d433e9b8163154ccaa42fa2be55c70cd1ede5eeea521a4b4b884dd4fe",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-livedata-core-ktx/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-livedata-core:2.9.4",
+      "file": "lifecycle-livedata-core-2.9.4.aar",
+      "bytes": 34182,
+      "sha256": "ea866f0c379d1f92837994010ab5ac0a5d5499dbab521efc71b3bc2b497d6ba4",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-livedata-core/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-livedata:2.9.4",
+      "file": "lifecycle-livedata-2.9.4.aar",
+      "bytes": 54996,
+      "sha256": "f240c2c94a96d4a5eae5d379c2a8589d426a33b989d83ae9f0e01f69502c0181",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-livedata/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-process:2.9.4",
+      "file": "lifecycle-process-2.9.4.aar",
+      "bytes": 19920,
+      "sha256": "4784b8d083c211e076d9115bfa1737f7e0f62b553e801cf50caa4400e34a95d6",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-process/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-runtime-android:2.9.4",
+      "file": "lifecycle-runtime-release.aar",
+      "bytes": 82853,
+      "sha256": "86f16a1330eb23600ba90d0334b3e1db38d3a30c8b1efcd92ca21aa85afa8173",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-runtime/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4",
+      "file": "lifecycle-runtime-compose-release.aar",
+      "bytes": 1020096,
+      "sha256": "b6803f906a89fd85c77df343dd4aeeb349125ca79e12d55d68d4cf42f42231f6",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-runtime-compose/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4",
+      "file": "lifecycle-runtime-ktx.aar",
+      "bytes": 5765,
+      "sha256": "970199c9ed1ac13d620aa8de7f8abbc28ce80653c3ce328d0ac2f15272b56e1b",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-runtime-ktx/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-service:2.9.4",
+      "file": "lifecycle-service-2.9.4.aar",
+      "bytes": 9886,
+      "sha256": "674155d592d5de18175ef0727442f7827a86cf8fe68d9927ba6a4140b69a5bc9",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-service/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-viewmodel-android:2.9.4",
+      "file": "lifecycle-viewmodel-release.aar",
+      "bytes": 65737,
+      "sha256": "4b236b2e504db5ca5d09334fef05aa8cdc31ee35a433c3aa4d0420efa9613332",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-viewmodel/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4",
+      "file": "lifecycle-viewmodel-compose-release.aar",
+      "bytes": 1000097,
+      "sha256": "f7825a08ca661de84044b6891293084bea8fbcc84aa08d8c13a3c558fc5956c9",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-viewmodel-compose/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4",
+      "file": "lifecycle-viewmodel-ktx-2.9.4.aar",
+      "bytes": 5810,
+      "sha256": "b7d58bb86bb8e2ccc607d1f8570e714810f7cfb3feba37d375ff1646383435a1",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-viewmodel-ktx/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4",
+      "file": "lifecycle-viewmodel-savedstate-release.aar",
+      "bytes": 57514,
+      "sha256": "079441c43fa3ff8ea7a02df3b12eec483c3e57583f832cfaff663750527c1421",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-viewmodel-savedstate/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.lifecycle:lifecycle-viewmodel:2.9.4",
+      "file": "lifecycle-viewmodel-2.9.4.aar",
+      "bytes": 4568,
+      "sha256": "cab404b05d5faed209104a2aef14c0cbb316ab9fabe4a8f037b043e5d2f43435",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/lifecycle/lifecycle-viewmodel/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.loader:loader:1.0.0",
+      "file": "loader-1.0.0.aar",
+      "bytes": 33445,
+      "sha256": "11f735cb3b55c458d470bed9e25254375b518b4b1bad6926783a7026db0f5025",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.profileinstaller:profileinstaller:1.4.0",
+      "file": "profileinstaller-1.4.0.aar",
+      "bytes": 53890,
+      "sha256": "d502141fcce902430f62b674c32aecd0f75262e7ee2cd15c74adb617cd13130a",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/profileinstaller/profileinstaller/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.room:room-common-jvm:2.8.3",
+      "file": "room-common-jvm-2.8.3.jar",
+      "bytes": 62722,
+      "sha256": "dc7b4e1a75a790f29c97afd5516b8bf8002d9b6e83e295bc569b33566f3b1ec0",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/room/room-common/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.room:room-runtime-android:2.8.3",
+      "file": "room-runtime.aar",
+      "bytes": 564197,
+      "sha256": "29872c787765ed31aca27a1d9e96ac039e3121224e30c923b68f7e28e85eb458",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/room/room-runtime/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.savedstate:savedstate-android:1.3.3",
+      "file": "savedstate-release.aar",
+      "bytes": 141149,
+      "sha256": "3d40baf742e6bdc90ada4650502e1d08c55cb5d8c045870d2c7c6d89f237d064",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/savedstate/savedstate/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.savedstate:savedstate-compose-android:1.3.3",
+      "file": "savedstate-compose.aar",
+      "bytes": 16497,
+      "sha256": "ec3c09338a005136697824e8ca52ebb4a51b055258e670d4bd2e1f992e32945e",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/savedstate/savedstate-compose/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.savedstate:savedstate-ktx:1.3.3",
+      "file": "savedstate-ktx-1.3.3.aar",
+      "bytes": 5763,
+      "sha256": "c4df27ba3fef3674da4c5cae64f43ff251f8f9b7507c6597e95a5b7f64860c6c",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/savedstate/savedstate-ktx/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.sqlite:sqlite-android:2.6.1",
+      "file": "sqlite.aar",
+      "bytes": 38190,
+      "sha256": "fdc440f8269801772a09049fdc67c7dd820b69f8d21cf93cf174cdb84b89e2e7",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/sqlite/sqlite/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.sqlite:sqlite-framework-android:2.6.1",
+      "file": "sqlite-framework.aar",
+      "bytes": 60893,
+      "sha256": "13aeef2152196fcda9a64b35a0227386278b228e9bf63374b88ec4c806382f2a",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/sqlite/sqlite-framework/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.startup:startup-runtime:1.1.1",
+      "file": "startup-runtime-1.1.1.aar",
+      "bytes": 19371,
+      "sha256": "e0a6329a371262fe4c450372b70fdaf33b769ef6917094723787cfce896b1dd3",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.tracing:tracing-ktx:1.2.0",
+      "file": "tracing-ktx-1.2.0.aar",
+      "bytes": 6007,
+      "sha256": "c33f9cbd931e6190ca38aa09bf8a7a8a19391d4b0fb7a7605a6b59f2d42580d1",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.tracing:tracing:1.2.0",
+      "file": "tracing-1.2.0.aar",
+      "bytes": 6060,
+      "sha256": "6faa90390d1fdbf0adb9a99bf99de67b94c6c6f35aea9510593a9d17973736a2",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.vectordrawable:vectordrawable-animated:1.1.0",
+      "file": "vectordrawable-animated-1.1.0.aar",
+      "bytes": 34496,
+      "sha256": "76da2c502371d9c38054df5e2b248d00da87809ed058f3363eae87ce5e2403f8",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.vectordrawable:vectordrawable:1.1.0",
+      "file": "vectordrawable-1.1.0.aar",
+      "bytes": 33236,
+      "sha256": "46fd633ac01b49b7fcabc263bf098c5a8b9e9a69774d234edcca04fb02df8e26",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.versionedparcelable:versionedparcelable:1.1.1",
+      "file": "versionedparcelable-1.1.1.aar",
+      "bytes": 31061,
+      "sha256": "57e8d93260d18d5b9007c9eed3c64ad159de90c8609ebfc74a347cbd514535a4",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.viewpager:viewpager:1.0.0",
+      "file": "viewpager-1.0.0.aar",
+      "bytes": 53513,
+      "sha256": "147af4e14a1984010d8f155e5e19d781f03c1d70dfed02a8e0d18428b8fc8682",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "androidx.work:work-runtime:2.11.2",
+      "file": "work-runtime-2.11.2.aar",
+      "bytes": 1915957,
+      "sha256": "7ed55d308f72d274bad72b224d568f70ae82b968de40aea31465688fb5c08d5c",
+      "status": "ARCHIVE_TEXT",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "META-INF/androidx/work/work-runtime/LICENSE.txt",
+          "path": "licenses/notices/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "com.google.auto.value:auto-value-annotations:1.6.3",
+      "file": "auto-value-annotations-1.6.3.jar",
+      "bytes": 5906,
+      "sha256": "0e951fee8c31f60270bc46553a8586001b7b93dbb12aec06373aa99a150392c0",
+      "status": "POM_ONLY",
+      "source": "https://repo.maven.apache.org/maven2/com/google/auto/auto-parent/7/auto-parent-7.pom",
+      "terms": [
+        "Apache-2.0 inherited through auto-value-parent:1.6.3 -> auto-parent:7."
+      ],
+      "parent": "com.google.auto.value:auto-value-parent:1.6.3",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "com.google.guava:listenablefuture:1.0",
+      "file": "listenablefuture-1.0.jar",
+      "bytes": 3149,
+      "sha256": "e4ad7607e5c0477c6f890ef26a49cb8d1bb4dffb650bab4502afee64644e3069",
+      "status": "POM_ONLY",
+      "source": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom",
+      "terms": [
+        "Apache-2.0 inherited through guava-parent:26.0-android."
+      ],
+      "parent": "com.google.guava:guava-parent:26.0-android",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "com.google.zxing:core:3.5.4",
+      "file": "core-3.5.4.jar",
+      "bytes": 610364,
+      "sha256": "71de5d89341b5fcf5dd89da7f44e84d825d0e084cdf3ec77c9abe26b0f0ceb13",
+      "status": "UPSTREAM_TEXT",
+      "source": "https://github.com/zxing/zxing/blob/zxing-3.5.4/LICENSE",
+      "terms": [
+        "Apache-2.0; version-specific upstream license."
+      ],
+      "parent": "com.google.zxing:zxing-parent:3.5.4",
+      "notices": [
+        {
+          "display": "zxing-3.5.4.txt",
+          "path": "licenses/notices/3f62881f0566227a24b12e5a754cc79f39aaa94883038e95c94812e1f50af42f.txt",
+          "sha256": "3f62881f0566227a24b12e5a754cc79f39aaa94883038e95c94812e1f50af42f"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "com.squareup.okio:okio-jvm:3.9.1",
+      "file": "okio-jvm-3.9.1.jar",
+      "bytes": 372276,
+      "sha256": "fe6fe91378f9bfa7b08c3864828ce418005cf28acca12e8847eb65c565c37500",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.bytedeco:javacpp:1.5.14",
+      "file": "javacpp-1.5.14-android-arm64.jar",
+      "bytes": 153248,
+      "sha256": "c8912bf0f29c09a89ee09d5c4c3da5bee64fe0a73fd3ea59be4c56684b2b720a",
+      "status": "UPSTREAM_PARTIAL",
+      "source": "https://github.com/bytedeco/javacpp",
+      "terms": [
+        "Apache License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0",
+        "GNU General Public License (GPL) version 2, or any later version · http://www.gnu.org/licenses/",
+        "GPLv2 with Classpath exception · http://www.gnu.org/software/classpath/license.html"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "javacpp-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        }
+      ],
+      "candidates": [],
+      "details": "Version-specific source licenses and Android build recipe reviewed; exact linked components and every embedded copyright are not independently established."
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.bytedeco:javacpp:1.5.14",
+      "file": "javacpp-1.5.14-android-x86_64.jar",
+      "bytes": 156479,
+      "sha256": "22e4e6d9a7abdb4fb77b663bd700ef5fa429289e0f8bba946872a06303c7ba95",
+      "status": "UPSTREAM_PARTIAL",
+      "source": "https://github.com/bytedeco/javacpp",
+      "terms": [
+        "Apache License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0",
+        "GNU General Public License (GPL) version 2, or any later version · http://www.gnu.org/licenses/",
+        "GPLv2 with Classpath exception · http://www.gnu.org/software/classpath/license.html"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "javacpp-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        }
+      ],
+      "candidates": [],
+      "details": "Version-specific source licenses and Android build recipe reviewed; exact linked components and every embedded copyright are not independently established."
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.bytedeco:javacpp:1.5.14",
+      "file": "javacpp-1.5.14.jar",
+      "bytes": 543106,
+      "sha256": "cb95a82ce1c337690436017eb8886597de71c1463dc16a3570f6a96b7c98a82b",
+      "status": "UPSTREAM_PARTIAL",
+      "source": "https://github.com/bytedeco/javacpp",
+      "terms": [
+        "Apache License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0",
+        "GNU General Public License (GPL) version 2, or any later version · http://www.gnu.org/licenses/",
+        "GPLv2 with Classpath exception · http://www.gnu.org/software/classpath/license.html"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "javacpp-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        }
+      ],
+      "candidates": [],
+      "details": "Version-specific source licenses and Android build recipe reviewed; exact linked components and every embedded copyright are not independently established."
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.bytedeco:leptonica:1.87.0-1.5.14",
+      "file": "leptonica-1.87.0-1.5.14-android-arm64.jar",
+      "bytes": 3507740,
+      "sha256": "c3daf12b7bd75371f69473cc9bdba2fd2649ea7d91c706079f9a206268d0231f",
+      "status": "UPSTREAM_PARTIAL",
+      "source": "https://github.com/bytedeco/javacpp-presets/blob/1.5.14/leptonica/cppbuild.sh",
+      "terms": [
+        "Version-specific Leptonica and JavaCPP preset licenses; codec notices from Android build recipe.",
+        "This software is based in part on the work of the Independent JPEG Group."
+      ],
+      "parent": "org.bytedeco:javacpp-presets:1.5.14",
+      "notices": [
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [],
+      "details": "Version-specific source licenses and Android build recipe reviewed; exact linked components and every embedded copyright are not independently established."
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.bytedeco:leptonica:1.87.0-1.5.14",
+      "file": "leptonica-1.87.0-1.5.14-android-x86_64.jar",
+      "bytes": 3850560,
+      "sha256": "e0e26667388e2fe01ead4b1637b5cd5b49d03d731828ffaf373929ef43fc031a",
+      "status": "UPSTREAM_PARTIAL",
+      "source": "https://github.com/bytedeco/javacpp-presets/blob/1.5.14/leptonica/cppbuild.sh",
+      "terms": [
+        "Version-specific Leptonica and JavaCPP preset licenses; codec notices from Android build recipe.",
+        "This software is based in part on the work of the Independent JPEG Group."
+      ],
+      "parent": "org.bytedeco:javacpp-presets:1.5.14",
+      "notices": [
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [],
+      "details": "Version-specific source licenses and Android build recipe reviewed; exact linked components and every embedded copyright are not independently established."
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.bytedeco:leptonica:1.87.0-1.5.14",
+      "file": "leptonica-1.87.0-1.5.14.jar",
+      "bytes": 194168,
+      "sha256": "be234a9d263f520727ea51ce944c963aef05d560bf2098b11aaa36b8df9ca175",
+      "status": "UPSTREAM_PARTIAL",
+      "source": "https://github.com/bytedeco/javacpp-presets/blob/1.5.14/leptonica/cppbuild.sh",
+      "terms": [
+        "Version-specific Leptonica and JavaCPP preset licenses; codec notices from Android build recipe.",
+        "This software is based in part on the work of the Independent JPEG Group."
+      ],
+      "parent": "org.bytedeco:javacpp-presets:1.5.14",
+      "notices": [
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [],
+      "details": "Version-specific source licenses and Android build recipe reviewed; exact linked components and every embedded copyright are not independently established."
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.bytedeco:tesseract:5.5.3-1.5.14",
+      "file": "tesseract-5.5.3-1.5.14-android-arm64.jar",
+      "bytes": 1962878,
+      "sha256": "dac5a8a2a815ea65bd47143a24764818b23e7309210523731e7ff87266a2256f",
+      "status": "UPSTREAM_PARTIAL",
+      "source": "https://github.com/bytedeco/javacpp-presets/blob/1.5.14/tesseract/cppbuild.sh",
+      "terms": [
+        "Apache-2.0 Tesseract; wrapper and transitive native notices."
+      ],
+      "parent": "org.bytedeco:javacpp-presets:1.5.14",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [],
+      "details": "Version-specific source licenses and Android build recipe reviewed; exact linked components and every embedded copyright are not independently established."
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.bytedeco:tesseract:5.5.3-1.5.14",
+      "file": "tesseract-5.5.3-1.5.14-android-x86_64.jar",
+      "bytes": 2055812,
+      "sha256": "4c077cc266478f6f6f2b11a8a033249bd974d56f48ba41c47ab31d48fed86e65",
+      "status": "UPSTREAM_PARTIAL",
+      "source": "https://github.com/bytedeco/javacpp-presets/blob/1.5.14/tesseract/cppbuild.sh",
+      "terms": [
+        "Apache-2.0 Tesseract; wrapper and transitive native notices."
+      ],
+      "parent": "org.bytedeco:javacpp-presets:1.5.14",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [],
+      "details": "Version-specific source licenses and Android build recipe reviewed; exact linked components and every embedded copyright are not independently established."
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.bytedeco:tesseract:5.5.3-1.5.14",
+      "file": "tesseract-5.5.3-1.5.14.jar",
+      "bytes": 62067,
+      "sha256": "74259683ac8be1b7c3d706a90afe9984b3a25adf108c3365870c41736219e18c",
+      "status": "UPSTREAM_PARTIAL",
+      "source": "https://github.com/bytedeco/javacpp-presets/blob/1.5.14/tesseract/cppbuild.sh",
+      "terms": [
+        "Apache-2.0 Tesseract; wrapper and transitive native notices."
+      ],
+      "parent": "org.bytedeco:javacpp-presets:1.5.14",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "display": "javacpp-presets-1.5.14.txt",
+          "path": "licenses/notices/bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434.txt",
+          "sha256": "bd5f6b1276fd448f016115dcd4a39ee6f5e3ce32441a0cccdb9e6370e9df5434"
+        },
+        {
+          "display": "leptonica-1.87.0.txt",
+          "path": "licenses/notices/87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806.txt",
+          "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+        },
+        {
+          "display": "zlib-1.3.2.txt",
+          "path": "licenses/notices/e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2.txt",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+        },
+        {
+          "display": "giflib-5.2.2.txt",
+          "path": "licenses/notices/0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e.txt",
+          "sha256": "0c9b7990ecdca88b676db232c226548ac408b279f550d424d996f0d83591dd8e"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1.txt",
+          "path": "licenses/notices/60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1.txt",
+          "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+        },
+        {
+          "display": "libjpeg-turbo-3.0.1-ijg.txt",
+          "path": "licenses/notices/5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e.txt",
+          "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+        },
+        {
+          "display": "libpng-1.6.53.txt",
+          "path": "licenses/notices/16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a.txt",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "display": "libtiff-4.7.1.txt",
+          "path": "licenses/notices/0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade.txt",
+          "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+        },
+        {
+          "display": "libwebp-1.6.0.txt",
+          "path": "licenses/notices/5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf.txt",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "display": "libwebp-1.6.0-patents.txt",
+          "path": "licenses/notices/cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c.txt",
+          "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+        },
+        {
+          "display": "openjpeg-2.5.4.txt",
+          "path": "licenses/notices/a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6.txt",
+          "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+        }
+      ],
+      "candidates": [],
+      "details": "Version-specific source licenses and Android build recipe reviewed; exact linked components and every embedded copyright are not independently established."
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.jetbrains.kotlin:kotlin-stdlib:2.2.10",
+      "file": "kotlin-stdlib-2.2.10.jar",
+      "bytes": 1750374,
+      "sha256": "9c67cc79efd6b9215b49d2a4308f5f3433537376c7c88e89bdd6729bd096e61a",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0",
+      "file": "kotlinx-coroutines-android-1.9.0.jar",
+      "bytes": 19247,
+      "sha256": "bd783acd2f9738845d58380f46f45b5cde95d0cb03027d56725338b26bfc4d72",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.9.0",
+      "file": "kotlinx-coroutines-core-jvm-1.9.0.jar",
+      "bytes": 1463587,
+      "sha256": "ad89c2892235e670f222d819cb3d81188143cb19a05b59df9889ae4269f5c70a",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.9.0",
+      "file": "kotlinx-serialization-core-jvm-1.9.0.jar",
+      "bytes": 399128,
+      "sha256": "1f0afa172110e45a7231ef1b44ae8fd84c1ebaff96f3fc3ad68ef8c48120b59c",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "Apache-2.0 · https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.9.0",
+      "file": "kotlinx-serialization-json-jvm-1.9.0.jar",
+      "bytes": 278414,
+      "sha256": "d94cc34cae39246a1af74fda63f9c4812ce12216ef641d5fa3bbbb539a6922d8",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "Apache-2.0 · https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.jetbrains:annotations:23.0.0",
+      "file": "annotations-23.0.0.jar",
+      "bytes": 29371,
+      "sha256": "7b0f19724082cbfcbc66e5abea2b9bc92cf08a1ea11e191933ed43801eb3cd05",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache Software License, Version 2.0 · https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    },
+    {
+      "kind": "RUNTIME",
+      "id": "org.jspecify:jspecify:1.0.0",
+      "file": "jspecify-1.0.0.jar",
+      "bytes": 3819,
+      "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab",
+      "status": "POM_ONLY",
+      "source": "",
+      "terms": [
+        "The Apache License, Version 2.0 · http://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "parent": "",
+      "notices": [
+        {
+          "display": "tesseract-5.5.3.txt",
+          "path": "licenses/notices/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "candidates": [],
+      "details": ""
+    }
+  ]
+}

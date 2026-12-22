@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "days": [
+    {
+      "title": "Day",
+      "items": [
+        {
+          "exercise": "Bench press",
+          "sets": 0,
+          "reps": 8
+        }
+      ]
+    }
+  ]
+}

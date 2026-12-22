@@ -1,0 +1,5 @@
+gate,status,build,device_or_profile,fixture,observed,artifact,owner,next
+B04.R01-R09,NOT_RUN,,,,,,Android harness,Exercise 2 isolated profiles including cancellation and failpoints
+B04.UI,NOT_RUN,,,,,,Android harness,Run matrix by UI-case IDs and attach synthetic screenshot per defect
+B04.SideChannels,NOT_RUN,,,,,,Android harness,Check lockscreen recents widget clipboard chooser logs and received URI
+B04.D2D,NOT_RUN,,,,,,Android harness,Verify merged release manifest XML and platform behavior on test profiles

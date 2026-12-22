@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "type": "program",
+  "payload": {
+    "id": "strength",
+    "title": "Two lifts",
+    "unit": "lb",
+    "days": [
+      {
+        "id": "d1",
+        "title": "Gym",
+        "slots": [
+          {
+            "id": "s1",
+            "exerciseId": "rg001",
+            "name": "Bench press",
+            "supersetId": "pair",
+            "sets": [
+              {
+                "id": "a",
+                "reps": 8,
+                "load": 10,
+                "warmup": true
+              },
+              {
+                "id": "b",
+                "reps": 8,
+                "load": 42.5,
+                "warmup": false,
+                "intensity": {
+                  "type": "rir",
+                  "value": 2
+                }
+              }
+            ]
+          },
+          {
+            "id": "s2",
+            "exerciseId": "rg002",
+            "name": "Press",
+            "supersetId": "pair",
+            "sets": [
+              {
+                "id": "c",
+                "reps": 8,
+                "load": null,
+                "warmup": false,
+                "intensity": {
+                  "type": "rpe",
+                  "value": 8.5
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "weeks": [
+      {
+        "id": "wk1",
+        "deload": true,
+        "days": [],
+        "fixed": {
+          "2": "missing"
+        }
+      }
+    ],
+    "progression": [
+      {
+        "slotId": "s1",
+        "mode": "PERCENT",
+        "stepKg": 1.25,
+        "minReps": 5,
+        "maxReps": 8,
+        "reserve": 2,
+        "percentages": [
+          65,
+          75
+        ],
+        "cycleStart": "2026-01-05"
+      }
+    ]
+  }
+}

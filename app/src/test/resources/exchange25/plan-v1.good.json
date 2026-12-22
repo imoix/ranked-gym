@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "days": [
+    {
+      "title": "Day",
+      "items": [
+        {
+          "exercise": "Bench press",
+          "movementId": "rg001",
+          "sets": 1,
+          "reps": 8,
+          "kg": 42.5,
+          "steps": [
+            {
+              "reps": 5,
+              "kg": 20,
+              "warmup": true
+            },
+            {
+              "reps": 8,
+              "kg": 42.5,
+              "warmup": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

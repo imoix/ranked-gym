@@ -1,0 +1,7 @@
+# Ranked-gym Écorché rig sidecar
+
+The files `rig18.json` and `weights.bin` form the **experimental and unreviewed** rig sidecar `ecorche-ranked-rig-v1`. They are adaptations of the baseline Écorché geometry and are distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); see the full licence in `../credits/CC-BY-SA-4.0.txt`. The unchanged source GLB remains separate (recorded SHA-256 `9744d3dffced835961104447d23a781ad469588289ce322d84d000e0d498326c`).
+
+Credit: Écorché by Charleeh and contributors, based on BodyParts3D © The Database Center for Life Science and Z-Anatomy by Gauthier Kervyn. The original Écorché route for Z-Anatomy data uses BodyExplorer by Johan Bellander. See [upstream attribution](https://github.com/Charleeh/ecorche/blob/main/ATTRIBUTION.md) and the included `../credits/ATTRIBUTION.md` for the credited datasets, licence notices and upstream changes.
+
+Ranked-gym changes: estimated limb/spine pivots from the original model landmarks, rule-based mesh compartments, rigid skeletal parts and transition-weighted muscles, separate versioned weight storage, a vertex-cluster-derived far-view index sidecar with original geometry/base weights, plus original example pose parameters in the app. No additional external model, clip, photo, logo or third-party software was included in these assets. No medical, athletic technique or orthopedic claim. Generation code: `tools/make_rig18.py` in the project. Do not remove this notice or the original attribution when sharing the adaptation.

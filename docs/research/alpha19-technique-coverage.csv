@@ -1,0 +1,201 @@
+id,equipment,primary_muscle,additional_shares,name_ru,name_en,catalogue_source,technique_source,text_ru,text_en,motion,specialist_review,proposed_scope
+rg001,B,CHEST,"TRICEPS:.6,SHOULDERS:.5",Жим штанги лёжа,Bench press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,proposed-pilot
+rg002,D,CHEST,"TRICEPS:.5,SHOULDERS:.6",Жим гантелей на наклонной,Incline dumbbell press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,proposed-pilot
+rg003,W,CHEST,"TRICEPS:.5,SHOULDERS:.4",Отжимания,Push-ups,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,proposed-pilot
+rg004,C,CHEST,,Сведение рук в кроссовере,Cable fly,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg005,M,CHEST,TRICEPS:.5,Жим в тренажёре,Machine chest press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg006,D,SHOULDERS,TRICEPS:.5,Жим гантелей сидя,Seated dumbbell press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,proposed-pilot
+rg007,D,SHOULDERS,,Махи в стороны,Lateral raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg008,M,SHOULDERS,BACK:.5,Обратная бабочка,Reverse pec deck,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg009,B,SHOULDERS,TRICEPS:.5,Жим штанги стоя,Overhead press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg010,C,TRICEPS,,Разгибание рук на блоке,Triceps pushdown,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg011,B,TRICEPS,,Французский жим,Skull crusher,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg012,W,TRICEPS,CHEST:.6,Отжимания на брусьях,Dips,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg013,B,BICEPS,BRACHIALIS:.5,Подъём штанги на бицепс,Barbell curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg014,D,BICEPS,,Подъём гантелей на бицепс,Dumbbell curl,app/src/main/java/dev/rankedgym/Catalogue.kt,https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/biceps-curl/vid-20084675,snippet-unreviewed,snippet-unreviewed,procedural-no-prop,not-reviewed,proposed-pilot
+rg015,D,BRACHIALIS,"BICEPS:.6,FOREARMS:.4",Молотковые сгибания,Hammer curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,proposed-pilot
+rg016,B,FOREARMS,,Сгибание запястий,Wrist curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg017,B,TRAPS,,Шраги,Shrugs,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg018,W,LATS,BICEPS:.5,Подтягивания,Pull-ups,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,proposed-pilot
+rg019,C,LATS,BICEPS:.5,Тяга верхнего блока,Lat pulldown,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,proposed-pilot
+rg020,B,BACK,"LATS:.6,BICEPS:.4",Тяга штанги в наклоне,Barbell row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,proposed-pilot
+rg021,C,BACK,"LATS:.5,BICEPS:.4",Тяга горизонтального блока,Cable row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg022,B,LOWER,"HAMS:.75,GLUTES:.75,TRAPS:.5",Становая тяга,Deadlift,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg023,W,LOWER,GLUTES:.6,Гиперэкстензия,Back extension,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg024,W,ABS,,Скручивания,Crunches,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg025,W,ABS,,Подъём ног в висе,Hanging leg raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg026,W,OBLIQUES,,Косые скручивания,Oblique crunch,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg027,W,SERRATUS,,Лопаточные отжимания,Scapular push-ups,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg028,W,GLUTES,HAMS:.35,Ягодичный мост,Hip thrust,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg029,B,QUADS,"GLUTES:.7,ADDUCTORS:.4",Приседания со штангой,Back squat,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,proposed-pilot
+rg030,M,QUADS,GLUTES:.5,Жим ногами,Leg press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg031,M,QUADS,,Разгибание ног,Leg extension,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg032,P,QUADS,GLUTES:.7,Выпады с гантелями,Dumbbell lunges,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,proposed-pilot
+rg033,B,HAMS,"GLUTES:.6,LOWER:.4",Румынская тяга,Romanian deadlift,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,proposed-pilot
+rg034,M,HAMS,,Сгибание ног,Leg curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg035,M,ADDUCTORS,,Сведение ног,Hip adduction,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg036,M,CALVES,,Подъём на носки стоя,Standing calf raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg037,M,CALVES,,Подъём на носки сидя,Seated calf raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg038,W,SHINS,,Подъём носков,Tibialis raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg039,W,NECK,,Сгибание шеи,Neck flexion,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg040,B,CHEST,,Жим штанги на наклонной,Incline bench press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg041,B,CHEST,,Жим штанги на отрицательной скамье,Decline bench press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg042,B,CHEST,,Жим штанги с пола,Barbell floor press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg043,D,CHEST,,Жим гантелей лёжа,Dumbbell bench press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg044,D,CHEST,,Жим гантелей с пола,Dumbbell floor press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg045,D,CHEST,,Жим гантелей на отрицательной скамье,Decline dumbbell press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg046,D,CHEST,,Разводка гантелей лёжа,Dumbbell fly,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg047,D,CHEST,,Разводка гантелей на наклонной,Incline dumbbell fly,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg048,D,CHEST,,Жим гантелей со сведением,Dumbbell squeeze press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg049,M,CHEST,,Бабочка,Pec deck fly,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg050,M,CHEST,,Жим в Смите лёжа,Smith bench press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg051,M,CHEST,,Наклонный жим в Смите,Smith incline press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg052,C,CHEST,,Сведение рук снизу вверх,Low cable fly,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg053,C,CHEST,,Кроссовер сверху вниз,High cable fly,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg054,C,CHEST,,Жим на блоках стоя,Standing cable press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg055,W,CHEST,,Отжимания с ногами на опоре,Decline push-ups,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg056,W,CHEST,,Отжимания от скамьи,Incline push-ups,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg057,W,CHEST,,Широкие отжимания,Wide push-ups,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg058,R,CHEST,,Жим резинки от груди,Band chest press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg059,R,CHEST,,Сведение рук с резинкой,Band fly,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg060,D,SHOULDERS,,Жим Арнольда,Arnold press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg061,D,SHOULDERS,,Жим гантелей стоя,Standing dumbbell press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg062,D,SHOULDERS,,Подъём гантелей перед собой,Dumbbell front raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg063,D,SHOULDERS,,Махи гантелями в наклоне,Bent-over rear delt fly,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg064,D,SHOULDERS,,Разведение гантелей сидя,Seated lateral raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg065,D,SHOULDERS,,Тяга гантелей к подбородку,Dumbbell upright row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg066,B,SHOULDERS,,Жим штанги сидя,Seated barbell press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg067,B,SHOULDERS,,Тяга штанги к подбородку,Upright row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg068,B,SHOULDERS,,Подъём штанги перед собой,Barbell front raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg069,C,SHOULDERS,,Тяга каната к лицу,Face pull,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg070,C,SHOULDERS,,Отведение руки на блоке,Cable lateral raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg071,C,SHOULDERS,,Подъём рук перед собой на блоке,Cable front raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg072,M,SHOULDERS,,Жим на плечи в тренажёре,Machine shoulder press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg073,M,SHOULDERS,,Отведение рук в тренажёре,Machine lateral raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg074,R,SHOULDERS,,Разведение резинки перед собой,Band pull-apart,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg075,R,SHOULDERS,,Жим резинки вверх,Band overhead press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg076,W,SHOULDERS,,Отжимания уголком,Pike push-ups,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg077,B,TRICEPS,,Жим узким хватом,Close grip bench press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg078,B,TRICEPS,,Французский жим сидя,Seated French press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg079,S,TRICEPS,,Разгибание гантели из-за головы,Two-hand dumbbell extension,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg080,D,TRICEPS,,Разгибание гантелей лёжа,Dumbbell skull crusher,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg081,D,TRICEPS,,Разгибание рук с гантелями в наклоне,Dumbbell kickback,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg082,C,TRICEPS,,Разгибание с канатом,Rope pushdown,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg083,C,TRICEPS,,Разгибание на блоке из-за головы,Cable overhead extension,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg084,C,TRICEPS,,Разгибание одной руки на блоке,Single-arm pushdown,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg085,C,TRICEPS,,Разгибание обратным хватом,Reverse grip pushdown,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg086,M,TRICEPS,,Разгибание рук в тренажёре,Machine triceps extension,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg087,W,TRICEPS,,Алмазные отжимания,Diamond push-ups,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg088,W,TRICEPS,,Обратные отжимания от скамьи,Bench dips,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg089,R,TRICEPS,,Разгибание рук с резинкой,Band pushdown,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg090,B,BICEPS,,Сгибание рук с EZ-грифом,EZ bar curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg091,B,BICEPS,,Сгибание штанги на скамье Скотта,Barbell preacher curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg092,D,BICEPS,,Подъём гантелей сидя,Seated dumbbell curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg093,D,BICEPS,,Сгибание гантелей на наклонной,Incline dumbbell curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg094,D,BICEPS,,Паучьи сгибания с гантелями,Dumbbell spider curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg095,S,BICEPS,,Концентрированное сгибание,Concentration curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg096,S,BICEPS,,Сгибание гантели на скамье Скотта,Dumbbell preacher curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg097,C,BICEPS,,Сгибание рук на нижнем блоке,Cable curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg098,C,BICEPS,,Сгибание рук на верхних блоках,High cable curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg099,M,BICEPS,,Сгибание рук в тренажёре,Machine curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg100,R,BICEPS,,Сгибание рук с резинкой,Band curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg101,W,BICEPS,,Подтягивания обратным хватом,Chin-ups,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg102,B,BRACHIALIS,,Сгибание штанги обратным хватом,Reverse curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg103,C,BRACHIALIS,,Молотковые сгибания с канатом,Rope hammer curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg104,D,BRACHIALIS,,Перекрёстные молотки,Cross-body hammer curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg105,D,BRACHIALIS,,Молотки сидя,Seated hammer curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg106,D,BRACHIALIS,,Сгибание Зоттмана,Zottman curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg107,B,FOREARMS,,Разгибание запястий со штангой,Reverse wrist curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg108,B,FOREARMS,,Сгибание запястий за спиной,Behind-back wrist curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg109,D,FOREARMS,,Сгибание запястий с гантелями,Dumbbell wrist curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg110,D,FOREARMS,,Разгибание запястий с гантелями,Dumbbell wrist extension,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg111,W,FOREARMS,,Вис на перекладине,Dead hang,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg112,D,TRAPS,,Шраги с гантелями,Dumbbell shrug,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg113,M,TRAPS,,Шраги в Смите,Smith shrug,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg114,C,TRAPS,,Шраги на блоке,Cable shrug,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg115,W,LATS,,Подтягивания широким хватом,Wide grip pull-ups,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg116,W,LATS,,Подтягивания нейтральным хватом,Neutral grip pull-ups,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg117,M,LATS,,Подтягивания в гравитроне,Assisted pull-ups,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg118,C,LATS,,Тяга верхнего блока узким хватом,Close grip pulldown,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg119,C,LATS,,Тяга верхнего блока обратным хватом,Reverse grip pulldown,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg120,C,LATS,,Тяга одной рукой сверху,Single-arm pulldown,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg121,C,LATS,,Тяга прямыми руками,Straight-arm pulldown,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg122,S,LATS,,Пуловер с гантелью,Dumbbell pullover,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg123,S,LATS,,Тяга гантели одной рукой,One-arm dumbbell row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg124,M,LATS,,Пуловер в тренажёре,Machine pullover,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg125,R,LATS,,Тяга резинки сверху,Band pulldown,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg126,B,BACK,,Тяга Т-грифа,T-bar row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg127,B,BACK,,Тяга Пендли,Pendlay row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg128,B,BACK,,Тяга штанги обратным хватом,Underhand barbell row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg129,D,BACK,,Тяга гантелей в наклоне,Bent-over dumbbell row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg130,D,BACK,,Тяга гантелей с опорой грудью,Chest-supported dumbbell row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg131,C,BACK,,Тяга блока к поясу одной рукой,Single-arm cable row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg132,C,BACK,,Горизонтальная тяга широким хватом,Wide grip cable row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg133,M,BACK,,Тяга в рычажном тренажёре,Lever row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg134,M,BACK,,Тяга в Смите в наклоне,Smith bent-over row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg135,W,BACK,,Австралийские подтягивания,Inverted row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg136,R,BACK,,Тяга резинки к поясу,Band row,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg137,B,LOWER,,Становая тяга сумо,Sumo deadlift,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg138,B,LOWER,,Тяга с плинтов,Rack pull,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg139,B,LOWER,,Наклоны со штангой,Good morning,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg140,W,LOWER,,Лодочка,Superman,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg141,W,LOWER,,Птица-собака,Bird dog,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg142,M,LOWER,,Разгибание спины в тренажёре,Machine back extension,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg143,W,ABS,,Планка,Plank,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg144,W,ABS,,Обратные скручивания,Reverse crunch,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg145,W,ABS,,Подъём ног лёжа,Lying leg raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg146,W,ABS,,Подъём коленей в висе,Hanging knee raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg147,W,ABS,,Складка,V-ups,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg148,W,ABS,,Велосипед,Bicycle crunch,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg149,W,ABS,,Альпинист,Mountain climbers,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg150,W,ABS,,Скручивания на наклонной скамье,Decline crunch,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg151,C,ABS,,Скручивания на блоке,Cable crunch,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg152,M,ABS,,Скручивания в тренажёре,Machine crunch,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg153,W,OBLIQUES,,Боковая планка,Side plank,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg154,W,OBLIQUES,,Русский твист,Russian twist,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg155,S,OBLIQUES,,Наклон с гантелью в сторону,Dumbbell side bend,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg156,C,OBLIQUES,,Дровосек на блоке,Cable woodchop,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg157,C,OBLIQUES,,Жим Паллофа,Pallof press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg158,R,OBLIQUES,,Повороты корпуса с резинкой,Band rotation,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg159,C,SERRATUS,,Удар на блоке,Cable serratus punch,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg160,R,SERRATUS,,Удар с резинкой,Band serratus punch,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg161,W,GLUTES,,Мост на полу,Glute bridge,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg162,W,GLUTES,,Мост на одной ноге,Single-leg bridge,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg163,W,GLUTES,,Отведение ноги на четвереньках,Donkey kick,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg164,B,GLUTES,,Ягодичный мост со штангой,Barbell hip thrust,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg165,S,GLUTES,,Ягодичный мост с гантелью,Dumbbell hip thrust,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg166,C,GLUTES,,Отведение ноги назад на блоке,Cable kickback,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg167,C,GLUTES,,Протяжка каната между ног,Cable pull-through,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg168,M,GLUTES,,Разведение ног в тренажёре,Hip abduction,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg169,R,GLUTES,,Шаги в сторону с резинкой,Band lateral walk,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg170,R,GLUTES,,Мост с резинкой,Banded glute bridge,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg171,B,QUADS,,Фронтальный присед,Front squat,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg172,B,QUADS,,Присед на ящик,Box squat,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg173,B,QUADS,,Выпады со штангой,Barbell lunge,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg174,B,QUADS,,Сплит-присед со штангой,Barbell split squat,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg175,S,QUADS,,Кубковый присед с гантелью,Goblet squat,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg176,P,QUADS,,Присед с гантелями,Dumbbell squat,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg177,P,QUADS,,Болгарский присед с гантелями,Dumbbell Bulgarian split squat,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg178,P,QUADS,,Обратные выпады с гантелями,Reverse dumbbell lunge,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg179,P,QUADS,,Зашагивания с гантелями,Dumbbell step-up,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg180,M,QUADS,,Гакк-присед,Hack squat,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg181,M,QUADS,,Присед в Смите,Smith squat,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg182,M,QUADS,,Жим одной ногой,Single-leg press,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg183,M,QUADS,,Разгибание одной ноги,Single-leg extension,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg184,W,QUADS,,Приседания без веса,Bodyweight squat,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg185,W,QUADS,,Стульчик у стены,Wall sit,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg186,W,QUADS,,Выпады назад,Reverse lunge,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg187,W,QUADS,,Болгарский присед,Bulgarian split squat,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg188,R,QUADS,,Приседания с резинкой,Band squat,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg189,P,HAMS,,Румынская тяга с гантелями,Dumbbell Romanian deadlift,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg190,B,HAMS,,Становая на прямых ногах,Stiff-leg deadlift,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg191,M,HAMS,,Сгибание ног сидя,Seated leg curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg192,M,HAMS,,Сгибание ног лёжа,Lying leg curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg193,W,HAMS,,Нордическое сгибание,Nordic curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg194,R,HAMS,,Сгибание ног с резинкой,Band leg curl,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg195,C,ADDUCTORS,,Приведение ноги на блоке,Cable hip adduction,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg196,W,ADDUCTORS,,Копенгагенская планка,Copenhagen plank,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg197,M,CALVES,,Подъём носками в жиме ногами,Leg press calf raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg198,W,CALVES,,Подъём на носок одной ноги,Single-leg calf raise,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg199,R,SHINS,,Сгибание стопы с резинкой,Band dorsiflexion,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned
+rg200,W,NECK,,Разгибание шеи,Neck extension,app/src/main/java/dev/rankedgym/Catalogue.kt,,none,none,none,not-reviewed,unassigned

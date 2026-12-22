@@ -1,0 +1,2837 @@
+{
+  "id": "ecorche-lod18-v1",
+  "version": 1,
+  "status": "experimental-unreviewed",
+  "sourceSha256": "9744d3dffced835961104447d23a781ad469588289ce322d84d000e0d498326c",
+  "sha256": "adb89c14b808e47408bd6eb191b93e91455ac181c54a89fb76ca756023d5d4c5",
+  "sourceWeightsSha256": "adc388e80852928c4d114941bda645dc57a392a383d85e8d3d1962c93b6ffdf3",
+  "cellUnits": 56,
+  "nearTriangles": 984688,
+  "farTriangles": 789894,
+  "meshes": [
+    {
+      "name": "Atlas",
+      "offset": 0,
+      "count": 1656,
+      "originalCount": 2952,
+      "candidateMaxDisplacementUnits": 67.71,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Axis",
+      "offset": 3312,
+      "count": 1710,
+      "originalCount": 3228,
+      "candidateMaxDisplacementUnits": 66.07,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Body of sternum",
+      "offset": 6732,
+      "count": 3312,
+      "originalCount": 5568,
+      "candidateMaxDisplacementUnits": 63.75,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Eighth thoracic vertebra",
+      "offset": 13356,
+      "count": 2298,
+      "originalCount": 3798,
+      "candidateMaxDisplacementUnits": 62.52,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Eleventh thoracic vertebra",
+      "offset": 17952,
+      "count": 2238,
+      "originalCount": 3864,
+      "candidateMaxDisplacementUnits": 63.88,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "External ear",
+      "offset": 22428,
+      "count": 2646,
+      "originalCount": 5238,
+      "candidateMaxDisplacementUnits": 72.35,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Fifth cervical vertebra",
+      "offset": 27720,
+      "count": 1788,
+      "originalCount": 3084,
+      "candidateMaxDisplacementUnits": 71.18,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Fifth lumbar vertebra",
+      "offset": 31296,
+      "count": 3228,
+      "originalCount": 5556,
+      "candidateMaxDisplacementUnits": 69.64,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Fifth thoracic vertebra",
+      "offset": 37752,
+      "count": 1908,
+      "originalCount": 3138,
+      "candidateMaxDisplacementUnits": 78.84,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "First lumbar vertebra",
+      "offset": 41568,
+      "count": 2787,
+      "originalCount": 4650,
+      "candidateMaxDisplacementUnits": 68.65,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "First thoracic vertebra",
+      "offset": 47142,
+      "count": 1536,
+      "originalCount": 2622,
+      "candidateMaxDisplacementUnits": 62.95,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Fourth cervical vertebra",
+      "offset": 50214,
+      "count": 1596,
+      "originalCount": 2892,
+      "candidateMaxDisplacementUnits": 65.81,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Fourth lumbar vertebra",
+      "offset": 53406,
+      "count": 3228,
+      "originalCount": 5166,
+      "candidateMaxDisplacementUnits": 72.08,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Fourth thoracic vertebra",
+      "offset": 59862,
+      "count": 1884,
+      "originalCount": 3072,
+      "candidateMaxDisplacementUnits": 64.97,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of eighth thoracic vertebra",
+      "offset": 63630,
+      "count": 1692,
+      "originalCount": 3018,
+      "candidateMaxDisplacementUnits": 62.52,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of eleventh thoracic vertebra",
+      "offset": 67014,
+      "count": 1941,
+      "originalCount": 3498,
+      "candidateMaxDisplacementUnits": 68.66,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of fifth lumbar vertebra",
+      "offset": 70896,
+      "count": 1818,
+      "originalCount": 3672,
+      "candidateMaxDisplacementUnits": 62.16,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of fifth thoracic vertebra",
+      "offset": 74532,
+      "count": 933,
+      "originalCount": 1926,
+      "candidateMaxDisplacementUnits": 65.08,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of first lumbar vertebra",
+      "offset": 76398,
+      "count": 2013,
+      "originalCount": 3666,
+      "candidateMaxDisplacementUnits": 66.29,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of first thoracic vertebra",
+      "offset": 80424,
+      "count": 759,
+      "originalCount": 1284,
+      "candidateMaxDisplacementUnits": 50.38,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of fourth lumbar vertebra",
+      "offset": 81942,
+      "count": 2022,
+      "originalCount": 3684,
+      "candidateMaxDisplacementUnits": 57.49,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of fourth thoracic vertebra",
+      "offset": 85986,
+      "count": 852,
+      "originalCount": 1638,
+      "candidateMaxDisplacementUnits": 64.58,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of ninth thoracic vertebra",
+      "offset": 87690,
+      "count": 1779,
+      "originalCount": 3042,
+      "candidateMaxDisplacementUnits": 58.53,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of second lumbar vertebra",
+      "offset": 91248,
+      "count": 2091,
+      "originalCount": 3570,
+      "candidateMaxDisplacementUnits": 62.78,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of second thoracic vertebra",
+      "offset": 95430,
+      "count": 834,
+      "originalCount": 1440,
+      "candidateMaxDisplacementUnits": 54.51,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of sixth thoracic vertebra",
+      "offset": 97098,
+      "count": 1329,
+      "originalCount": 2682,
+      "candidateMaxDisplacementUnits": 66.07,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of tenth thoracic vertebra",
+      "offset": 99756,
+      "count": 1704,
+      "originalCount": 3234,
+      "candidateMaxDisplacementUnits": 67.21,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of third lumbar vertebra",
+      "offset": 103164,
+      "count": 2031,
+      "originalCount": 3618,
+      "candidateMaxDisplacementUnits": 71.56,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Intervertebral disk of third thoracic vertebra",
+      "offset": 107226,
+      "count": 900,
+      "originalCount": 1542,
+      "candidateMaxDisplacementUnits": 63.13,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left calcaneus",
+      "offset": 109026,
+      "count": 1482,
+      "originalCount": 2394,
+      "candidateMaxDisplacementUnits": 66.67,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left clavicle",
+      "offset": 111990,
+      "count": 1566,
+      "originalCount": 2208,
+      "candidateMaxDisplacementUnits": 61.12,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left cornea",
+      "offset": 115122,
+      "count": 594,
+      "originalCount": 2100,
+      "candidateMaxDisplacementUnits": 72.12,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left cuboid bone",
+      "offset": 116310,
+      "count": 699,
+      "originalCount": 1272,
+      "candidateMaxDisplacementUnits": 70.04,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left femur",
+      "offset": 117708,
+      "count": 5604,
+      "originalCount": 7824,
+      "candidateMaxDisplacementUnits": 68.53,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left fibula",
+      "offset": 128916,
+      "count": 1758,
+      "originalCount": 2352,
+      "candidateMaxDisplacementUnits": 66.29,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left first metatarsal bone",
+      "offset": 132432,
+      "count": 660,
+      "originalCount": 1404,
+      "candidateMaxDisplacementUnits": 67.63,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left first rib",
+      "offset": 133752,
+      "count": 1338,
+      "originalCount": 3930,
+      "candidateMaxDisplacementUnits": 68.71,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left hip bone",
+      "offset": 136428,
+      "count": 4806,
+      "originalCount": 6126,
+      "candidateMaxDisplacementUnits": 65.67,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left humerus",
+      "offset": 146040,
+      "count": 3807,
+      "originalCount": 5820,
+      "candidateMaxDisplacementUnits": 64.52,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left lower first secondary molar tooth",
+      "offset": 153654,
+      "count": 504,
+      "originalCount": 1584,
+      "candidateMaxDisplacementUnits": 65.22,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left lower second secondary molar tooth",
+      "offset": 154662,
+      "count": 327,
+      "originalCount": 1452,
+      "candidateMaxDisplacementUnits": 68.31,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left maxilla",
+      "offset": 155316,
+      "count": 3804,
+      "originalCount": 6234,
+      "candidateMaxDisplacementUnits": 71.18,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left palatine bone",
+      "offset": 162924,
+      "count": 1158,
+      "originalCount": 1806,
+      "candidateMaxDisplacementUnits": 66.53,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left parietal bone",
+      "offset": 165240,
+      "count": 8889,
+      "originalCount": 15852,
+      "candidateMaxDisplacementUnits": 69.33,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left radius",
+      "offset": 183018,
+      "count": 1092,
+      "originalCount": 1524,
+      "candidateMaxDisplacementUnits": 62.81,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left sclera",
+      "offset": 185202,
+      "count": 1632,
+      "originalCount": 5922,
+      "candidateMaxDisplacementUnits": 74.11,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left second rib",
+      "offset": 188466,
+      "count": 2670,
+      "originalCount": 6708,
+      "candidateMaxDisplacementUnits": 71.6,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left seventh costal cartilage",
+      "offset": 193806,
+      "count": 1431,
+      "originalCount": 2424,
+      "candidateMaxDisplacementUnits": 77.0,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left sixth costal cartilage",
+      "offset": 196668,
+      "count": 954,
+      "originalCount": 1572,
+      "candidateMaxDisplacementUnits": 65.07,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left talus",
+      "offset": 198576,
+      "count": 1218,
+      "originalCount": 2088,
+      "candidateMaxDisplacementUnits": 63.13,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left temporal bone",
+      "offset": 201012,
+      "count": 3501,
+      "originalCount": 5586,
+      "candidateMaxDisplacementUnits": 68.01,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left tibia",
+      "offset": 208014,
+      "count": 2952,
+      "originalCount": 3984,
+      "candidateMaxDisplacementUnits": 64.95,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left twelfth rib",
+      "offset": 213918,
+      "count": 1278,
+      "originalCount": 3378,
+      "candidateMaxDisplacementUnits": 72.9,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left ulna",
+      "offset": 216474,
+      "count": 1236,
+      "originalCount": 1722,
+      "candidateMaxDisplacementUnits": 67.15,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left upper first secondary molar tooth",
+      "offset": 218946,
+      "count": 522,
+      "originalCount": 1938,
+      "candidateMaxDisplacementUnits": 76.61,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left upper first secondary premolar tooth",
+      "offset": 219990,
+      "count": 420,
+      "originalCount": 1446,
+      "candidateMaxDisplacementUnits": 67.48,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left zygomatic bone",
+      "offset": 220830,
+      "count": 969,
+      "originalCount": 1716,
+      "candidateMaxDisplacementUnits": 61.29,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Mandible",
+      "offset": 222768,
+      "count": 3636,
+      "originalCount": 6690,
+      "candidateMaxDisplacementUnits": 72.35,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Manubrium",
+      "offset": 230040,
+      "count": 1620,
+      "originalCount": 3054,
+      "candidateMaxDisplacementUnits": 69.09,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Ninth thoracic vertebra",
+      "offset": 233280,
+      "count": 2226,
+      "originalCount": 3774,
+      "candidateMaxDisplacementUnits": 71.51,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Occipital bone",
+      "offset": 237732,
+      "count": 7716,
+      "originalCount": 14940,
+      "candidateMaxDisplacementUnits": 71.31,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right calcaneus",
+      "offset": 253164,
+      "count": 1422,
+      "originalCount": 2322,
+      "candidateMaxDisplacementUnits": 65.67,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right clavicle",
+      "offset": 256008,
+      "count": 1512,
+      "originalCount": 2214,
+      "candidateMaxDisplacementUnits": 68.48,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right femur",
+      "offset": 259032,
+      "count": 5442,
+      "originalCount": 7584,
+      "candidateMaxDisplacementUnits": 67.62,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right fibula",
+      "offset": 269916,
+      "count": 1644,
+      "originalCount": 2316,
+      "candidateMaxDisplacementUnits": 65.34,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right first metatarsal bone",
+      "offset": 273204,
+      "count": 768,
+      "originalCount": 1374,
+      "candidateMaxDisplacementUnits": 65.64,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right first rib",
+      "offset": 274740,
+      "count": 1284,
+      "originalCount": 3930,
+      "candidateMaxDisplacementUnits": 74.09,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right hip bone",
+      "offset": 277308,
+      "count": 4986,
+      "originalCount": 6270,
+      "candidateMaxDisplacementUnits": 69.33,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right humerus",
+      "offset": 287280,
+      "count": 3576,
+      "originalCount": 5952,
+      "candidateMaxDisplacementUnits": 69.3,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right lower first secondary molar tooth",
+      "offset": 294432,
+      "count": 486,
+      "originalCount": 1584,
+      "candidateMaxDisplacementUnits": 74.22,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right maxilla",
+      "offset": 295404,
+      "count": 3837,
+      "originalCount": 6384,
+      "candidateMaxDisplacementUnits": 70.95,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right palatine bone",
+      "offset": 303078,
+      "count": 1140,
+      "originalCount": 1848,
+      "candidateMaxDisplacementUnits": 68.91,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right radius",
+      "offset": 305358,
+      "count": 1074,
+      "originalCount": 1596,
+      "candidateMaxDisplacementUnits": 67.9,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right sclera",
+      "offset": 307506,
+      "count": 1386,
+      "originalCount": 5922,
+      "candidateMaxDisplacementUnits": 74.92,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right second rib",
+      "offset": 310278,
+      "count": 3264,
+      "originalCount": 6708,
+      "candidateMaxDisplacementUnits": 71.74,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right seventh costal cartilage",
+      "offset": 316806,
+      "count": 1440,
+      "originalCount": 2568,
+      "candidateMaxDisplacementUnits": 61.15,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right sixth costal cartilage",
+      "offset": 319686,
+      "count": 888,
+      "originalCount": 1620,
+      "candidateMaxDisplacementUnits": 62.05,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right talus",
+      "offset": 321462,
+      "count": 1290,
+      "originalCount": 2112,
+      "candidateMaxDisplacementUnits": 65.0,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right temporal bone",
+      "offset": 324042,
+      "count": 3444,
+      "originalCount": 5700,
+      "candidateMaxDisplacementUnits": 65.04,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right tibia",
+      "offset": 330930,
+      "count": 2916,
+      "originalCount": 3960,
+      "candidateMaxDisplacementUnits": 76.62,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right twelfth rib",
+      "offset": 336762,
+      "count": 1188,
+      "originalCount": 3378,
+      "candidateMaxDisplacementUnits": 64.92,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right ulna",
+      "offset": 339138,
+      "count": 1386,
+      "originalCount": 1836,
+      "candidateMaxDisplacementUnits": 59.24,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right upper first secondary molar tooth",
+      "offset": 341910,
+      "count": 528,
+      "originalCount": 1938,
+      "candidateMaxDisplacementUnits": 61.4,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right upper first secondary premolar tooth",
+      "offset": 342966,
+      "count": 414,
+      "originalCount": 1446,
+      "candidateMaxDisplacementUnits": 56.59,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right upper second secondary molar tooth",
+      "offset": 343794,
+      "count": 420,
+      "originalCount": 1656,
+      "candidateMaxDisplacementUnits": 69.61,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right upper second secondary premolar tooth",
+      "offset": 344634,
+      "count": 282,
+      "originalCount": 1314,
+      "candidateMaxDisplacementUnits": 62.04,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right zygomatic bone",
+      "offset": 345198,
+      "count": 972,
+      "originalCount": 1866,
+      "candidateMaxDisplacementUnits": 83.29,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Sacrum",
+      "offset": 347142,
+      "count": 7845,
+      "originalCount": 14142,
+      "candidateMaxDisplacementUnits": 73.83,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Second lumbar vertebra",
+      "offset": 362832,
+      "count": 2718,
+      "originalCount": 4878,
+      "candidateMaxDisplacementUnits": 66.14,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Second thoracic vertebra",
+      "offset": 368268,
+      "count": 1650,
+      "originalCount": 2904,
+      "candidateMaxDisplacementUnits": 74.44,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Seventh cervical vertebra",
+      "offset": 371568,
+      "count": 1740,
+      "originalCount": 2820,
+      "candidateMaxDisplacementUnits": 62.59,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Seventh thoracic vertebra",
+      "offset": 375048,
+      "count": 2262,
+      "originalCount": 3834,
+      "candidateMaxDisplacementUnits": 59.76,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Sixth cervical vertebra",
+      "offset": 379572,
+      "count": 1812,
+      "originalCount": 2844,
+      "candidateMaxDisplacementUnits": 66.35,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Sixth thoracic vertebra",
+      "offset": 383196,
+      "count": 1968,
+      "originalCount": 3402,
+      "candidateMaxDisplacementUnits": 59.94,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Sphenoid bone",
+      "offset": 387132,
+      "count": 5643,
+      "originalCount": 8964,
+      "candidateMaxDisplacementUnits": 74.6,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Tenth thoracic vertebra",
+      "offset": 398418,
+      "count": 2280,
+      "originalCount": 3942,
+      "candidateMaxDisplacementUnits": 70.52,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Third cervical vertebra",
+      "offset": 402978,
+      "count": 1572,
+      "originalCount": 2724,
+      "candidateMaxDisplacementUnits": 65.22,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Third lumbar vertebra",
+      "offset": 406122,
+      "count": 2679,
+      "originalCount": 4818,
+      "candidateMaxDisplacementUnits": 73.66,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Third thoracic vertebra",
+      "offset": 411480,
+      "count": 1680,
+      "originalCount": 3138,
+      "candidateMaxDisplacementUnits": 83.1,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Twelfth thoracic vertebra",
+      "offset": 414840,
+      "count": 2526,
+      "originalCount": 4020,
+      "candidateMaxDisplacementUnits": 63.73,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Lateral head of left flexor hallucis brevis",
+      "offset": 419892,
+      "count": 1050,
+      "originalCount": 1632,
+      "candidateMaxDisplacementUnits": 71.85,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Lateral head of right flexor hallucis brevis",
+      "offset": 421992,
+      "count": 1068,
+      "originalCount": 1632,
+      "candidateMaxDisplacementUnits": 71.85,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left adductor brevis",
+      "offset": 424128,
+      "count": 1107,
+      "originalCount": 1404,
+      "candidateMaxDisplacementUnits": 55.83,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left adductor minimus",
+      "offset": 426342,
+      "count": 1260,
+      "originalCount": 1878,
+      "candidateMaxDisplacementUnits": 66.17,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left flexor digitorum longus",
+      "offset": 428862,
+      "count": 3321,
+      "originalCount": 3840,
+      "candidateMaxDisplacementUnits": 71.25,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left flexor digitorum profundus",
+      "offset": 435504,
+      "count": 3981,
+      "originalCount": 4626,
+      "candidateMaxDisplacementUnits": 63.85,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left flexor hallucis longus",
+      "offset": 443466,
+      "count": 2376,
+      "originalCount": 2646,
+      "candidateMaxDisplacementUnits": 54.43,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left flexor pollicis longus",
+      "offset": 448218,
+      "count": 1143,
+      "originalCount": 1356,
+      "candidateMaxDisplacementUnits": 59.0,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left gluteus minimus",
+      "offset": 450504,
+      "count": 3069,
+      "originalCount": 4026,
+      "candidateMaxDisplacementUnits": 57.07,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left iliacus",
+      "offset": 456642,
+      "count": 2463,
+      "originalCount": 2712,
+      "candidateMaxDisplacementUnits": 54.77,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left iliocostalis cervicis",
+      "offset": 461568,
+      "count": 2094,
+      "originalCount": 2946,
+      "candidateMaxDisplacementUnits": 65.34,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left iliocostalis lumborum",
+      "offset": 465756,
+      "count": 10569,
+      "originalCount": 15234,
+      "candidateMaxDisplacementUnits": 61.63,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left iliocostalis thoracis",
+      "offset": 486894,
+      "count": 4944,
+      "originalCount": 8034,
+      "candidateMaxDisplacementUnits": 73.38,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left inferior head of lateral pterygoid",
+      "offset": 496782,
+      "count": 972,
+      "originalCount": 1950,
+      "candidateMaxDisplacementUnits": 52.11,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left internal oblique",
+      "offset": 498726,
+      "count": 11151,
+      "originalCount": 12000,
+      "candidateMaxDisplacementUnits": 62.63,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left longissimus capitis",
+      "offset": 521028,
+      "count": 1587,
+      "originalCount": 2166,
+      "candidateMaxDisplacementUnits": 57.17,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left longissimus cervicis",
+      "offset": 524202,
+      "count": 1818,
+      "originalCount": 2700,
+      "candidateMaxDisplacementUnits": 58.83,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left longissimus thoracis",
+      "offset": 527838,
+      "count": 11241,
+      "originalCount": 14358,
+      "candidateMaxDisplacementUnits": 61.52,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left medial pterygoid",
+      "offset": 550320,
+      "count": 1884,
+      "originalCount": 2976,
+      "candidateMaxDisplacementUnits": 46.45,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left multifidus cervicis",
+      "offset": 554088,
+      "count": 2892,
+      "originalCount": 4170,
+      "candidateMaxDisplacementUnits": 63.21,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left multifidus lumborum",
+      "offset": 559872,
+      "count": 5607,
+      "originalCount": 8460,
+      "candidateMaxDisplacementUnits": 66.02,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left multifidus thoracis",
+      "offset": 571086,
+      "count": 7119,
+      "originalCount": 11706,
+      "candidateMaxDisplacementUnits": 70.29,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left obliquus capitis superior",
+      "offset": 585324,
+      "count": 897,
+      "originalCount": 1332,
+      "candidateMaxDisplacementUnits": 58.68,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left obturator internus",
+      "offset": 587118,
+      "count": 1950,
+      "originalCount": 2364,
+      "candidateMaxDisplacementUnits": 57.77,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left pectoralis minor",
+      "offset": 591018,
+      "count": 5022,
+      "originalCount": 9072,
+      "candidateMaxDisplacementUnits": 68.68,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left plantaris",
+      "offset": 601062,
+      "count": 2178,
+      "originalCount": 2406,
+      "candidateMaxDisplacementUnits": 50.88,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left pronator quadratus",
+      "offset": 605418,
+      "count": 1311,
+      "originalCount": 1734,
+      "candidateMaxDisplacementUnits": 53.04,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left psoas major",
+      "offset": 608040,
+      "count": 4146,
+      "originalCount": 4704,
+      "candidateMaxDisplacementUnits": 60.55,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left quadratus lumborum",
+      "offset": 616332,
+      "count": 5940,
+      "originalCount": 8496,
+      "candidateMaxDisplacementUnits": 61.16,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left rectus capitis posterior major",
+      "offset": 628212,
+      "count": 1167,
+      "originalCount": 1500,
+      "candidateMaxDisplacementUnits": 51.23,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left rhomboid major",
+      "offset": 630546,
+      "count": 3882,
+      "originalCount": 6912,
+      "candidateMaxDisplacementUnits": 66.16,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left rhomboid minor",
+      "offset": 638310,
+      "count": 1350,
+      "originalCount": 2112,
+      "candidateMaxDisplacementUnits": 62.36,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left rotatores",
+      "offset": 641010,
+      "count": 9720,
+      "originalCount": 12000,
+      "candidateMaxDisplacementUnits": 63.73,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left scalenus anterior",
+      "offset": 660450,
+      "count": 1452,
+      "originalCount": 2490,
+      "candidateMaxDisplacementUnits": 59.18,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left scalenus medius",
+      "offset": 663354,
+      "count": 2340,
+      "originalCount": 3900,
+      "candidateMaxDisplacementUnits": 61.43,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left scalenus posterior",
+      "offset": 668034,
+      "count": 1590,
+      "originalCount": 2640,
+      "candidateMaxDisplacementUnits": 62.47,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left semispinalis capitis",
+      "offset": 671214,
+      "count": 1497,
+      "originalCount": 1800,
+      "candidateMaxDisplacementUnits": 42.65,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left semispinalis cervicis",
+      "offset": 674208,
+      "count": 2421,
+      "originalCount": 3258,
+      "candidateMaxDisplacementUnits": 57.08,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left semispinalis thoracis",
+      "offset": 679050,
+      "count": 3762,
+      "originalCount": 4914,
+      "candidateMaxDisplacementUnits": 68.72,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left serratus posterior inferior",
+      "offset": 686574,
+      "count": 8712,
+      "originalCount": 12636,
+      "candidateMaxDisplacementUnits": 67.72,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left serratus posterior superior",
+      "offset": 703998,
+      "count": 4935,
+      "originalCount": 8688,
+      "candidateMaxDisplacementUnits": 69.56,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left spinalis thoracis",
+      "offset": 713868,
+      "count": 4668,
+      "originalCount": 7098,
+      "candidateMaxDisplacementUnits": 61.85,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left splenius cervicis",
+      "offset": 723204,
+      "count": 4041,
+      "originalCount": 6000,
+      "candidateMaxDisplacementUnits": 66.71,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left subclavius",
+      "offset": 731286,
+      "count": 981,
+      "originalCount": 1572,
+      "candidateMaxDisplacementUnits": 56.6,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left subscapularis",
+      "offset": 733248,
+      "count": 1188,
+      "originalCount": 1398,
+      "candidateMaxDisplacementUnits": 58.11,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left superior head of lateral pterygoid",
+      "offset": 735624,
+      "count": 690,
+      "originalCount": 1356,
+      "candidateMaxDisplacementUnits": 62.38,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left supinator",
+      "offset": 737004,
+      "count": 2121,
+      "originalCount": 2982,
+      "candidateMaxDisplacementUnits": 60.86,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left tibialis posterior",
+      "offset": 741246,
+      "count": 4125,
+      "originalCount": 4854,
+      "candidateMaxDisplacementUnits": 50.69,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left transversus abdominis",
+      "offset": 749496,
+      "count": 11286,
+      "originalCount": 12000,
+      "candidateMaxDisplacementUnits": 70.52,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left vastus intermedius",
+      "offset": 772068,
+      "count": 3531,
+      "originalCount": 4086,
+      "candidateMaxDisplacementUnits": 63.66,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right adductor brevis",
+      "offset": 779130,
+      "count": 1101,
+      "originalCount": 1404,
+      "candidateMaxDisplacementUnits": 55.9,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right adductor minimus",
+      "offset": 781332,
+      "count": 1272,
+      "originalCount": 1878,
+      "candidateMaxDisplacementUnits": 55.5,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right deep part of masseter",
+      "offset": 783876,
+      "count": 3387,
+      "originalCount": 5964,
+      "candidateMaxDisplacementUnits": 51.44,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right flexor digitorum longus",
+      "offset": 790650,
+      "count": 3303,
+      "originalCount": 3840,
+      "candidateMaxDisplacementUnits": 71.25,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right flexor digitorum profundus",
+      "offset": 797256,
+      "count": 3927,
+      "originalCount": 4626,
+      "candidateMaxDisplacementUnits": 63.85,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right flexor hallucis longus",
+      "offset": 805110,
+      "count": 2394,
+      "originalCount": 2646,
+      "candidateMaxDisplacementUnits": 57.95,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right flexor pollicis longus",
+      "offset": 809898,
+      "count": 1143,
+      "originalCount": 1356,
+      "candidateMaxDisplacementUnits": 59.81,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right gluteus minimus",
+      "offset": 812184,
+      "count": 3132,
+      "originalCount": 4026,
+      "candidateMaxDisplacementUnits": 61.07,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right iliacus",
+      "offset": 818448,
+      "count": 2439,
+      "originalCount": 2712,
+      "candidateMaxDisplacementUnits": 54.77,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right iliocostalis cervicis",
+      "offset": 823326,
+      "count": 2094,
+      "originalCount": 2946,
+      "candidateMaxDisplacementUnits": 62.97,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right iliocostalis thoracis",
+      "offset": 827514,
+      "count": 4740,
+      "originalCount": 8034,
+      "candidateMaxDisplacementUnits": 73.38,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right inferior head of lateral pterygoid",
+      "offset": 836994,
+      "count": 918,
+      "originalCount": 1950,
+      "candidateMaxDisplacementUnits": 64.9,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right internal oblique",
+      "offset": 838830,
+      "count": 11151,
+      "originalCount": 12000,
+      "candidateMaxDisplacementUnits": 59.41,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right longissimus capitis",
+      "offset": 861132,
+      "count": 1635,
+      "originalCount": 2166,
+      "candidateMaxDisplacementUnits": 57.17,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right longissimus cervicis",
+      "offset": 864402,
+      "count": 1812,
+      "originalCount": 2700,
+      "candidateMaxDisplacementUnits": 55.01,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right longissimus thoracis",
+      "offset": 868026,
+      "count": 11073,
+      "originalCount": 14358,
+      "candidateMaxDisplacementUnits": 61.52,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right medial pterygoid",
+      "offset": 890172,
+      "count": 1974,
+      "originalCount": 2976,
+      "candidateMaxDisplacementUnits": 46.45,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right multifidus cervicis",
+      "offset": 894120,
+      "count": 2958,
+      "originalCount": 4170,
+      "candidateMaxDisplacementUnits": 68.03,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right multifidus lumborum",
+      "offset": 900036,
+      "count": 5547,
+      "originalCount": 8460,
+      "candidateMaxDisplacementUnits": 66.02,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right multifidus thoracis",
+      "offset": 911130,
+      "count": 6891,
+      "originalCount": 11706,
+      "candidateMaxDisplacementUnits": 70.29,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right obliquus capitis superior",
+      "offset": 924912,
+      "count": 879,
+      "originalCount": 1332,
+      "candidateMaxDisplacementUnits": 58.68,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right obturator internus",
+      "offset": 926670,
+      "count": 1944,
+      "originalCount": 2364,
+      "candidateMaxDisplacementUnits": 60.67,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right pectoralis minor",
+      "offset": 930558,
+      "count": 5052,
+      "originalCount": 9072,
+      "candidateMaxDisplacementUnits": 63.06,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right plantaris",
+      "offset": 940662,
+      "count": 2166,
+      "originalCount": 2406,
+      "candidateMaxDisplacementUnits": 56.82,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right pronator quadratus",
+      "offset": 944994,
+      "count": 1305,
+      "originalCount": 1734,
+      "candidateMaxDisplacementUnits": 53.04,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right psoas major",
+      "offset": 947604,
+      "count": 4104,
+      "originalCount": 4704,
+      "candidateMaxDisplacementUnits": 60.55,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right quadratus lumborum",
+      "offset": 955812,
+      "count": 5862,
+      "originalCount": 8496,
+      "candidateMaxDisplacementUnits": 62.87,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right rectus capitis posterior major",
+      "offset": 967536,
+      "count": 1167,
+      "originalCount": 1500,
+      "candidateMaxDisplacementUnits": 51.23,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right rhomboid major",
+      "offset": 969870,
+      "count": 3960,
+      "originalCount": 6912,
+      "candidateMaxDisplacementUnits": 65.76,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right rhomboid minor",
+      "offset": 977790,
+      "count": 1356,
+      "originalCount": 2112,
+      "candidateMaxDisplacementUnits": 62.36,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right rotatores",
+      "offset": 980502,
+      "count": 9702,
+      "originalCount": 12000,
+      "candidateMaxDisplacementUnits": 60.7,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right scalenus anterior",
+      "offset": 999906,
+      "count": 1437,
+      "originalCount": 2490,
+      "candidateMaxDisplacementUnits": 60.12,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right scalenus medius",
+      "offset": 1002780,
+      "count": 2358,
+      "originalCount": 3900,
+      "candidateMaxDisplacementUnits": 57.35,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right semispinalis capitis",
+      "offset": 1007496,
+      "count": 1503,
+      "originalCount": 1800,
+      "candidateMaxDisplacementUnits": 42.65,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right semispinalis cervicis",
+      "offset": 1010502,
+      "count": 2463,
+      "originalCount": 3258,
+      "candidateMaxDisplacementUnits": 57.08,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right semispinalis thoracis",
+      "offset": 1015428,
+      "count": 3651,
+      "originalCount": 4914,
+      "candidateMaxDisplacementUnits": 71.46,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right serratus posterior inferior",
+      "offset": 1022730,
+      "count": 8835,
+      "originalCount": 12636,
+      "candidateMaxDisplacementUnits": 65.59,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right serratus posterior superior",
+      "offset": 1040400,
+      "count": 4875,
+      "originalCount": 8688,
+      "candidateMaxDisplacementUnits": 71.95,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right spinalis thoracis",
+      "offset": 1050150,
+      "count": 4575,
+      "originalCount": 7098,
+      "candidateMaxDisplacementUnits": 61.85,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right splenius cervicis",
+      "offset": 1059300,
+      "count": 3897,
+      "originalCount": 6000,
+      "candidateMaxDisplacementUnits": 66.71,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right subclavius",
+      "offset": 1067094,
+      "count": 948,
+      "originalCount": 1572,
+      "candidateMaxDisplacementUnits": 56.6,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right subscapularis",
+      "offset": 1068990,
+      "count": 1194,
+      "originalCount": 1398,
+      "candidateMaxDisplacementUnits": 58.11,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right supinator",
+      "offset": 1071378,
+      "count": 2151,
+      "originalCount": 2982,
+      "candidateMaxDisplacementUnits": 58.91,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right tibialis posterior",
+      "offset": 1075680,
+      "count": 4011,
+      "originalCount": 4854,
+      "candidateMaxDisplacementUnits": 56.33,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right transversus abdominis",
+      "offset": 1083702,
+      "count": 11304,
+      "originalCount": 12000,
+      "candidateMaxDisplacementUnits": 70.52,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right vastus intermedius",
+      "offset": 1106310,
+      "count": 3519,
+      "originalCount": 4086,
+      "candidateMaxDisplacementUnits": 63.66,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Short head of left biceps femoris",
+      "offset": 1113348,
+      "count": 1527,
+      "originalCount": 1656,
+      "candidateMaxDisplacementUnits": 58.2,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Short head of right biceps femoris",
+      "offset": 1116402,
+      "count": 1545,
+      "originalCount": 1656,
+      "candidateMaxDisplacementUnits": 58.2,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Abdominal part of left pectoralis major",
+      "offset": 1119492,
+      "count": 1674,
+      "originalCount": 2070,
+      "candidateMaxDisplacementUnits": 69.33,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Abdominal part of right pectoralis major",
+      "offset": 1122840,
+      "count": 1710,
+      "originalCount": 2070,
+      "candidateMaxDisplacementUnits": 69.33,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Abductor digiti minimi of left foot",
+      "offset": 1126260,
+      "count": 1137,
+      "originalCount": 1698,
+      "candidateMaxDisplacementUnits": 60.67,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Abductor digiti minimi of right foot",
+      "offset": 1128534,
+      "count": 1134,
+      "originalCount": 1698,
+      "candidateMaxDisplacementUnits": 59.48,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Acromial part of left deltoid",
+      "offset": 1130802,
+      "count": 1596,
+      "originalCount": 1752,
+      "candidateMaxDisplacementUnits": 56.41,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Acromial part of right deltoid",
+      "offset": 1133994,
+      "count": 1590,
+      "originalCount": 1752,
+      "candidateMaxDisplacementUnits": 56.41,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Ascending part of left trapezius",
+      "offset": 1137174,
+      "count": 9063,
+      "originalCount": 14166,
+      "candidateMaxDisplacementUnits": 72.28,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Ascending part of right trapezius",
+      "offset": 1155300,
+      "count": 9228,
+      "originalCount": 14166,
+      "candidateMaxDisplacementUnits": 77.79,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Clavicular part of left deltoid",
+      "offset": 1173756,
+      "count": 2559,
+      "originalCount": 2952,
+      "candidateMaxDisplacementUnits": 49.28,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Clavicular part of left pectoralis major",
+      "offset": 1178874,
+      "count": 1947,
+      "originalCount": 2490,
+      "candidateMaxDisplacementUnits": 67.1,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Clavicular part of right deltoid",
+      "offset": 1182768,
+      "count": 2532,
+      "originalCount": 2952,
+      "candidateMaxDisplacementUnits": 49.74,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Clavicular part of right pectoralis major",
+      "offset": 1187832,
+      "count": 1977,
+      "originalCount": 2490,
+      "candidateMaxDisplacementUnits": 64.57,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Descending part of left trapezius",
+      "offset": 1191786,
+      "count": 6846,
+      "originalCount": 9570,
+      "candidateMaxDisplacementUnits": 69.84,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Descending part of right trapezius",
+      "offset": 1205478,
+      "count": 6891,
+      "originalCount": 9570,
+      "candidateMaxDisplacementUnits": 64.93,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Flexor retinaculum of left wrist",
+      "offset": 1219260,
+      "count": 1506,
+      "originalCount": 2586,
+      "candidateMaxDisplacementUnits": 49.66,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Flexor retinaculum of right wrist",
+      "offset": 1222272,
+      "count": 1350,
+      "originalCount": 2586,
+      "candidateMaxDisplacementUnits": 53.0,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Humeral head of left flexor carpi ulnaris",
+      "offset": 1224972,
+      "count": 2826,
+      "originalCount": 3576,
+      "candidateMaxDisplacementUnits": 62.04,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Humeral head of left pronator teres",
+      "offset": 1230624,
+      "count": 1962,
+      "originalCount": 2448,
+      "candidateMaxDisplacementUnits": 62.21,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Humeral head of right flexor carpi ulnaris",
+      "offset": 1234548,
+      "count": 2889,
+      "originalCount": 3576,
+      "candidateMaxDisplacementUnits": 60.21,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Humeral head of right pronator teres",
+      "offset": 1240326,
+      "count": 1944,
+      "originalCount": 2448,
+      "candidateMaxDisplacementUnits": 62.21,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Lateral head of left gastrocnemius",
+      "offset": 1244214,
+      "count": 3624,
+      "originalCount": 4116,
+      "candidateMaxDisplacementUnits": 56.3,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Lateral head of left triceps brachii",
+      "offset": 1251462,
+      "count": 2961,
+      "originalCount": 3516,
+      "candidateMaxDisplacementUnits": 65.58,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Lateral head of right gastrocnemius",
+      "offset": 1257384,
+      "count": 3678,
+      "originalCount": 4116,
+      "candidateMaxDisplacementUnits": 52.36,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Lateral head of right triceps brachii",
+      "offset": 1264740,
+      "count": 2955,
+      "originalCount": 3516,
+      "candidateMaxDisplacementUnits": 65.58,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left abductor hallucis",
+      "offset": 1270650,
+      "count": 1059,
+      "originalCount": 1434,
+      "candidateMaxDisplacementUnits": 53.85,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left abductor pollicis longus",
+      "offset": 1272768,
+      "count": 1863,
+      "originalCount": 2514,
+      "candidateMaxDisplacementUnits": 56.65,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left adductor longus",
+      "offset": 1276494,
+      "count": 2925,
+      "originalCount": 3528,
+      "candidateMaxDisplacementUnits": 58.68,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left adductor magnus",
+      "offset": 1282344,
+      "count": 6141,
+      "originalCount": 8058,
+      "candidateMaxDisplacementUnits": 62.3,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left anconeus",
+      "offset": 1294626,
+      "count": 1365,
+      "originalCount": 1722,
+      "candidateMaxDisplacementUnits": 48.76,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left brachialis",
+      "offset": 1297356,
+      "count": 2130,
+      "originalCount": 2352,
+      "candidateMaxDisplacementUnits": 58.6,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left brachioradialis",
+      "offset": 1301616,
+      "count": 5349,
+      "originalCount": 6576,
+      "candidateMaxDisplacementUnits": 55.3,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left calcaneal tendon",
+      "offset": 1312314,
+      "count": 3603,
+      "originalCount": 5196,
+      "candidateMaxDisplacementUnits": 65.04,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left extensor carpi radialis brevis",
+      "offset": 1319520,
+      "count": 2304,
+      "originalCount": 2826,
+      "candidateMaxDisplacementUnits": 54.58,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left extensor carpi radialis longus",
+      "offset": 1324128,
+      "count": 2793,
+      "originalCount": 3336,
+      "candidateMaxDisplacementUnits": 49.49,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left extensor carpi ulnaris",
+      "offset": 1329714,
+      "count": 2127,
+      "originalCount": 2622,
+      "candidateMaxDisplacementUnits": 57.45,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left extensor carpi ulnaris (2)",
+      "offset": 1333968,
+      "count": 1311,
+      "originalCount": 1614,
+      "candidateMaxDisplacementUnits": 50.81,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left extensor digiti minimi",
+      "offset": 1336590,
+      "count": 1593,
+      "originalCount": 1932,
+      "candidateMaxDisplacementUnits": 50.28,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left extensor digitorum",
+      "offset": 1339776,
+      "count": 4620,
+      "originalCount": 5796,
+      "candidateMaxDisplacementUnits": 60.78,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left extensor digitorum longus",
+      "offset": 1349016,
+      "count": 4863,
+      "originalCount": 6072,
+      "candidateMaxDisplacementUnits": 59.97,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left extensor hallucis brevis",
+      "offset": 1358742,
+      "count": 1191,
+      "originalCount": 1644,
+      "candidateMaxDisplacementUnits": 52.05,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left extensor hallucis longus",
+      "offset": 1361124,
+      "count": 1683,
+      "originalCount": 2226,
+      "candidateMaxDisplacementUnits": 59.67,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left extensor pollicis brevis",
+      "offset": 1364490,
+      "count": 996,
+      "originalCount": 1338,
+      "candidateMaxDisplacementUnits": 54.35,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left extensor pollicis longus",
+      "offset": 1366482,
+      "count": 1464,
+      "originalCount": 1788,
+      "candidateMaxDisplacementUnits": 57.59,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left external oblique",
+      "offset": 1369410,
+      "count": 100377,
+      "originalCount": 142854,
+      "candidateMaxDisplacementUnits": 79.18,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left fibularis brevis",
+      "offset": 1570164,
+      "count": 1920,
+      "originalCount": 2364,
+      "candidateMaxDisplacementUnits": 54.5,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left fibularis longus",
+      "offset": 1574004,
+      "count": 3960,
+      "originalCount": 5202,
+      "candidateMaxDisplacementUnits": 59.62,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left fibularis tertius",
+      "offset": 1581924,
+      "count": 1341,
+      "originalCount": 1884,
+      "candidateMaxDisplacementUnits": 65.05,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left flexor carpi radialis",
+      "offset": 1584606,
+      "count": 1392,
+      "originalCount": 1542,
+      "candidateMaxDisplacementUnits": 71.95,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left flexor digitorum brevis",
+      "offset": 1587390,
+      "count": 2502,
+      "originalCount": 3264,
+      "candidateMaxDisplacementUnits": 76.48,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left flexor digitorum superficialis",
+      "offset": 1592394,
+      "count": 8484,
+      "originalCount": 11730,
+      "candidateMaxDisplacementUnits": 69.58,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left gluteus maximus",
+      "offset": 1609362,
+      "count": 2949,
+      "originalCount": 3282,
+      "candidateMaxDisplacementUnits": 54.96,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left gluteus medius",
+      "offset": 1615260,
+      "count": 3780,
+      "originalCount": 4530,
+      "candidateMaxDisplacementUnits": 61.15,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left gracilis",
+      "offset": 1622820,
+      "count": 3738,
+      "originalCount": 4266,
+      "candidateMaxDisplacementUnits": 66.14,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left iliotibial tract",
+      "offset": 1630296,
+      "count": 17388,
+      "originalCount": 23172,
+      "candidateMaxDisplacementUnits": 73.05,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left latissimus dorsi",
+      "offset": 1665072,
+      "count": 34917,
+      "originalCount": 48000,
+      "candidateMaxDisplacementUnits": 78.75,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left levator labii superioris",
+      "offset": 1734906,
+      "count": 1317,
+      "originalCount": 3240,
+      "candidateMaxDisplacementUnits": 57.91,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left levator scapulae",
+      "offset": 1737540,
+      "count": 3093,
+      "originalCount": 4452,
+      "candidateMaxDisplacementUnits": 63.55,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left omohyoid",
+      "offset": 1743726,
+      "count": 3528,
+      "originalCount": 7230,
+      "candidateMaxDisplacementUnits": 73.55,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left palmaris longus",
+      "offset": 1750782,
+      "count": 5028,
+      "originalCount": 6654,
+      "candidateMaxDisplacementUnits": 59.51,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left palpebral part of orbicularis oculi",
+      "offset": 1760838,
+      "count": 1578,
+      "originalCount": 4980,
+      "candidateMaxDisplacementUnits": 70.21,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left pectineus",
+      "offset": 1763994,
+      "count": 1488,
+      "originalCount": 1860,
+      "candidateMaxDisplacementUnits": 65.51,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left posterior layer of thoracolumbar fascia",
+      "offset": 1766970,
+      "count": 2799,
+      "originalCount": 3756,
+      "candidateMaxDisplacementUnits": 66.76,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left rectus femoris",
+      "offset": 1772568,
+      "count": 6612,
+      "originalCount": 7674,
+      "candidateMaxDisplacementUnits": 64.6,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left risorius",
+      "offset": 1785792,
+      "count": 2445,
+      "originalCount": 3552,
+      "candidateMaxDisplacementUnits": 51.09,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left sartorius",
+      "offset": 1790682,
+      "count": 3891,
+      "originalCount": 4644,
+      "candidateMaxDisplacementUnits": 55.09,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left semimembranosus",
+      "offset": 1798464,
+      "count": 5319,
+      "originalCount": 6222,
+      "candidateMaxDisplacementUnits": 70.68,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left semitendinosus",
+      "offset": 1809102,
+      "count": 3162,
+      "originalCount": 3660,
+      "candidateMaxDisplacementUnits": 57.6,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left serratus anterior",
+      "offset": 1815426,
+      "count": 44829,
+      "originalCount": 65988,
+      "candidateMaxDisplacementUnits": 70.01,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left soleus",
+      "offset": 1905084,
+      "count": 4959,
+      "originalCount": 5946,
+      "candidateMaxDisplacementUnits": 65.51,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left sternocleidomastoid",
+      "offset": 1915002,
+      "count": 8418,
+      "originalCount": 13800,
+      "candidateMaxDisplacementUnits": 72.01,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left sternohyoid",
+      "offset": 1931838,
+      "count": 2157,
+      "originalCount": 4152,
+      "candidateMaxDisplacementUnits": 65.57,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left sternothyroid",
+      "offset": 1936152,
+      "count": 1731,
+      "originalCount": 3492,
+      "candidateMaxDisplacementUnits": 76.77,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left tensor fasciae latae",
+      "offset": 1939614,
+      "count": 1449,
+      "originalCount": 1692,
+      "candidateMaxDisplacementUnits": 51.56,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left teres major",
+      "offset": 1942512,
+      "count": 1125,
+      "originalCount": 1404,
+      "candidateMaxDisplacementUnits": 59.45,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left thyrohyoid",
+      "offset": 1944762,
+      "count": 1059,
+      "originalCount": 1938,
+      "candidateMaxDisplacementUnits": 67.92,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left tibialis anterior",
+      "offset": 1946880,
+      "count": 2781,
+      "originalCount": 3354,
+      "candidateMaxDisplacementUnits": 59.28,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left vastus lateralis",
+      "offset": 1952442,
+      "count": 7539,
+      "originalCount": 9024,
+      "candidateMaxDisplacementUnits": 54.49,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left vastus medialis",
+      "offset": 1967520,
+      "count": 5019,
+      "originalCount": 6144,
+      "candidateMaxDisplacementUnits": 68.32,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Left zygomaticus minor",
+      "offset": 1977558,
+      "count": 1206,
+      "originalCount": 2592,
+      "candidateMaxDisplacementUnits": 49.59,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Linea alba",
+      "offset": 1979970,
+      "count": 2214,
+      "originalCount": 2682,
+      "candidateMaxDisplacementUnits": 53.24,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Long head of left biceps brachii",
+      "offset": 1984398,
+      "count": 1806,
+      "originalCount": 1908,
+      "candidateMaxDisplacementUnits": 53.34,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Long head of left biceps femoris",
+      "offset": 1988010,
+      "count": 5880,
+      "originalCount": 6894,
+      "candidateMaxDisplacementUnits": 60.28,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Long head of left triceps brachii",
+      "offset": 1999770,
+      "count": 1893,
+      "originalCount": 2142,
+      "candidateMaxDisplacementUnits": 55.33,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Long head of right biceps brachii",
+      "offset": 2003556,
+      "count": 1818,
+      "originalCount": 1908,
+      "candidateMaxDisplacementUnits": 47.27,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Long head of right biceps femoris",
+      "offset": 2007192,
+      "count": 5964,
+      "originalCount": 6894,
+      "candidateMaxDisplacementUnits": 60.28,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Long head of right triceps brachii",
+      "offset": 2019120,
+      "count": 1926,
+      "originalCount": 2142,
+      "candidateMaxDisplacementUnits": 55.33,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Medial head of left gastrocnemius",
+      "offset": 2022972,
+      "count": 4524,
+      "originalCount": 5178,
+      "candidateMaxDisplacementUnits": 60.11,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Medial head of right gastrocnemius",
+      "offset": 2032020,
+      "count": 4548,
+      "originalCount": 5178,
+      "candidateMaxDisplacementUnits": 60.11,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right abductor hallucis",
+      "offset": 2041116,
+      "count": 1023,
+      "originalCount": 1434,
+      "candidateMaxDisplacementUnits": 60.03,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right abductor pollicis longus",
+      "offset": 2043162,
+      "count": 1857,
+      "originalCount": 2514,
+      "candidateMaxDisplacementUnits": 61.72,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right adductor longus",
+      "offset": 2046876,
+      "count": 2913,
+      "originalCount": 3528,
+      "candidateMaxDisplacementUnits": 58.68,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right adductor magnus",
+      "offset": 2052702,
+      "count": 6135,
+      "originalCount": 8058,
+      "candidateMaxDisplacementUnits": 62.3,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right anconeus",
+      "offset": 2064972,
+      "count": 1392,
+      "originalCount": 1722,
+      "candidateMaxDisplacementUnits": 48.76,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right brachialis",
+      "offset": 2067756,
+      "count": 2112,
+      "originalCount": 2352,
+      "candidateMaxDisplacementUnits": 58.6,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right brachioradialis",
+      "offset": 2071980,
+      "count": 5352,
+      "originalCount": 6576,
+      "candidateMaxDisplacementUnits": 55.3,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right calcaneal tendon",
+      "offset": 2082684,
+      "count": 3576,
+      "originalCount": 5196,
+      "candidateMaxDisplacementUnits": 61.23,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right depressor anguli oris",
+      "offset": 2089836,
+      "count": 2121,
+      "originalCount": 3564,
+      "candidateMaxDisplacementUnits": 67.15,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right extensor carpi radialis brevis",
+      "offset": 2094078,
+      "count": 2334,
+      "originalCount": 2826,
+      "candidateMaxDisplacementUnits": 50.02,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right extensor carpi radialis longus",
+      "offset": 2098746,
+      "count": 2787,
+      "originalCount": 3336,
+      "candidateMaxDisplacementUnits": 56.01,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right extensor carpi ulnaris",
+      "offset": 2104320,
+      "count": 2067,
+      "originalCount": 2622,
+      "candidateMaxDisplacementUnits": 57.45,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right extensor carpi ulnaris (2)",
+      "offset": 2108454,
+      "count": 1329,
+      "originalCount": 1614,
+      "candidateMaxDisplacementUnits": 50.81,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right extensor digiti minimi",
+      "offset": 2111112,
+      "count": 1587,
+      "originalCount": 1932,
+      "candidateMaxDisplacementUnits": 50.28,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right extensor digitorum",
+      "offset": 2114286,
+      "count": 4641,
+      "originalCount": 5796,
+      "candidateMaxDisplacementUnits": 54.65,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right extensor digitorum longus",
+      "offset": 2123568,
+      "count": 4866,
+      "originalCount": 6072,
+      "candidateMaxDisplacementUnits": 59.97,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right extensor hallucis brevis",
+      "offset": 2133300,
+      "count": 1185,
+      "originalCount": 1644,
+      "candidateMaxDisplacementUnits": 56.24,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right extensor hallucis longus",
+      "offset": 2135670,
+      "count": 1671,
+      "originalCount": 2226,
+      "candidateMaxDisplacementUnits": 59.67,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right extensor pollicis brevis",
+      "offset": 2139012,
+      "count": 990,
+      "originalCount": 1338,
+      "candidateMaxDisplacementUnits": 54.35,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right extensor pollicis longus",
+      "offset": 2140992,
+      "count": 1452,
+      "originalCount": 1788,
+      "candidateMaxDisplacementUnits": 57.14,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right external oblique",
+      "offset": 2143896,
+      "count": 100950,
+      "originalCount": 142854,
+      "candidateMaxDisplacementUnits": 74.09,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right fibularis brevis",
+      "offset": 2345796,
+      "count": 1923,
+      "originalCount": 2364,
+      "candidateMaxDisplacementUnits": 63.71,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right fibularis longus",
+      "offset": 2349642,
+      "count": 3993,
+      "originalCount": 5202,
+      "candidateMaxDisplacementUnits": 59.62,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right fibularis tertius",
+      "offset": 2357628,
+      "count": 1428,
+      "originalCount": 1884,
+      "candidateMaxDisplacementUnits": 56.75,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right flexor carpi radialis",
+      "offset": 2360484,
+      "count": 1404,
+      "originalCount": 1542,
+      "candidateMaxDisplacementUnits": 51.23,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right flexor digitorum brevis",
+      "offset": 2363292,
+      "count": 2520,
+      "originalCount": 3264,
+      "candidateMaxDisplacementUnits": 76.48,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right flexor digitorum superficialis",
+      "offset": 2368332,
+      "count": 8445,
+      "originalCount": 11730,
+      "candidateMaxDisplacementUnits": 69.58,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right gluteus maximus",
+      "offset": 2385222,
+      "count": 2961,
+      "originalCount": 3282,
+      "candidateMaxDisplacementUnits": 54.96,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right gluteus medius",
+      "offset": 2391144,
+      "count": 3798,
+      "originalCount": 4530,
+      "candidateMaxDisplacementUnits": 57.88,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right gracilis",
+      "offset": 2398740,
+      "count": 3738,
+      "originalCount": 4266,
+      "candidateMaxDisplacementUnits": 66.14,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right iliotibial tract",
+      "offset": 2406216,
+      "count": 17838,
+      "originalCount": 23172,
+      "candidateMaxDisplacementUnits": 61.99,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right latissimus dorsi",
+      "offset": 2441892,
+      "count": 34788,
+      "originalCount": 48000,
+      "candidateMaxDisplacementUnits": 78.75,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right levator labii superioris",
+      "offset": 2511468,
+      "count": 1134,
+      "originalCount": 3240,
+      "candidateMaxDisplacementUnits": 65.95,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right levator scapulae",
+      "offset": 2513736,
+      "count": 3063,
+      "originalCount": 4452,
+      "candidateMaxDisplacementUnits": 63.55,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right palmaris longus",
+      "offset": 2519862,
+      "count": 5013,
+      "originalCount": 6654,
+      "candidateMaxDisplacementUnits": 61.04,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right palpebral part of orbicularis oculi",
+      "offset": 2529888,
+      "count": 1770,
+      "originalCount": 4980,
+      "candidateMaxDisplacementUnits": 60.07,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right pectineus",
+      "offset": 2533428,
+      "count": 1482,
+      "originalCount": 1860,
+      "candidateMaxDisplacementUnits": 65.51,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right posterior layer of thoracolumbar fascia",
+      "offset": 2536392,
+      "count": 2793,
+      "originalCount": 3756,
+      "candidateMaxDisplacementUnits": 66.76,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right rectus femoris",
+      "offset": 2541978,
+      "count": 6642,
+      "originalCount": 7674,
+      "candidateMaxDisplacementUnits": 66.17,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right sartorius",
+      "offset": 2555262,
+      "count": 3933,
+      "originalCount": 4644,
+      "candidateMaxDisplacementUnits": 58.53,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right semimembranosus",
+      "offset": 2563128,
+      "count": 5319,
+      "originalCount": 6222,
+      "candidateMaxDisplacementUnits": 58.17,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right semitendinosus",
+      "offset": 2573766,
+      "count": 3174,
+      "originalCount": 3660,
+      "candidateMaxDisplacementUnits": 57.6,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right soleus",
+      "offset": 2580114,
+      "count": 4953,
+      "originalCount": 5946,
+      "candidateMaxDisplacementUnits": 74.61,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right sternohyoid",
+      "offset": 2590020,
+      "count": 2232,
+      "originalCount": 4152,
+      "candidateMaxDisplacementUnits": 65.26,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right sternothyroid",
+      "offset": 2594484,
+      "count": 1725,
+      "originalCount": 3492,
+      "candidateMaxDisplacementUnits": 76.77,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right tensor fasciae latae",
+      "offset": 2597934,
+      "count": 1473,
+      "originalCount": 1692,
+      "candidateMaxDisplacementUnits": 41.06,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right teres major",
+      "offset": 2600880,
+      "count": 1125,
+      "originalCount": 1404,
+      "candidateMaxDisplacementUnits": 59.45,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right thyrohyoid",
+      "offset": 2603130,
+      "count": 1059,
+      "originalCount": 1938,
+      "candidateMaxDisplacementUnits": 54.42,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right tibialis anterior",
+      "offset": 2605248,
+      "count": 2802,
+      "originalCount": 3354,
+      "candidateMaxDisplacementUnits": 60.62,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right vastus lateralis",
+      "offset": 2610852,
+      "count": 7491,
+      "originalCount": 9024,
+      "candidateMaxDisplacementUnits": 55.65,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right vastus medialis",
+      "offset": 2625834,
+      "count": 4968,
+      "originalCount": 6144,
+      "candidateMaxDisplacementUnits": 68.32,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right zygomaticus major",
+      "offset": 2635770,
+      "count": 2880,
+      "originalCount": 4782,
+      "candidateMaxDisplacementUnits": 46.05,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Right zygomaticus minor",
+      "offset": 2641530,
+      "count": 1152,
+      "originalCount": 2592,
+      "candidateMaxDisplacementUnits": 51.61,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Set of dorsal interossei of left hand",
+      "offset": 2643834,
+      "count": 2100,
+      "originalCount": 3414,
+      "candidateMaxDisplacementUnits": 58.13,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Set of dorsal interossei of right hand",
+      "offset": 2648034,
+      "count": 2088,
+      "originalCount": 3414,
+      "candidateMaxDisplacementUnits": 58.13,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Set of lumbricals of left hand",
+      "offset": 2652210,
+      "count": 2394,
+      "originalCount": 3588,
+      "candidateMaxDisplacementUnits": 71.45,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Set of lumbricals of right hand",
+      "offset": 2656998,
+      "count": 2385,
+      "originalCount": 3588,
+      "candidateMaxDisplacementUnits": 71.45,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Short head of left biceps brachii",
+      "offset": 2661768,
+      "count": 2058,
+      "originalCount": 2472,
+      "candidateMaxDisplacementUnits": 61.6,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Short head of right biceps brachii",
+      "offset": 2665884,
+      "count": 2082,
+      "originalCount": 2472,
+      "candidateMaxDisplacementUnits": 56.39,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Spinal part of left deltoid",
+      "offset": 2670048,
+      "count": 2271,
+      "originalCount": 2562,
+      "candidateMaxDisplacementUnits": 60.58,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Spinal part of right deltoid",
+      "offset": 2674590,
+      "count": 2259,
+      "originalCount": 2562,
+      "candidateMaxDisplacementUnits": 60.58,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Sternocostal part of left pectoralis major",
+      "offset": 2679108,
+      "count": 7485,
+      "originalCount": 9594,
+      "candidateMaxDisplacementUnits": 84.7,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Sternocostal part of right pectoralis major",
+      "offset": 2694078,
+      "count": 7515,
+      "originalCount": 9594,
+      "candidateMaxDisplacementUnits": 69.93,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Ulnar head of left flexor carpi ulnaris",
+      "offset": 2709108,
+      "count": 1707,
+      "originalCount": 2058,
+      "candidateMaxDisplacementUnits": 61.5,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Ulnar head of left pronator teres",
+      "offset": 2712522,
+      "count": 957,
+      "originalCount": 1404,
+      "candidateMaxDisplacementUnits": 63.6,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Ulnar head of right flexor carpi ulnaris",
+      "offset": 2714436,
+      "count": 1713,
+      "originalCount": 2058,
+      "candidateMaxDisplacementUnits": 61.5,
+      "candidateInvertedOrFlatFaces": 0
+    },
+    {
+      "name": "Ulnar head of right pronator teres",
+      "offset": 2717862,
+      "count": 969,
+      "originalCount": 1404,
+      "candidateMaxDisplacementUnits": 63.6,
+      "candidateInvertedOrFlatFaces": 0
+    }
+  ]
+}

@@ -1,0 +1,4004 @@
+{
+  "version": 1,
+  "id": "ecorche-ranked-rig-v1",
+  "status": "experimental-unreviewed",
+  "generatorRevision": "palm-attachment-2",
+  "attachmentSideOverrides": [],
+  "displayNameSideAnomalies": [
+    {
+      "mesh": "Left flexor pollicis brevis",
+      "labelSide": "left",
+      "sourceSide": "right",
+      "attachmentSide": "right"
+    },
+    {
+      "mesh": "Right flexor pollicis brevis",
+      "labelSide": "right",
+      "sourceSide": "left",
+      "attachmentSide": "left"
+    }
+  ],
+  "sourceSha256": "9744d3dffced835961104447d23a781ad469588289ce322d84d000e0d498326c",
+  "license": "CC-BY-SA-4.0",
+  "weightsSha256": "adc388e80852928c4d114941bda645dc57a392a383d85e8d3d1962c93b6ffdf3",
+  "bytesPerVertex": 4,
+  "encoding": "joint0, joint1, weight0, weight1 (u8, sum 255)",
+  "quantizedUnitsPerMetre": 10000,
+  "coordinateSystem": "+Y up, +Z front, +X anatomical left",
+  "joints": [
+    {
+      "index": 0,
+      "id": "pelvis",
+      "parent": -1,
+      "pivot": [
+        -4,
+        9547,
+        -518
+      ]
+    },
+    {
+      "index": 1,
+      "id": "spine",
+      "parent": 0,
+      "pivot": [
+        -6,
+        10706,
+        -125
+      ]
+    },
+    {
+      "index": 2,
+      "id": "head",
+      "parent": 1,
+      "pivot": [
+        -9.5,
+        15488.5,
+        -117.0
+      ]
+    },
+    {
+      "index": 3,
+      "id": "upper_arm.L",
+      "parent": 1,
+      "pivot": [
+        1635,
+        13924,
+        11
+      ]
+    },
+    {
+      "index": 4,
+      "id": "forearm.L",
+      "parent": 3,
+      "pivot": [
+        2171.5,
+        11140.667,
+        -110.833
+      ]
+    },
+    {
+      "index": 5,
+      "id": "hand.L",
+      "parent": 4,
+      "pivot": [
+        2491.5,
+        8921.5,
+        349.75
+      ]
+    },
+    {
+      "index": 6,
+      "id": "upper_arm.R",
+      "parent": 1,
+      "pivot": [
+        -1625.5,
+        13918.5,
+        9.0
+      ]
+    },
+    {
+      "index": 7,
+      "id": "forearm.R",
+      "parent": 6,
+      "pivot": [
+        -2170.333,
+        11141.833,
+        -110.833
+      ]
+    },
+    {
+      "index": 8,
+      "id": "hand.R",
+      "parent": 7,
+      "pivot": [
+        -2509.75,
+        8923.75,
+        355.0
+      ]
+    },
+    {
+      "index": 9,
+      "id": "thigh.L",
+      "parent": 0,
+      "pivot": [
+        1023,
+        8825,
+        -53
+      ]
+    },
+    {
+      "index": 10,
+      "id": "shin.L",
+      "parent": 9,
+      "pivot": [
+        723.0,
+        4528.5,
+        -49.0
+      ]
+    },
+    {
+      "index": 11,
+      "id": "foot.L",
+      "parent": 10,
+      "pivot": [
+        721.0,
+        821.5,
+        -48.5
+      ]
+    },
+    {
+      "index": 12,
+      "id": "thigh.R",
+      "parent": 0,
+      "pivot": [
+        -1054.5,
+        8815.5,
+        -55.5
+      ]
+    },
+    {
+      "index": 13,
+      "id": "shin.R",
+      "parent": 12,
+      "pivot": [
+        -691.75,
+        4532.0,
+        -48.25
+      ]
+    },
+    {
+      "index": 14,
+      "id": "foot.R",
+      "parent": 13,
+      "pivot": [
+        -660.0,
+        815.25,
+        -35.75
+      ]
+    }
+  ],
+  "jointVertexInfluences": {
+    "head": 83212,
+    "spine": 306989,
+    "foot.L": 9422,
+    "hand.L": 9846,
+    "foot.R": 9384,
+    "hand.R": 9828,
+    "pelvis": 106621,
+    "thigh.L": 21725,
+    "shin.L": 12872,
+    "upper_arm.L": 8119,
+    "forearm.L": 11413,
+    "thigh.R": 21668,
+    "shin.R": 12899,
+    "upper_arm.R": 8132,
+    "forearm.R": 11449
+  },
+  "blendedVertices": 157574,
+  "meshVertexWeights": [
+    {
+      "name": "Atlas",
+      "offset": 0,
+      "vertices": 488,
+      "chain": "rigid"
+    },
+    {
+      "name": "Axis",
+      "offset": 1952,
+      "vertices": 534,
+      "chain": "rigid"
+    },
+    {
+      "name": "Body of sternum",
+      "offset": 4088,
+      "vertices": 921,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of left big toe",
+      "offset": 7772,
+      "vertices": 96,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of left fourth toe",
+      "offset": 8156,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of left index finger",
+      "offset": 8404,
+      "vertices": 67,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of left little finger",
+      "offset": 8672,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of left little toe",
+      "offset": 8920,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of left middle finger",
+      "offset": 9168,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of left ring finger",
+      "offset": 9416,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of left second toe",
+      "offset": 9664,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of left third toe",
+      "offset": 9912,
+      "vertices": 69,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of left thumb",
+      "offset": 10188,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of right big toe",
+      "offset": 10436,
+      "vertices": 101,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of right fourth toe",
+      "offset": 10840,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of right index finger",
+      "offset": 11088,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of right little finger",
+      "offset": 11336,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of right little toe",
+      "offset": 11584,
+      "vertices": 64,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of right middle finger",
+      "offset": 11840,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of right ring finger",
+      "offset": 12088,
+      "vertices": 58,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of right second toe",
+      "offset": 12320,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of right third toe",
+      "offset": 12568,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Distal phalanx of right thumb",
+      "offset": 12816,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Eighth thoracic vertebra",
+      "offset": 13064,
+      "vertices": 633,
+      "chain": "rigid"
+    },
+    {
+      "name": "Eleventh thoracic vertebra",
+      "offset": 15596,
+      "vertices": 644,
+      "chain": "rigid"
+    },
+    {
+      "name": "Ethmoid",
+      "offset": 18172,
+      "vertices": 3117,
+      "chain": "rigid"
+    },
+    {
+      "name": "External ear",
+      "offset": 30640,
+      "vertices": 873,
+      "chain": "rigid"
+    },
+    {
+      "name": "Fifth cervical vertebra",
+      "offset": 34132,
+      "vertices": 510,
+      "chain": "rigid"
+    },
+    {
+      "name": "Fifth lumbar vertebra",
+      "offset": 36172,
+      "vertices": 926,
+      "chain": "rigid"
+    },
+    {
+      "name": "Fifth thoracic vertebra",
+      "offset": 39876,
+      "vertices": 523,
+      "chain": "rigid"
+    },
+    {
+      "name": "First lumbar vertebra",
+      "offset": 41968,
+      "vertices": 775,
+      "chain": "rigid"
+    },
+    {
+      "name": "First thoracic vertebra",
+      "offset": 45068,
+      "vertices": 437,
+      "chain": "rigid"
+    },
+    {
+      "name": "Fourth cervical vertebra",
+      "offset": 46816,
+      "vertices": 478,
+      "chain": "rigid"
+    },
+    {
+      "name": "Fourth lumbar vertebra",
+      "offset": 48728,
+      "vertices": 861,
+      "chain": "rigid"
+    },
+    {
+      "name": "Fourth thoracic vertebra",
+      "offset": 52172,
+      "vertices": 512,
+      "chain": "rigid"
+    },
+    {
+      "name": "Frontal bone",
+      "offset": 54220,
+      "vertices": 2904,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of axis",
+      "offset": 65836,
+      "vertices": 651,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of eighth thoracic vertebra",
+      "offset": 68440,
+      "vertices": 498,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of eleventh thoracic vertebra",
+      "offset": 70432,
+      "vertices": 584,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of fifth cervical vertebra",
+      "offset": 72768,
+      "vertices": 169,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of fifth lumbar vertebra",
+      "offset": 73444,
+      "vertices": 614,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of fifth thoracic vertebra",
+      "offset": 75900,
+      "vertices": 323,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of first lumbar vertebra",
+      "offset": 77192,
+      "vertices": 607,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of first thoracic vertebra",
+      "offset": 79620,
+      "vertices": 216,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of fourth cervical vertebra",
+      "offset": 80484,
+      "vertices": 164,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of fourth lumbar vertebra",
+      "offset": 81140,
+      "vertices": 614,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of fourth thoracic vertebra",
+      "offset": 83596,
+      "vertices": 275,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of ninth thoracic vertebra",
+      "offset": 84696,
+      "vertices": 502,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of second lumbar vertebra",
+      "offset": 86704,
+      "vertices": 597,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of second thoracic vertebra",
+      "offset": 89092,
+      "vertices": 242,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of seventh cervical vertebra",
+      "offset": 90060,
+      "vertices": 191,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of seventh thoracic vertebra",
+      "offset": 90824,
+      "vertices": 457,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of sixth cervical vertebra",
+      "offset": 92652,
+      "vertices": 158,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of sixth thoracic vertebra",
+      "offset": 93284,
+      "vertices": 449,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of tenth thoracic vertebra",
+      "offset": 95080,
+      "vertices": 539,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of third cervical vertebra",
+      "offset": 97236,
+      "vertices": 136,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of third lumbar vertebra",
+      "offset": 97780,
+      "vertices": 599,
+      "chain": "rigid"
+    },
+    {
+      "name": "Intervertebral disk of third thoracic vertebra",
+      "offset": 100176,
+      "vertices": 259,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left calcaneus",
+      "offset": 101212,
+      "vertices": 401,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left capitate",
+      "offset": 102816,
+      "vertices": 93,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left clavicle",
+      "offset": 103188,
+      "vertices": 370,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left cornea",
+      "offset": 104668,
+      "vertices": 352,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left cuboid bone",
+      "offset": 106076,
+      "vertices": 214,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left eighth rib",
+      "offset": 106932,
+      "vertices": 1669,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left eleventh rib",
+      "offset": 113608,
+      "vertices": 975,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left femur",
+      "offset": 117508,
+      "vertices": 1306,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left fibula",
+      "offset": 122732,
+      "vertices": 394,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left fifth costal cartilage",
+      "offset": 124308,
+      "vertices": 192,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left fifth metacarpal bone",
+      "offset": 125076,
+      "vertices": 137,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left fifth metatarsal bone",
+      "offset": 125624,
+      "vertices": 192,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left fifth rib",
+      "offset": 126392,
+      "vertices": 1944,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left first costal cartilage",
+      "offset": 134168,
+      "vertices": 114,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left first metacarpal bone",
+      "offset": 134624,
+      "vertices": 147,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left first metatarsal bone",
+      "offset": 135212,
+      "vertices": 236,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left first rib",
+      "offset": 136156,
+      "vertices": 657,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left fourth costal cartilage",
+      "offset": 138784,
+      "vertices": 117,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left fourth metacarpal bone",
+      "offset": 139252,
+      "vertices": 145,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left fourth metatarsal bone",
+      "offset": 139832,
+      "vertices": 169,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left fourth rib",
+      "offset": 140508,
+      "vertices": 1772,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left hamate",
+      "offset": 147596,
+      "vertices": 98,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left hip bone",
+      "offset": 147988,
+      "vertices": 1021,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left humerus",
+      "offset": 152072,
+      "vertices": 972,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left inferior nasal concha",
+      "offset": 155960,
+      "vertices": 107,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left intermediate cuneiform bone",
+      "offset": 156388,
+      "vertices": 95,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left lacrimal bone",
+      "offset": 156768,
+      "vertices": 99,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left lateral cuneiform bone",
+      "offset": 157164,
+      "vertices": 138,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left lateral nasal cartilage",
+      "offset": 157716,
+      "vertices": 76,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left lower central secondary incisor tooth",
+      "offset": 158020,
+      "vertices": 139,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left lower first secondary molar tooth",
+      "offset": 158576,
+      "vertices": 266,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left lower first secondary premolar tooth",
+      "offset": 159640,
+      "vertices": 178,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left lower lateral secondary incisor tooth",
+      "offset": 160352,
+      "vertices": 146,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left lower second secondary molar tooth",
+      "offset": 160936,
+      "vertices": 244,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left lower second secondary premolar tooth",
+      "offset": 161912,
+      "vertices": 170,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left lower secondary canine tooth",
+      "offset": 162592,
+      "vertices": 179,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left lunate",
+      "offset": 163308,
+      "vertices": 73,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left major alar cartilage",
+      "offset": 163600,
+      "vertices": 74,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left maxilla",
+      "offset": 163896,
+      "vertices": 1030,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left medial cuneiform bone",
+      "offset": 168016,
+      "vertices": 201,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left nasal bone",
+      "offset": 168820,
+      "vertices": 89,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left ninth rib",
+      "offset": 169176,
+      "vertices": 1517,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left palatine bone",
+      "offset": 175244,
+      "vertices": 303,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left parietal bone",
+      "offset": 176456,
+      "vertices": 2644,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left patella",
+      "offset": 187032,
+      "vertices": 115,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left pisiform",
+      "offset": 187492,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left radius",
+      "offset": 187740,
+      "vertices": 256,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left scaphoid",
+      "offset": 188764,
+      "vertices": 94,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left scapula",
+      "offset": 189140,
+      "vertices": 3936,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left sclera",
+      "offset": 204884,
+      "vertices": 989,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left second costal cartilage",
+      "offset": 208840,
+      "vertices": 104,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left second metacarpal bone",
+      "offset": 209256,
+      "vertices": 172,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left second metatarsal bone",
+      "offset": 209944,
+      "vertices": 189,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left second rib",
+      "offset": 210700,
+      "vertices": 1120,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left seventh costal cartilage",
+      "offset": 215180,
+      "vertices": 406,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left seventh rib",
+      "offset": 216804,
+      "vertices": 2008,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left sixth costal cartilage",
+      "offset": 224836,
+      "vertices": 264,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left sixth rib",
+      "offset": 225892,
+      "vertices": 2054,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left talus",
+      "offset": 234108,
+      "vertices": 350,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left temporal bone",
+      "offset": 235508,
+      "vertices": 933,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left tenth rib",
+      "offset": 239240,
+      "vertices": 1367,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left third costal cartilage",
+      "offset": 244708,
+      "vertices": 107,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left third metacarpal bone",
+      "offset": 245136,
+      "vertices": 175,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left third metatarsal bone",
+      "offset": 245836,
+      "vertices": 177,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left third rib",
+      "offset": 246544,
+      "vertices": 1452,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left tibia",
+      "offset": 252352,
+      "vertices": 666,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left trapezium",
+      "offset": 255016,
+      "vertices": 89,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left trapezoid",
+      "offset": 255372,
+      "vertices": 81,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left twelfth rib",
+      "offset": 255696,
+      "vertices": 565,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left ulna",
+      "offset": 257956,
+      "vertices": 289,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left upper central secondary incisor tooth",
+      "offset": 259112,
+      "vertices": 195,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left upper first secondary molar tooth",
+      "offset": 259892,
+      "vertices": 325,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left upper first secondary premolar tooth",
+      "offset": 261192,
+      "vertices": 243,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left upper lateral secondary incisor tooth",
+      "offset": 262164,
+      "vertices": 208,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left upper second secondary molar tooth",
+      "offset": 262996,
+      "vertices": 279,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left upper second secondary premolar tooth",
+      "offset": 264112,
+      "vertices": 221,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left upper secondary canine tooth",
+      "offset": 264996,
+      "vertices": 210,
+      "chain": "rigid"
+    },
+    {
+      "name": "Left zygomatic bone",
+      "offset": 265836,
+      "vertices": 288,
+      "chain": "rigid"
+    },
+    {
+      "name": "Mandible",
+      "offset": 266988,
+      "vertices": 1117,
+      "chain": "rigid"
+    },
+    {
+      "name": "Manubrium",
+      "offset": 271456,
+      "vertices": 511,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of left fourth toe",
+      "offset": 273500,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of left index finger",
+      "offset": 273748,
+      "vertices": 67,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of left little finger",
+      "offset": 274016,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of left little toe",
+      "offset": 274264,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of left middle finger",
+      "offset": 274512,
+      "vertices": 78,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of left ring finger",
+      "offset": 274824,
+      "vertices": 74,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of left second toe",
+      "offset": 275120,
+      "vertices": 66,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of left third toe",
+      "offset": 275384,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of right fourth toe",
+      "offset": 275632,
+      "vertices": 72,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of right index finger",
+      "offset": 275920,
+      "vertices": 68,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of right little finger",
+      "offset": 276192,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of right little toe",
+      "offset": 276440,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of right middle finger",
+      "offset": 276688,
+      "vertices": 87,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of right ring finger",
+      "offset": 277036,
+      "vertices": 67,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of right second toe",
+      "offset": 277304,
+      "vertices": 65,
+      "chain": "rigid"
+    },
+    {
+      "name": "Middle phalanx of right third toe",
+      "offset": 277564,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Navicular bone of left foot",
+      "offset": 277812,
+      "vertices": 150,
+      "chain": "rigid"
+    },
+    {
+      "name": "Navicular bone of right foot",
+      "offset": 278412,
+      "vertices": 145,
+      "chain": "rigid"
+    },
+    {
+      "name": "Ninth thoracic vertebra",
+      "offset": 278992,
+      "vertices": 629,
+      "chain": "rigid"
+    },
+    {
+      "name": "Occipital bone",
+      "offset": 281508,
+      "vertices": 2490,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of left big toe",
+      "offset": 291468,
+      "vertices": 152,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of left fourth toe",
+      "offset": 292076,
+      "vertices": 89,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of left index finger",
+      "offset": 292432,
+      "vertices": 109,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of left little finger",
+      "offset": 292868,
+      "vertices": 81,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of left little toe",
+      "offset": 293192,
+      "vertices": 85,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of left middle finger",
+      "offset": 293532,
+      "vertices": 124,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of left ring finger",
+      "offset": 294028,
+      "vertices": 96,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of left second toe",
+      "offset": 294412,
+      "vertices": 88,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of left third toe",
+      "offset": 294764,
+      "vertices": 83,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of left thumb",
+      "offset": 295096,
+      "vertices": 82,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of right big toe",
+      "offset": 295424,
+      "vertices": 133,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of right fourth toe",
+      "offset": 295956,
+      "vertices": 89,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of right index finger",
+      "offset": 296312,
+      "vertices": 102,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of right little finger",
+      "offset": 296720,
+      "vertices": 78,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of right little toe",
+      "offset": 297032,
+      "vertices": 83,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of right middle finger",
+      "offset": 297364,
+      "vertices": 119,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of right ring finger",
+      "offset": 297840,
+      "vertices": 98,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of right second toe",
+      "offset": 298232,
+      "vertices": 84,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of right third toe",
+      "offset": 298568,
+      "vertices": 86,
+      "chain": "rigid"
+    },
+    {
+      "name": "Proximal phalanx of right thumb",
+      "offset": 298912,
+      "vertices": 91,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right calcaneus",
+      "offset": 299276,
+      "vertices": 389,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right capitate",
+      "offset": 300832,
+      "vertices": 103,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right clavicle",
+      "offset": 301244,
+      "vertices": 371,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right cornea",
+      "offset": 302728,
+      "vertices": 352,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right cuboid bone",
+      "offset": 304136,
+      "vertices": 199,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right eighth rib",
+      "offset": 304932,
+      "vertices": 1669,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right eleventh rib",
+      "offset": 311608,
+      "vertices": 975,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right femur",
+      "offset": 315508,
+      "vertices": 1266,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right fibula",
+      "offset": 320572,
+      "vertices": 388,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right fifth costal cartilage",
+      "offset": 322124,
+      "vertices": 206,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right fifth metacarpal bone",
+      "offset": 322948,
+      "vertices": 132,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right fifth metatarsal bone",
+      "offset": 323476,
+      "vertices": 196,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right fifth rib",
+      "offset": 324260,
+      "vertices": 1944,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right first costal cartilage",
+      "offset": 332036,
+      "vertices": 120,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right first metacarpal bone",
+      "offset": 332516,
+      "vertices": 123,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right first metatarsal bone",
+      "offset": 333008,
+      "vertices": 231,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right first rib",
+      "offset": 333932,
+      "vertices": 657,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right fourth costal cartilage",
+      "offset": 336560,
+      "vertices": 123,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right fourth metacarpal bone",
+      "offset": 337052,
+      "vertices": 147,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right fourth metatarsal bone",
+      "offset": 337640,
+      "vertices": 181,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right fourth rib",
+      "offset": 338364,
+      "vertices": 1768,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right hamate",
+      "offset": 345436,
+      "vertices": 106,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right hip bone",
+      "offset": 345860,
+      "vertices": 1045,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right humerus",
+      "offset": 350040,
+      "vertices": 994,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right inferior nasal concha",
+      "offset": 354016,
+      "vertices": 113,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right intermediate cuneiform bone",
+      "offset": 354468,
+      "vertices": 92,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right lacrimal bone",
+      "offset": 354836,
+      "vertices": 103,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right lateral cuneiform bone",
+      "offset": 355248,
+      "vertices": 127,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right lateral nasal cartilage",
+      "offset": 355756,
+      "vertices": 85,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right lower central secondary incisor tooth",
+      "offset": 356096,
+      "vertices": 140,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right lower first secondary molar tooth",
+      "offset": 356656,
+      "vertices": 266,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right lower first secondary premolar tooth",
+      "offset": 357720,
+      "vertices": 179,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right lower lateral secondary incisor tooth",
+      "offset": 358436,
+      "vertices": 145,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right lower second secondary molar tooth",
+      "offset": 359016,
+      "vertices": 245,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right lower second secondary premolar tooth",
+      "offset": 359996,
+      "vertices": 170,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right lower secondary canine tooth",
+      "offset": 360676,
+      "vertices": 178,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right lunate",
+      "offset": 361388,
+      "vertices": 68,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right major alar cartilage",
+      "offset": 361660,
+      "vertices": 66,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right maxilla",
+      "offset": 361924,
+      "vertices": 1059,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right medial cuneiform bone",
+      "offset": 366160,
+      "vertices": 192,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right nasal bone",
+      "offset": 366928,
+      "vertices": 85,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right ninth rib",
+      "offset": 367268,
+      "vertices": 1517,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right palatine bone",
+      "offset": 373336,
+      "vertices": 310,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right parietal bone",
+      "offset": 374576,
+      "vertices": 2602,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right patella",
+      "offset": 384984,
+      "vertices": 121,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right pisiform",
+      "offset": 385468,
+      "vertices": 62,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right radius",
+      "offset": 385716,
+      "vertices": 268,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right scaphoid",
+      "offset": 386788,
+      "vertices": 91,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right scapula",
+      "offset": 387152,
+      "vertices": 3666,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right sclera",
+      "offset": 401816,
+      "vertices": 989,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right second costal cartilage",
+      "offset": 405772,
+      "vertices": 117,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right second metacarpal bone",
+      "offset": 406240,
+      "vertices": 201,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right second metatarsal bone",
+      "offset": 407044,
+      "vertices": 198,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right second rib",
+      "offset": 407836,
+      "vertices": 1120,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right seventh costal cartilage",
+      "offset": 412316,
+      "vertices": 430,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right seventh rib",
+      "offset": 414036,
+      "vertices": 2008,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right sixth costal cartilage",
+      "offset": 422068,
+      "vertices": 272,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right sixth rib",
+      "offset": 423156,
+      "vertices": 2051,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right talus",
+      "offset": 431360,
+      "vertices": 354,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right temporal bone",
+      "offset": 432776,
+      "vertices": 952,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right tenth rib",
+      "offset": 436584,
+      "vertices": 1366,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right third costal cartilage",
+      "offset": 442048,
+      "vertices": 116,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right third metacarpal bone",
+      "offset": 442512,
+      "vertices": 169,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right third metatarsal bone",
+      "offset": 443188,
+      "vertices": 192,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right third rib",
+      "offset": 443956,
+      "vertices": 1452,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right tibia",
+      "offset": 449764,
+      "vertices": 662,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right trapezium",
+      "offset": 452412,
+      "vertices": 88,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right trapezoid",
+      "offset": 452764,
+      "vertices": 74,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right twelfth rib",
+      "offset": 453060,
+      "vertices": 565,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right ulna",
+      "offset": 455320,
+      "vertices": 308,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right upper central secondary incisor tooth",
+      "offset": 456552,
+      "vertices": 195,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right upper first secondary molar tooth",
+      "offset": 457332,
+      "vertices": 325,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right upper first secondary premolar tooth",
+      "offset": 458632,
+      "vertices": 243,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right upper lateral secondary incisor tooth",
+      "offset": 459604,
+      "vertices": 207,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right upper second secondary molar tooth",
+      "offset": 460432,
+      "vertices": 278,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right upper second secondary premolar tooth",
+      "offset": 461544,
+      "vertices": 221,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right upper secondary canine tooth",
+      "offset": 462428,
+      "vertices": 210,
+      "chain": "rigid"
+    },
+    {
+      "name": "Right zygomatic bone",
+      "offset": 463268,
+      "vertices": 313,
+      "chain": "rigid"
+    },
+    {
+      "name": "Sacrum",
+      "offset": 464520,
+      "vertices": 2343,
+      "chain": "rigid"
+    },
+    {
+      "name": "Second lumbar vertebra",
+      "offset": 473892,
+      "vertices": 813,
+      "chain": "rigid"
+    },
+    {
+      "name": "Second thoracic vertebra",
+      "offset": 477144,
+      "vertices": 484,
+      "chain": "rigid"
+    },
+    {
+      "name": "Septal nasal cartilage",
+      "offset": 479080,
+      "vertices": 74,
+      "chain": "rigid"
+    },
+    {
+      "name": "Seventh cervical vertebra",
+      "offset": 479376,
+      "vertices": 466,
+      "chain": "rigid"
+    },
+    {
+      "name": "Seventh thoracic vertebra",
+      "offset": 481240,
+      "vertices": 639,
+      "chain": "rigid"
+    },
+    {
+      "name": "Sixth cervical vertebra",
+      "offset": 483796,
+      "vertices": 470,
+      "chain": "rigid"
+    },
+    {
+      "name": "Sixth thoracic vertebra",
+      "offset": 485676,
+      "vertices": 567,
+      "chain": "rigid"
+    },
+    {
+      "name": "Sphenoid bone",
+      "offset": 487944,
+      "vertices": 1482,
+      "chain": "rigid"
+    },
+    {
+      "name": "Tenth thoracic vertebra",
+      "offset": 493872,
+      "vertices": 657,
+      "chain": "rigid"
+    },
+    {
+      "name": "Third cervical vertebra",
+      "offset": 496500,
+      "vertices": 450,
+      "chain": "rigid"
+    },
+    {
+      "name": "Third lumbar vertebra",
+      "offset": 498300,
+      "vertices": 803,
+      "chain": "rigid"
+    },
+    {
+      "name": "Third thoracic vertebra",
+      "offset": 501512,
+      "vertices": 523,
+      "chain": "rigid"
+    },
+    {
+      "name": "Twelfth thoracic vertebra",
+      "offset": 503604,
+      "vertices": 670,
+      "chain": "rigid"
+    },
+    {
+      "name": "Vomer",
+      "offset": 506284,
+      "vertices": 1012,
+      "chain": "rigid"
+    },
+    {
+      "name": "Xiphoid process",
+      "offset": 510332,
+      "vertices": 186,
+      "chain": "rigid"
+    },
+    {
+      "name": "External intercostal muscle",
+      "offset": 511076,
+      "vertices": 19697,
+      "chain": "torso"
+    },
+    {
+      "name": "First lumbrical of left foot",
+      "offset": 589864,
+      "vertices": 101,
+      "chain": "leg"
+    },
+    {
+      "name": "First lumbrical of right foot",
+      "offset": 590268,
+      "vertices": 101,
+      "chain": "leg"
+    },
+    {
+      "name": "First plantar interosseous of left foot",
+      "offset": 590672,
+      "vertices": 109,
+      "chain": "leg"
+    },
+    {
+      "name": "First plantar interosseous of right foot",
+      "offset": 591108,
+      "vertices": 109,
+      "chain": "leg"
+    },
+    {
+      "name": "Flexor digiti minimi brevis of left foot",
+      "offset": 591544,
+      "vertices": 127,
+      "chain": "leg"
+    },
+    {
+      "name": "Flexor digiti minimi brevis of right foot",
+      "offset": 592052,
+      "vertices": 127,
+      "chain": "leg"
+    },
+    {
+      "name": "Fourth lumbrical of left foot",
+      "offset": 592560,
+      "vertices": 62,
+      "chain": "leg"
+    },
+    {
+      "name": "Fourth lumbrical of right foot",
+      "offset": 592808,
+      "vertices": 62,
+      "chain": "leg"
+    },
+    {
+      "name": "Lateral head of left flexor hallucis brevis",
+      "offset": 593056,
+      "vertices": 273,
+      "chain": "leg"
+    },
+    {
+      "name": "Lateral head of right flexor hallucis brevis",
+      "offset": 594148,
+      "vertices": 273,
+      "chain": "leg"
+    },
+    {
+      "name": "Left adductor brevis",
+      "offset": 595240,
+      "vertices": 236,
+      "chain": "leg"
+    },
+    {
+      "name": "Left adductor minimus",
+      "offset": 596184,
+      "vertices": 315,
+      "chain": "leg"
+    },
+    {
+      "name": "Left corrugator supercilii",
+      "offset": 597444,
+      "vertices": 280,
+      "chain": "torso"
+    },
+    {
+      "name": "Left deep part of masseter",
+      "offset": 598564,
+      "vertices": 994,
+      "chain": "torso"
+    },
+    {
+      "name": "Left extensor indicis",
+      "offset": 602540,
+      "vertices": 117,
+      "chain": "arm"
+    },
+    {
+      "name": "Left flexor digitorum longus",
+      "offset": 603008,
+      "vertices": 639,
+      "chain": "leg"
+    },
+    {
+      "name": "Left flexor digitorum profundus",
+      "offset": 605564,
+      "vertices": 776,
+      "chain": "arm"
+    },
+    {
+      "name": "Left flexor hallucis longus",
+      "offset": 608668,
+      "vertices": 444,
+      "chain": "leg"
+    },
+    {
+      "name": "Left flexor pollicis longus",
+      "offset": 610444,
+      "vertices": 222,
+      "chain": "arm"
+    },
+    {
+      "name": "Left gemellus inferior",
+      "offset": 611332,
+      "vertices": 104,
+      "chain": "leg"
+    },
+    {
+      "name": "Left gemellus superior",
+      "offset": 611748,
+      "vertices": 65,
+      "chain": "leg"
+    },
+    {
+      "name": "Left gluteus minimus",
+      "offset": 612008,
+      "vertices": 675,
+      "chain": "leg"
+    },
+    {
+      "name": "Left iliacus",
+      "offset": 614708,
+      "vertices": 454,
+      "chain": "leg"
+    },
+    {
+      "name": "Left iliocostalis cervicis",
+      "offset": 616524,
+      "vertices": 493,
+      "chain": "torso"
+    },
+    {
+      "name": "Left iliocostalis lumborum",
+      "offset": 618496,
+      "vertices": 2551,
+      "chain": "torso"
+    },
+    {
+      "name": "Left iliocostalis thoracis",
+      "offset": 628700,
+      "vertices": 1343,
+      "chain": "torso"
+    },
+    {
+      "name": "Left inferior head of lateral pterygoid",
+      "offset": 634072,
+      "vertices": 327,
+      "chain": "torso"
+    },
+    {
+      "name": "Left internal oblique",
+      "offset": 635380,
+      "vertices": 2001,
+      "chain": "torso"
+    },
+    {
+      "name": "Left longissimus capitis",
+      "offset": 643384,
+      "vertices": 363,
+      "chain": "torso"
+    },
+    {
+      "name": "Left longissimus cervicis",
+      "offset": 644836,
+      "vertices": 452,
+      "chain": "torso"
+    },
+    {
+      "name": "Left longissimus thoracis",
+      "offset": 646644,
+      "vertices": 2384,
+      "chain": "torso"
+    },
+    {
+      "name": "Left medial pterygoid",
+      "offset": 656180,
+      "vertices": 497,
+      "chain": "torso"
+    },
+    {
+      "name": "Left multifidus cervicis",
+      "offset": 658168,
+      "vertices": 696,
+      "chain": "torso"
+    },
+    {
+      "name": "Left multifidus lumborum",
+      "offset": 660952,
+      "vertices": 1413,
+      "chain": "torso"
+    },
+    {
+      "name": "Left multifidus thoracis",
+      "offset": 666604,
+      "vertices": 1972,
+      "chain": "torso"
+    },
+    {
+      "name": "Left obliquus capitis inferior",
+      "offset": 674492,
+      "vertices": 169,
+      "chain": "torso"
+    },
+    {
+      "name": "Left obliquus capitis superior",
+      "offset": 675168,
+      "vertices": 213,
+      "chain": "torso"
+    },
+    {
+      "name": "Left obturator externus",
+      "offset": 676020,
+      "vertices": 145,
+      "chain": "leg"
+    },
+    {
+      "name": "Left obturator internus",
+      "offset": 676600,
+      "vertices": 396,
+      "chain": "leg"
+    },
+    {
+      "name": "Left opponens pollicis",
+      "offset": 678184,
+      "vertices": 148,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Left pectoralis minor",
+      "offset": 678776,
+      "vertices": 1527,
+      "chain": "torso"
+    },
+    {
+      "name": "Left piriformis",
+      "offset": 684884,
+      "vertices": 176,
+      "chain": "leg"
+    },
+    {
+      "name": "Left plantaris",
+      "offset": 685588,
+      "vertices": 403,
+      "chain": "leg"
+    },
+    {
+      "name": "Left popliteus",
+      "offset": 687200,
+      "vertices": 139,
+      "chain": "leg"
+    },
+    {
+      "name": "Left pronator quadratus",
+      "offset": 687756,
+      "vertices": 280,
+      "chain": "arm"
+    },
+    {
+      "name": "Left psoas major",
+      "offset": 688876,
+      "vertices": 786,
+      "chain": "torso"
+    },
+    {
+      "name": "Left quadratus femoris",
+      "offset": 692020,
+      "vertices": 192,
+      "chain": "leg"
+    },
+    {
+      "name": "Left quadratus lumborum",
+      "offset": 692788,
+      "vertices": 1416,
+      "chain": "torso"
+    },
+    {
+      "name": "Left rectus capitis posterior major",
+      "offset": 698452,
+      "vertices": 252,
+      "chain": "torso"
+    },
+    {
+      "name": "Left rectus capitis posterior minor",
+      "offset": 699460,
+      "vertices": 139,
+      "chain": "torso"
+    },
+    {
+      "name": "Left rhomboid major",
+      "offset": 700016,
+      "vertices": 1156,
+      "chain": "torso"
+    },
+    {
+      "name": "Left rhomboid minor",
+      "offset": 704640,
+      "vertices": 354,
+      "chain": "torso"
+    },
+    {
+      "name": "Left rotatores",
+      "offset": 706056,
+      "vertices": 2000,
+      "chain": "torso"
+    },
+    {
+      "name": "Left scalenus anterior",
+      "offset": 714056,
+      "vertices": 417,
+      "chain": "torso"
+    },
+    {
+      "name": "Left scalenus medius",
+      "offset": 715724,
+      "vertices": 652,
+      "chain": "torso"
+    },
+    {
+      "name": "Left scalenus posterior",
+      "offset": 718332,
+      "vertices": 442,
+      "chain": "torso"
+    },
+    {
+      "name": "Left semispinalis capitis",
+      "offset": 720100,
+      "vertices": 281,
+      "chain": "torso"
+    },
+    {
+      "name": "Left semispinalis cervicis",
+      "offset": 721224,
+      "vertices": 547,
+      "chain": "torso"
+    },
+    {
+      "name": "Left semispinalis thoracis",
+      "offset": 723412,
+      "vertices": 807,
+      "chain": "torso"
+    },
+    {
+      "name": "Left serratus posterior inferior",
+      "offset": 726640,
+      "vertices": 2110,
+      "chain": "torso"
+    },
+    {
+      "name": "Left serratus posterior superior",
+      "offset": 735080,
+      "vertices": 1450,
+      "chain": "torso"
+    },
+    {
+      "name": "Left spinalis thoracis",
+      "offset": 740880,
+      "vertices": 1186,
+      "chain": "torso"
+    },
+    {
+      "name": "Left splenius cervicis",
+      "offset": 745624,
+      "vertices": 998,
+      "chain": "torso"
+    },
+    {
+      "name": "Left subclavius",
+      "offset": 749616,
+      "vertices": 264,
+      "chain": "torso"
+    },
+    {
+      "name": "Left subscapularis",
+      "offset": 750672,
+      "vertices": 231,
+      "chain": "torso"
+    },
+    {
+      "name": "Left superior head of lateral pterygoid",
+      "offset": 751596,
+      "vertices": 228,
+      "chain": "torso"
+    },
+    {
+      "name": "Left supinator",
+      "offset": 752508,
+      "vertices": 499,
+      "chain": "arm"
+    },
+    {
+      "name": "Left supraspinatus",
+      "offset": 754504,
+      "vertices": 141,
+      "chain": "torso"
+    },
+    {
+      "name": "Left tibialis posterior",
+      "offset": 755068,
+      "vertices": 790,
+      "chain": "leg"
+    },
+    {
+      "name": "Left transversus abdominis",
+      "offset": 758228,
+      "vertices": 2002,
+      "chain": "torso"
+    },
+    {
+      "name": "Left vastus intermedius",
+      "offset": 766236,
+      "vertices": 683,
+      "chain": "leg"
+    },
+    {
+      "name": "Medial head of left flexor hallucis brevis",
+      "offset": 768968,
+      "vertices": 155,
+      "chain": "leg"
+    },
+    {
+      "name": "Medial head of right flexor hallucis brevis",
+      "offset": 769588,
+      "vertices": 155,
+      "chain": "leg"
+    },
+    {
+      "name": "Oblique head of left adductor hallucis",
+      "offset": 770208,
+      "vertices": 171,
+      "chain": "leg"
+    },
+    {
+      "name": "Oblique head of left adductor pollicis",
+      "offset": 770892,
+      "vertices": 106,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Oblique head of right adductor hallucis",
+      "offset": 771316,
+      "vertices": 171,
+      "chain": "leg"
+    },
+    {
+      "name": "Oblique head of right adductor pollicis",
+      "offset": 772000,
+      "vertices": 106,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Opponens digiti minimi of left foot",
+      "offset": 772424,
+      "vertices": 62,
+      "chain": "leg"
+    },
+    {
+      "name": "Opponens digiti minimi of left hand",
+      "offset": 772672,
+      "vertices": 78,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Opponens digiti minimi of right foot",
+      "offset": 772984,
+      "vertices": 62,
+      "chain": "leg"
+    },
+    {
+      "name": "Opponens digiti minimi of right hand",
+      "offset": 773232,
+      "vertices": 78,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Right adductor brevis",
+      "offset": 773544,
+      "vertices": 236,
+      "chain": "leg"
+    },
+    {
+      "name": "Right adductor minimus",
+      "offset": 774488,
+      "vertices": 315,
+      "chain": "leg"
+    },
+    {
+      "name": "Right corrugator supercilii",
+      "offset": 775748,
+      "vertices": 280,
+      "chain": "torso"
+    },
+    {
+      "name": "Right deep part of masseter",
+      "offset": 776868,
+      "vertices": 994,
+      "chain": "torso"
+    },
+    {
+      "name": "Right extensor indicis",
+      "offset": 780844,
+      "vertices": 117,
+      "chain": "arm"
+    },
+    {
+      "name": "Right flexor digitorum longus",
+      "offset": 781312,
+      "vertices": 639,
+      "chain": "leg"
+    },
+    {
+      "name": "Right flexor digitorum profundus",
+      "offset": 783868,
+      "vertices": 776,
+      "chain": "arm"
+    },
+    {
+      "name": "Right flexor hallucis longus",
+      "offset": 786972,
+      "vertices": 444,
+      "chain": "leg"
+    },
+    {
+      "name": "Right flexor pollicis longus",
+      "offset": 788748,
+      "vertices": 222,
+      "chain": "arm"
+    },
+    {
+      "name": "Right gemellus inferior",
+      "offset": 789636,
+      "vertices": 104,
+      "chain": "leg"
+    },
+    {
+      "name": "Right gemellus superior",
+      "offset": 790052,
+      "vertices": 65,
+      "chain": "leg"
+    },
+    {
+      "name": "Right gluteus minimus",
+      "offset": 790312,
+      "vertices": 675,
+      "chain": "leg"
+    },
+    {
+      "name": "Right iliacus",
+      "offset": 793012,
+      "vertices": 454,
+      "chain": "leg"
+    },
+    {
+      "name": "Right iliocostalis cervicis",
+      "offset": 794828,
+      "vertices": 493,
+      "chain": "torso"
+    },
+    {
+      "name": "Right iliocostalis lumborum",
+      "offset": 796800,
+      "vertices": 2551,
+      "chain": "torso"
+    },
+    {
+      "name": "Right iliocostalis thoracis",
+      "offset": 807004,
+      "vertices": 1343,
+      "chain": "torso"
+    },
+    {
+      "name": "Right inferior head of lateral pterygoid",
+      "offset": 812376,
+      "vertices": 327,
+      "chain": "torso"
+    },
+    {
+      "name": "Right internal oblique",
+      "offset": 813684,
+      "vertices": 2001,
+      "chain": "torso"
+    },
+    {
+      "name": "Right longissimus capitis",
+      "offset": 821688,
+      "vertices": 363,
+      "chain": "torso"
+    },
+    {
+      "name": "Right longissimus cervicis",
+      "offset": 823140,
+      "vertices": 452,
+      "chain": "torso"
+    },
+    {
+      "name": "Right longissimus thoracis",
+      "offset": 824948,
+      "vertices": 2384,
+      "chain": "torso"
+    },
+    {
+      "name": "Right medial pterygoid",
+      "offset": 834484,
+      "vertices": 497,
+      "chain": "torso"
+    },
+    {
+      "name": "Right multifidus cervicis",
+      "offset": 836472,
+      "vertices": 696,
+      "chain": "torso"
+    },
+    {
+      "name": "Right multifidus lumborum",
+      "offset": 839256,
+      "vertices": 1413,
+      "chain": "torso"
+    },
+    {
+      "name": "Right multifidus thoracis",
+      "offset": 844908,
+      "vertices": 1972,
+      "chain": "torso"
+    },
+    {
+      "name": "Right obliquus capitis inferior",
+      "offset": 852796,
+      "vertices": 169,
+      "chain": "torso"
+    },
+    {
+      "name": "Right obliquus capitis superior",
+      "offset": 853472,
+      "vertices": 213,
+      "chain": "torso"
+    },
+    {
+      "name": "Right obturator externus",
+      "offset": 854324,
+      "vertices": 145,
+      "chain": "leg"
+    },
+    {
+      "name": "Right obturator internus",
+      "offset": 854904,
+      "vertices": 396,
+      "chain": "leg"
+    },
+    {
+      "name": "Right opponens pollicis",
+      "offset": 856488,
+      "vertices": 148,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Right pectoralis minor",
+      "offset": 857080,
+      "vertices": 1527,
+      "chain": "torso"
+    },
+    {
+      "name": "Right piriformis",
+      "offset": 863188,
+      "vertices": 176,
+      "chain": "leg"
+    },
+    {
+      "name": "Right plantaris",
+      "offset": 863892,
+      "vertices": 403,
+      "chain": "leg"
+    },
+    {
+      "name": "Right popliteus",
+      "offset": 865504,
+      "vertices": 139,
+      "chain": "leg"
+    },
+    {
+      "name": "Right pronator quadratus",
+      "offset": 866060,
+      "vertices": 280,
+      "chain": "arm"
+    },
+    {
+      "name": "Right psoas major",
+      "offset": 867180,
+      "vertices": 786,
+      "chain": "torso"
+    },
+    {
+      "name": "Right quadratus femoris",
+      "offset": 870324,
+      "vertices": 192,
+      "chain": "leg"
+    },
+    {
+      "name": "Right quadratus lumborum",
+      "offset": 871092,
+      "vertices": 1416,
+      "chain": "torso"
+    },
+    {
+      "name": "Right rectus capitis posterior major",
+      "offset": 876756,
+      "vertices": 252,
+      "chain": "torso"
+    },
+    {
+      "name": "Right rectus capitis posterior minor",
+      "offset": 877764,
+      "vertices": 139,
+      "chain": "torso"
+    },
+    {
+      "name": "Right rhomboid major",
+      "offset": 878320,
+      "vertices": 1156,
+      "chain": "torso"
+    },
+    {
+      "name": "Right rhomboid minor",
+      "offset": 882944,
+      "vertices": 354,
+      "chain": "torso"
+    },
+    {
+      "name": "Right rotatores",
+      "offset": 884360,
+      "vertices": 2000,
+      "chain": "torso"
+    },
+    {
+      "name": "Right scalenus anterior",
+      "offset": 892360,
+      "vertices": 417,
+      "chain": "torso"
+    },
+    {
+      "name": "Right scalenus medius",
+      "offset": 894028,
+      "vertices": 652,
+      "chain": "torso"
+    },
+    {
+      "name": "Right scalenus posterior",
+      "offset": 896636,
+      "vertices": 442,
+      "chain": "torso"
+    },
+    {
+      "name": "Right semispinalis capitis",
+      "offset": 898404,
+      "vertices": 281,
+      "chain": "torso"
+    },
+    {
+      "name": "Right semispinalis cervicis",
+      "offset": 899528,
+      "vertices": 547,
+      "chain": "torso"
+    },
+    {
+      "name": "Right semispinalis thoracis",
+      "offset": 901716,
+      "vertices": 807,
+      "chain": "torso"
+    },
+    {
+      "name": "Right serratus posterior inferior",
+      "offset": 904944,
+      "vertices": 2110,
+      "chain": "torso"
+    },
+    {
+      "name": "Right serratus posterior superior",
+      "offset": 913384,
+      "vertices": 1450,
+      "chain": "torso"
+    },
+    {
+      "name": "Right spinalis thoracis",
+      "offset": 919184,
+      "vertices": 1186,
+      "chain": "torso"
+    },
+    {
+      "name": "Right splenius cervicis",
+      "offset": 923928,
+      "vertices": 998,
+      "chain": "torso"
+    },
+    {
+      "name": "Right subclavius",
+      "offset": 927920,
+      "vertices": 264,
+      "chain": "torso"
+    },
+    {
+      "name": "Right subscapularis",
+      "offset": 928976,
+      "vertices": 231,
+      "chain": "torso"
+    },
+    {
+      "name": "Right superior head of lateral pterygoid",
+      "offset": 929900,
+      "vertices": 228,
+      "chain": "torso"
+    },
+    {
+      "name": "Right supinator",
+      "offset": 930812,
+      "vertices": 499,
+      "chain": "arm"
+    },
+    {
+      "name": "Right supraspinatus",
+      "offset": 932808,
+      "vertices": 141,
+      "chain": "torso"
+    },
+    {
+      "name": "Right tibialis posterior",
+      "offset": 933372,
+      "vertices": 790,
+      "chain": "leg"
+    },
+    {
+      "name": "Right transversus abdominis",
+      "offset": 936532,
+      "vertices": 2002,
+      "chain": "torso"
+    },
+    {
+      "name": "Right vastus intermedius",
+      "offset": 944540,
+      "vertices": 683,
+      "chain": "leg"
+    },
+    {
+      "name": "Second lumbrical of left foot",
+      "offset": 947272,
+      "vertices": 62,
+      "chain": "leg"
+    },
+    {
+      "name": "Second lumbrical of right foot",
+      "offset": 947520,
+      "vertices": 62,
+      "chain": "leg"
+    },
+    {
+      "name": "Second plantar interosseous of left foot",
+      "offset": 947768,
+      "vertices": 103,
+      "chain": "leg"
+    },
+    {
+      "name": "Second plantar interosseous of right foot",
+      "offset": 948180,
+      "vertices": 103,
+      "chain": "leg"
+    },
+    {
+      "name": "Set of palmar interossei of left hand",
+      "offset": 948592,
+      "vertices": 156,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Set of palmar interossei of right hand",
+      "offset": 949216,
+      "vertices": 156,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Short head of left biceps femoris",
+      "offset": 949840,
+      "vertices": 278,
+      "chain": "leg"
+    },
+    {
+      "name": "Short head of right biceps femoris",
+      "offset": 950952,
+      "vertices": 278,
+      "chain": "leg"
+    },
+    {
+      "name": "Third lumbrical of left foot",
+      "offset": 952064,
+      "vertices": 61,
+      "chain": "leg"
+    },
+    {
+      "name": "Third lumbrical of right foot",
+      "offset": 952308,
+      "vertices": 61,
+      "chain": "leg"
+    },
+    {
+      "name": "Third plantar interosseous of left foot",
+      "offset": 952552,
+      "vertices": 125,
+      "chain": "leg"
+    },
+    {
+      "name": "Third plantar interosseous of right foot",
+      "offset": 953052,
+      "vertices": 125,
+      "chain": "leg"
+    },
+    {
+      "name": "Transverse head of left adductor hallucis",
+      "offset": 953552,
+      "vertices": 128,
+      "chain": "leg"
+    },
+    {
+      "name": "Transverse head of left adductor pollicis",
+      "offset": 954064,
+      "vertices": 121,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Transverse head of right adductor hallucis",
+      "offset": 954548,
+      "vertices": 128,
+      "chain": "leg"
+    },
+    {
+      "name": "Transverse head of right adductor pollicis",
+      "offset": 955060,
+      "vertices": 121,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Abdominal part of left pectoralis major",
+      "offset": 955544,
+      "vertices": 347,
+      "chain": "torso"
+    },
+    {
+      "name": "Abdominal part of right pectoralis major",
+      "offset": 956932,
+      "vertices": 347,
+      "chain": "torso"
+    },
+    {
+      "name": "Abductor digiti minimi of left foot",
+      "offset": 958320,
+      "vertices": 277,
+      "chain": "leg"
+    },
+    {
+      "name": "Abductor digiti minimi of left hand",
+      "offset": 959428,
+      "vertices": 109,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Abductor digiti minimi of right foot",
+      "offset": 959864,
+      "vertices": 277,
+      "chain": "leg"
+    },
+    {
+      "name": "Abductor digiti minimi of right hand",
+      "offset": 960972,
+      "vertices": 109,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Acromial part of left deltoid",
+      "offset": 961408,
+      "vertices": 293,
+      "chain": "arm"
+    },
+    {
+      "name": "Acromial part of right deltoid",
+      "offset": 962580,
+      "vertices": 293,
+      "chain": "arm"
+    },
+    {
+      "name": "Ascending part of left trapezius",
+      "offset": 963752,
+      "vertices": 2362,
+      "chain": "torso"
+    },
+    {
+      "name": "Ascending part of right trapezius",
+      "offset": 973200,
+      "vertices": 2362,
+      "chain": "torso"
+    },
+    {
+      "name": "Clavicular part of left deltoid",
+      "offset": 982648,
+      "vertices": 466,
+      "chain": "arm"
+    },
+    {
+      "name": "Clavicular part of left pectoralis major",
+      "offset": 984512,
+      "vertices": 417,
+      "chain": "torso"
+    },
+    {
+      "name": "Clavicular part of right deltoid",
+      "offset": 986180,
+      "vertices": 466,
+      "chain": "arm"
+    },
+    {
+      "name": "Clavicular part of right pectoralis major",
+      "offset": 988044,
+      "vertices": 417,
+      "chain": "torso"
+    },
+    {
+      "name": "Descending part of left trapezius",
+      "offset": 989712,
+      "vertices": 1595,
+      "chain": "torso"
+    },
+    {
+      "name": "Descending part of right trapezius",
+      "offset": 996092,
+      "vertices": 1595,
+      "chain": "torso"
+    },
+    {
+      "name": "Flexor digiti minimi brevis of left hand",
+      "offset": 1002472,
+      "vertices": 82,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Flexor digiti minimi brevis of right hand",
+      "offset": 1002800,
+      "vertices": 82,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Flexor retinaculum of left wrist",
+      "offset": 1003128,
+      "vertices": 428,
+      "chain": "arm"
+    },
+    {
+      "name": "Flexor retinaculum of right wrist",
+      "offset": 1004840,
+      "vertices": 428,
+      "chain": "arm"
+    },
+    {
+      "name": "Humeral head of left flexor carpi ulnaris",
+      "offset": 1006552,
+      "vertices": 595,
+      "chain": "arm"
+    },
+    {
+      "name": "Humeral head of left pronator teres",
+      "offset": 1008932,
+      "vertices": 403,
+      "chain": "arm"
+    },
+    {
+      "name": "Humeral head of right flexor carpi ulnaris",
+      "offset": 1010544,
+      "vertices": 595,
+      "chain": "arm"
+    },
+    {
+      "name": "Humeral head of right pronator teres",
+      "offset": 1012924,
+      "vertices": 403,
+      "chain": "arm"
+    },
+    {
+      "name": "Lateral head of left gastrocnemius",
+      "offset": 1014536,
+      "vertices": 688,
+      "chain": "leg"
+    },
+    {
+      "name": "Lateral head of left triceps brachii",
+      "offset": 1017288,
+      "vertices": 588,
+      "chain": "arm"
+    },
+    {
+      "name": "Lateral head of right gastrocnemius",
+      "offset": 1019640,
+      "vertices": 688,
+      "chain": "leg"
+    },
+    {
+      "name": "Lateral head of right triceps brachii",
+      "offset": 1022392,
+      "vertices": 588,
+      "chain": "arm"
+    },
+    {
+      "name": "Left abductor hallucis",
+      "offset": 1024744,
+      "vertices": 237,
+      "chain": "leg"
+    },
+    {
+      "name": "Left abductor pollicis brevis",
+      "offset": 1025692,
+      "vertices": 168,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Left abductor pollicis longus",
+      "offset": 1026364,
+      "vertices": 421,
+      "chain": "arm"
+    },
+    {
+      "name": "Left adductor longus",
+      "offset": 1028048,
+      "vertices": 588,
+      "chain": "leg"
+    },
+    {
+      "name": "Left adductor magnus",
+      "offset": 1030400,
+      "vertices": 1345,
+      "chain": "leg"
+    },
+    {
+      "name": "Left anconeus",
+      "offset": 1035780,
+      "vertices": 289,
+      "chain": "arm"
+    },
+    {
+      "name": "Left brachialis",
+      "offset": 1036936,
+      "vertices": 394,
+      "chain": "arm"
+    },
+    {
+      "name": "Left brachioradialis",
+      "offset": 1038512,
+      "vertices": 1098,
+      "chain": "arm"
+    },
+    {
+      "name": "Left calcaneal tendon",
+      "offset": 1042904,
+      "vertices": 857,
+      "chain": "leg"
+    },
+    {
+      "name": "Left coracobrachialis",
+      "offset": 1046332,
+      "vertices": 100,
+      "chain": "arm"
+    },
+    {
+      "name": "Left depressor anguli oris",
+      "offset": 1046732,
+      "vertices": 596,
+      "chain": "torso"
+    },
+    {
+      "name": "Left depressor labii inferioris",
+      "offset": 1049116,
+      "vertices": 834,
+      "chain": "torso"
+    },
+    {
+      "name": "Left extensor carpi radialis brevis",
+      "offset": 1052452,
+      "vertices": 473,
+      "chain": "arm"
+    },
+    {
+      "name": "Left extensor carpi radialis longus",
+      "offset": 1054344,
+      "vertices": 558,
+      "chain": "arm"
+    },
+    {
+      "name": "Left extensor carpi ulnaris",
+      "offset": 1056576,
+      "vertices": 429,
+      "chain": "arm"
+    },
+    {
+      "name": "Left extensor carpi ulnaris (2)",
+      "offset": 1058292,
+      "vertices": 270,
+      "chain": "arm"
+    },
+    {
+      "name": "Left extensor digiti minimi",
+      "offset": 1059372,
+      "vertices": 324,
+      "chain": "arm"
+    },
+    {
+      "name": "Left extensor digitorum",
+      "offset": 1060668,
+      "vertices": 962,
+      "chain": "arm"
+    },
+    {
+      "name": "Left extensor digitorum longus",
+      "offset": 1064516,
+      "vertices": 1010,
+      "chain": "leg"
+    },
+    {
+      "name": "Left extensor hallucis brevis",
+      "offset": 1068556,
+      "vertices": 276,
+      "chain": "leg"
+    },
+    {
+      "name": "Left extensor hallucis longus",
+      "offset": 1069660,
+      "vertices": 372,
+      "chain": "leg"
+    },
+    {
+      "name": "Left extensor pollicis brevis",
+      "offset": 1071148,
+      "vertices": 225,
+      "chain": "arm"
+    },
+    {
+      "name": "Left extensor pollicis longus",
+      "offset": 1072048,
+      "vertices": 295,
+      "chain": "arm"
+    },
+    {
+      "name": "Left external oblique",
+      "offset": 1073228,
+      "vertices": 21518,
+      "chain": "torso"
+    },
+    {
+      "name": "Left fibularis brevis",
+      "offset": 1159300,
+      "vertices": 395,
+      "chain": "leg"
+    },
+    {
+      "name": "Left fibularis longus",
+      "offset": 1160880,
+      "vertices": 872,
+      "chain": "leg"
+    },
+    {
+      "name": "Left fibularis tertius",
+      "offset": 1164368,
+      "vertices": 314,
+      "chain": "leg"
+    },
+    {
+      "name": "Left flexor carpi radialis",
+      "offset": 1165624,
+      "vertices": 259,
+      "chain": "arm"
+    },
+    {
+      "name": "Left flexor digitorum brevis",
+      "offset": 1166660,
+      "vertices": 545,
+      "chain": "leg"
+    },
+    {
+      "name": "Left flexor digitorum superficialis",
+      "offset": 1168840,
+      "vertices": 1954,
+      "chain": "arm"
+    },
+    {
+      "name": "Left flexor digitorum superficialis (2)",
+      "offset": 1176656,
+      "vertices": 196,
+      "chain": "arm"
+    },
+    {
+      "name": "Left flexor pollicis brevis",
+      "offset": 1177440,
+      "vertices": 162,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Left frontalis",
+      "offset": 1178088,
+      "vertices": 4000,
+      "chain": "torso"
+    },
+    {
+      "name": "Left gluteus maximus",
+      "offset": 1194088,
+      "vertices": 548,
+      "chain": "leg"
+    },
+    {
+      "name": "Left gluteus medius",
+      "offset": 1196280,
+      "vertices": 757,
+      "chain": "leg"
+    },
+    {
+      "name": "Left gracilis",
+      "offset": 1199308,
+      "vertices": 712,
+      "chain": "leg"
+    },
+    {
+      "name": "Left iliotibial tract",
+      "offset": 1202156,
+      "vertices": 3862,
+      "chain": "leg"
+    },
+    {
+      "name": "Left infraspinatus muscle",
+      "offset": 1217604,
+      "vertices": 196,
+      "chain": "torso"
+    },
+    {
+      "name": "Left latissimus dorsi",
+      "offset": 1218388,
+      "vertices": 8005,
+      "chain": "torso"
+    },
+    {
+      "name": "Left levator labii superioris",
+      "offset": 1250408,
+      "vertices": 542,
+      "chain": "torso"
+    },
+    {
+      "name": "Left levator scapulae",
+      "offset": 1252576,
+      "vertices": 742,
+      "chain": "torso"
+    },
+    {
+      "name": "Left mentalis",
+      "offset": 1255544,
+      "vertices": 168,
+      "chain": "torso"
+    },
+    {
+      "name": "Left nasalis",
+      "offset": 1256216,
+      "vertices": 704,
+      "chain": "torso"
+    },
+    {
+      "name": "Left omohyoid",
+      "offset": 1259032,
+      "vertices": 1207,
+      "chain": "torso"
+    },
+    {
+      "name": "Left orbicularis oris",
+      "offset": 1263860,
+      "vertices": 1880,
+      "chain": "torso"
+    },
+    {
+      "name": "Left orbital part of orbicularis oculi",
+      "offset": 1271380,
+      "vertices": 2390,
+      "chain": "torso"
+    },
+    {
+      "name": "Left palmaris longus",
+      "offset": 1280940,
+      "vertices": 1094,
+      "chain": "arm"
+    },
+    {
+      "name": "Left palpebral part of orbicularis oculi",
+      "offset": 1285316,
+      "vertices": 830,
+      "chain": "torso"
+    },
+    {
+      "name": "Left pectineus",
+      "offset": 1288636,
+      "vertices": 312,
+      "chain": "leg"
+    },
+    {
+      "name": "Left posterior layer of thoracolumbar fascia",
+      "offset": 1289884,
+      "vertices": 680,
+      "chain": "torso"
+    },
+    {
+      "name": "Left procerus",
+      "offset": 1292604,
+      "vertices": 546,
+      "chain": "torso"
+    },
+    {
+      "name": "Left rectus abdominis",
+      "offset": 1294788,
+      "vertices": 8002,
+      "chain": "torso"
+    },
+    {
+      "name": "Left rectus femoris",
+      "offset": 1326796,
+      "vertices": 1277,
+      "chain": "leg"
+    },
+    {
+      "name": "Left risorius",
+      "offset": 1331904,
+      "vertices": 592,
+      "chain": "torso"
+    },
+    {
+      "name": "Left sartorius",
+      "offset": 1334272,
+      "vertices": 770,
+      "chain": "leg"
+    },
+    {
+      "name": "Left semimembranosus",
+      "offset": 1337352,
+      "vertices": 1039,
+      "chain": "leg"
+    },
+    {
+      "name": "Left semitendinosus",
+      "offset": 1341508,
+      "vertices": 612,
+      "chain": "leg"
+    },
+    {
+      "name": "Left serratus anterior",
+      "offset": 1343956,
+      "vertices": 9826,
+      "chain": "torso"
+    },
+    {
+      "name": "Left soleus",
+      "offset": 1383260,
+      "vertices": 994,
+      "chain": "leg"
+    },
+    {
+      "name": "Left splenius capitis",
+      "offset": 1387236,
+      "vertices": 1758,
+      "chain": "torso"
+    },
+    {
+      "name": "Left sternocleidomastoid",
+      "offset": 1394268,
+      "vertices": 2302,
+      "chain": "torso"
+    },
+    {
+      "name": "Left sternohyoid",
+      "offset": 1403476,
+      "vertices": 694,
+      "chain": "torso"
+    },
+    {
+      "name": "Left sternothyroid",
+      "offset": 1406252,
+      "vertices": 584,
+      "chain": "torso"
+    },
+    {
+      "name": "Left superficial part of masseter",
+      "offset": 1408588,
+      "vertices": 1404,
+      "chain": "torso"
+    },
+    {
+      "name": "Left temporalis",
+      "offset": 1414204,
+      "vertices": 3999,
+      "chain": "torso"
+    },
+    {
+      "name": "Left tensor fasciae latae",
+      "offset": 1430200,
+      "vertices": 284,
+      "chain": "leg"
+    },
+    {
+      "name": "Left teres major",
+      "offset": 1431336,
+      "vertices": 236,
+      "chain": "torso"
+    },
+    {
+      "name": "Left teres minor",
+      "offset": 1432280,
+      "vertices": 115,
+      "chain": "torso"
+    },
+    {
+      "name": "Left thyrohyoid",
+      "offset": 1432740,
+      "vertices": 325,
+      "chain": "torso"
+    },
+    {
+      "name": "Left tibialis anterior",
+      "offset": 1434040,
+      "vertices": 559,
+      "chain": "leg"
+    },
+    {
+      "name": "Left vastus lateralis",
+      "offset": 1436276,
+      "vertices": 1506,
+      "chain": "leg"
+    },
+    {
+      "name": "Left vastus medialis",
+      "offset": 1442300,
+      "vertices": 1028,
+      "chain": "leg"
+    },
+    {
+      "name": "Left zygomaticus major",
+      "offset": 1446412,
+      "vertices": 796,
+      "chain": "torso"
+    },
+    {
+      "name": "Left zygomaticus minor",
+      "offset": 1449596,
+      "vertices": 434,
+      "chain": "torso"
+    },
+    {
+      "name": "Linea alba",
+      "offset": 1451332,
+      "vertices": 449,
+      "chain": "torso"
+    },
+    {
+      "name": "Long head of left biceps brachii",
+      "offset": 1453128,
+      "vertices": 320,
+      "chain": "arm"
+    },
+    {
+      "name": "Long head of left biceps femoris",
+      "offset": 1454408,
+      "vertices": 1151,
+      "chain": "leg"
+    },
+    {
+      "name": "Long head of left triceps brachii",
+      "offset": 1459012,
+      "vertices": 359,
+      "chain": "arm"
+    },
+    {
+      "name": "Long head of right biceps brachii",
+      "offset": 1460448,
+      "vertices": 320,
+      "chain": "arm"
+    },
+    {
+      "name": "Long head of right biceps femoris",
+      "offset": 1461728,
+      "vertices": 1151,
+      "chain": "leg"
+    },
+    {
+      "name": "Long head of right triceps brachii",
+      "offset": 1466332,
+      "vertices": 359,
+      "chain": "arm"
+    },
+    {
+      "name": "Medial head of left gastrocnemius",
+      "offset": 1467768,
+      "vertices": 865,
+      "chain": "leg"
+    },
+    {
+      "name": "Medial head of left triceps brachii",
+      "offset": 1471228,
+      "vertices": 189,
+      "chain": "arm"
+    },
+    {
+      "name": "Medial head of right gastrocnemius",
+      "offset": 1471984,
+      "vertices": 865,
+      "chain": "leg"
+    },
+    {
+      "name": "Medial head of right triceps brachii",
+      "offset": 1475444,
+      "vertices": 189,
+      "chain": "arm"
+    },
+    {
+      "name": "Right abductor hallucis",
+      "offset": 1476200,
+      "vertices": 237,
+      "chain": "leg"
+    },
+    {
+      "name": "Right abductor pollicis brevis",
+      "offset": 1477148,
+      "vertices": 168,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Right abductor pollicis longus",
+      "offset": 1477820,
+      "vertices": 421,
+      "chain": "arm"
+    },
+    {
+      "name": "Right adductor longus",
+      "offset": 1479504,
+      "vertices": 588,
+      "chain": "leg"
+    },
+    {
+      "name": "Right adductor magnus",
+      "offset": 1481856,
+      "vertices": 1345,
+      "chain": "leg"
+    },
+    {
+      "name": "Right anconeus",
+      "offset": 1487236,
+      "vertices": 289,
+      "chain": "arm"
+    },
+    {
+      "name": "Right brachialis",
+      "offset": 1488392,
+      "vertices": 394,
+      "chain": "arm"
+    },
+    {
+      "name": "Right brachioradialis",
+      "offset": 1489968,
+      "vertices": 1098,
+      "chain": "arm"
+    },
+    {
+      "name": "Right calcaneal tendon",
+      "offset": 1494360,
+      "vertices": 857,
+      "chain": "leg"
+    },
+    {
+      "name": "Right coracobrachialis",
+      "offset": 1497788,
+      "vertices": 100,
+      "chain": "arm"
+    },
+    {
+      "name": "Right depressor anguli oris",
+      "offset": 1498188,
+      "vertices": 596,
+      "chain": "torso"
+    },
+    {
+      "name": "Right depressor labii inferioris",
+      "offset": 1500572,
+      "vertices": 834,
+      "chain": "torso"
+    },
+    {
+      "name": "Right extensor carpi radialis brevis",
+      "offset": 1503908,
+      "vertices": 473,
+      "chain": "arm"
+    },
+    {
+      "name": "Right extensor carpi radialis longus",
+      "offset": 1505800,
+      "vertices": 558,
+      "chain": "arm"
+    },
+    {
+      "name": "Right extensor carpi ulnaris",
+      "offset": 1508032,
+      "vertices": 429,
+      "chain": "arm"
+    },
+    {
+      "name": "Right extensor carpi ulnaris (2)",
+      "offset": 1509748,
+      "vertices": 270,
+      "chain": "arm"
+    },
+    {
+      "name": "Right extensor digiti minimi",
+      "offset": 1510828,
+      "vertices": 324,
+      "chain": "arm"
+    },
+    {
+      "name": "Right extensor digitorum",
+      "offset": 1512124,
+      "vertices": 962,
+      "chain": "arm"
+    },
+    {
+      "name": "Right extensor digitorum longus",
+      "offset": 1515972,
+      "vertices": 1010,
+      "chain": "leg"
+    },
+    {
+      "name": "Right extensor hallucis brevis",
+      "offset": 1520012,
+      "vertices": 276,
+      "chain": "leg"
+    },
+    {
+      "name": "Right extensor hallucis longus",
+      "offset": 1521116,
+      "vertices": 372,
+      "chain": "leg"
+    },
+    {
+      "name": "Right extensor pollicis brevis",
+      "offset": 1522604,
+      "vertices": 225,
+      "chain": "arm"
+    },
+    {
+      "name": "Right extensor pollicis longus",
+      "offset": 1523504,
+      "vertices": 295,
+      "chain": "arm"
+    },
+    {
+      "name": "Right external oblique",
+      "offset": 1524684,
+      "vertices": 21518,
+      "chain": "torso"
+    },
+    {
+      "name": "Right fibularis brevis",
+      "offset": 1610756,
+      "vertices": 395,
+      "chain": "leg"
+    },
+    {
+      "name": "Right fibularis longus",
+      "offset": 1612336,
+      "vertices": 872,
+      "chain": "leg"
+    },
+    {
+      "name": "Right fibularis tertius",
+      "offset": 1615824,
+      "vertices": 314,
+      "chain": "leg"
+    },
+    {
+      "name": "Right flexor carpi radialis",
+      "offset": 1617080,
+      "vertices": 259,
+      "chain": "arm"
+    },
+    {
+      "name": "Right flexor digitorum brevis",
+      "offset": 1618116,
+      "vertices": 545,
+      "chain": "leg"
+    },
+    {
+      "name": "Right flexor digitorum superficialis",
+      "offset": 1620296,
+      "vertices": 1954,
+      "chain": "arm"
+    },
+    {
+      "name": "Right flexor digitorum superficialis (2)",
+      "offset": 1628112,
+      "vertices": 196,
+      "chain": "arm"
+    },
+    {
+      "name": "Right flexor pollicis brevis",
+      "offset": 1628896,
+      "vertices": 162,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Right frontalis",
+      "offset": 1629544,
+      "vertices": 4000,
+      "chain": "torso"
+    },
+    {
+      "name": "Right gluteus maximus",
+      "offset": 1645544,
+      "vertices": 548,
+      "chain": "leg"
+    },
+    {
+      "name": "Right gluteus medius",
+      "offset": 1647736,
+      "vertices": 757,
+      "chain": "leg"
+    },
+    {
+      "name": "Right gracilis",
+      "offset": 1650764,
+      "vertices": 712,
+      "chain": "leg"
+    },
+    {
+      "name": "Right iliotibial tract",
+      "offset": 1653612,
+      "vertices": 3862,
+      "chain": "leg"
+    },
+    {
+      "name": "Right infraspinatus muscle",
+      "offset": 1669060,
+      "vertices": 196,
+      "chain": "torso"
+    },
+    {
+      "name": "Right latissimus dorsi",
+      "offset": 1669844,
+      "vertices": 8005,
+      "chain": "torso"
+    },
+    {
+      "name": "Right levator labii superioris",
+      "offset": 1701864,
+      "vertices": 542,
+      "chain": "torso"
+    },
+    {
+      "name": "Right levator scapulae",
+      "offset": 1704032,
+      "vertices": 742,
+      "chain": "torso"
+    },
+    {
+      "name": "Right mentalis",
+      "offset": 1707000,
+      "vertices": 168,
+      "chain": "torso"
+    },
+    {
+      "name": "Right nasalis",
+      "offset": 1707672,
+      "vertices": 704,
+      "chain": "torso"
+    },
+    {
+      "name": "Right omohyoid",
+      "offset": 1710488,
+      "vertices": 1207,
+      "chain": "torso"
+    },
+    {
+      "name": "Right orbicularis oris",
+      "offset": 1715316,
+      "vertices": 1880,
+      "chain": "torso"
+    },
+    {
+      "name": "Right orbital part of orbicularis oculi",
+      "offset": 1722836,
+      "vertices": 2390,
+      "chain": "torso"
+    },
+    {
+      "name": "Right palmaris longus",
+      "offset": 1732396,
+      "vertices": 1094,
+      "chain": "arm"
+    },
+    {
+      "name": "Right palpebral part of orbicularis oculi",
+      "offset": 1736772,
+      "vertices": 830,
+      "chain": "torso"
+    },
+    {
+      "name": "Right pectineus",
+      "offset": 1740092,
+      "vertices": 312,
+      "chain": "leg"
+    },
+    {
+      "name": "Right posterior layer of thoracolumbar fascia",
+      "offset": 1741340,
+      "vertices": 680,
+      "chain": "torso"
+    },
+    {
+      "name": "Right procerus",
+      "offset": 1744060,
+      "vertices": 546,
+      "chain": "torso"
+    },
+    {
+      "name": "Right rectus abdominis",
+      "offset": 1746244,
+      "vertices": 8002,
+      "chain": "torso"
+    },
+    {
+      "name": "Right rectus femoris",
+      "offset": 1778252,
+      "vertices": 1277,
+      "chain": "leg"
+    },
+    {
+      "name": "Right risorius",
+      "offset": 1783360,
+      "vertices": 592,
+      "chain": "torso"
+    },
+    {
+      "name": "Right sartorius",
+      "offset": 1785728,
+      "vertices": 770,
+      "chain": "leg"
+    },
+    {
+      "name": "Right semimembranosus",
+      "offset": 1788808,
+      "vertices": 1039,
+      "chain": "leg"
+    },
+    {
+      "name": "Right semitendinosus",
+      "offset": 1792964,
+      "vertices": 612,
+      "chain": "leg"
+    },
+    {
+      "name": "Right serratus anterior",
+      "offset": 1795412,
+      "vertices": 9826,
+      "chain": "torso"
+    },
+    {
+      "name": "Right soleus",
+      "offset": 1834716,
+      "vertices": 994,
+      "chain": "leg"
+    },
+    {
+      "name": "Right splenius capitis",
+      "offset": 1838692,
+      "vertices": 1758,
+      "chain": "torso"
+    },
+    {
+      "name": "Right sternocleidomastoid",
+      "offset": 1845724,
+      "vertices": 2302,
+      "chain": "torso"
+    },
+    {
+      "name": "Right sternohyoid",
+      "offset": 1854932,
+      "vertices": 694,
+      "chain": "torso"
+    },
+    {
+      "name": "Right sternothyroid",
+      "offset": 1857708,
+      "vertices": 584,
+      "chain": "torso"
+    },
+    {
+      "name": "Right superficial part of masseter",
+      "offset": 1860044,
+      "vertices": 1404,
+      "chain": "torso"
+    },
+    {
+      "name": "Right temporalis",
+      "offset": 1865660,
+      "vertices": 3999,
+      "chain": "torso"
+    },
+    {
+      "name": "Right tensor fasciae latae",
+      "offset": 1881656,
+      "vertices": 284,
+      "chain": "leg"
+    },
+    {
+      "name": "Right teres major",
+      "offset": 1882792,
+      "vertices": 236,
+      "chain": "torso"
+    },
+    {
+      "name": "Right teres minor",
+      "offset": 1883736,
+      "vertices": 115,
+      "chain": "torso"
+    },
+    {
+      "name": "Right thyrohyoid",
+      "offset": 1884196,
+      "vertices": 325,
+      "chain": "torso"
+    },
+    {
+      "name": "Right tibialis anterior",
+      "offset": 1885496,
+      "vertices": 559,
+      "chain": "leg"
+    },
+    {
+      "name": "Right vastus lateralis",
+      "offset": 1887732,
+      "vertices": 1506,
+      "chain": "leg"
+    },
+    {
+      "name": "Right vastus medialis",
+      "offset": 1893756,
+      "vertices": 1028,
+      "chain": "leg"
+    },
+    {
+      "name": "Right zygomaticus major",
+      "offset": 1897868,
+      "vertices": 796,
+      "chain": "torso"
+    },
+    {
+      "name": "Right zygomaticus minor",
+      "offset": 1901052,
+      "vertices": 434,
+      "chain": "torso"
+    },
+    {
+      "name": "Set of dorsal interossei of left hand",
+      "offset": 1902788,
+      "vertices": 567,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Set of dorsal interossei of right hand",
+      "offset": 1905056,
+      "vertices": 567,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Set of lumbricals of left hand",
+      "offset": 1907324,
+      "vertices": 590,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Set of lumbricals of right hand",
+      "offset": 1909684,
+      "vertices": 590,
+      "chain": "palm-rigid"
+    },
+    {
+      "name": "Short head of left biceps brachii",
+      "offset": 1912044,
+      "vertices": 407,
+      "chain": "arm"
+    },
+    {
+      "name": "Short head of right biceps brachii",
+      "offset": 1913672,
+      "vertices": 407,
+      "chain": "arm"
+    },
+    {
+      "name": "Spinal part of left deltoid",
+      "offset": 1915300,
+      "vertices": 426,
+      "chain": "arm"
+    },
+    {
+      "name": "Spinal part of right deltoid",
+      "offset": 1917004,
+      "vertices": 426,
+      "chain": "arm"
+    },
+    {
+      "name": "Sternocostal part of left pectoralis major",
+      "offset": 1918708,
+      "vertices": 1599,
+      "chain": "torso"
+    },
+    {
+      "name": "Sternocostal part of right pectoralis major",
+      "offset": 1925104,
+      "vertices": 1599,
+      "chain": "torso"
+    },
+    {
+      "name": "Transverse part of left trapezius",
+      "offset": 1931500,
+      "vertices": 1001,
+      "chain": "torso"
+    },
+    {
+      "name": "Transverse part of right trapezius",
+      "offset": 1935504,
+      "vertices": 1001,
+      "chain": "torso"
+    },
+    {
+      "name": "Ulnar head of left flexor carpi ulnaris",
+      "offset": 1939508,
+      "vertices": 330,
+      "chain": "arm"
+    },
+    {
+      "name": "Ulnar head of left pronator teres",
+      "offset": 1940828,
+      "vertices": 234,
+      "chain": "arm"
+    },
+    {
+      "name": "Ulnar head of right flexor carpi ulnaris",
+      "offset": 1941764,
+      "vertices": 330,
+      "chain": "arm"
+    },
+    {
+      "name": "Ulnar head of right pronator teres",
+      "offset": 1943084,
+      "vertices": 234,
+      "chain": "arm"
+    }
+  ]
+}

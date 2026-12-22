@@ -1,0 +1,19 @@
+# A23.06 — notification scheduler handoff
+
+The alpha21 supplement reminder scheduler and alpha16 active-workout alerts remain owners of their existing channels. Alpha23 adds independent water, nutrition and planned-workout reminder channels; not enabled by default. No exact-alarm request, remote provider, service or permissions beyond existing Android notification opt-in and boot broadcast. Configuration is device-local only. Quiet hours apply to optional reminders including supplements, not to a running workout timer. Settings request POST_NOTIFICATIONS only when the user explicitly enables or edits an optional reminder in the absence of permission.
+
+Each new category uses exactly one inexact one-shot per selected time; immutable PendingIntent has a fresh ticket. Updates invalidate obsolete tickets, a stale callback cannot post, and a delivered day is recorded before notification. Check app/channel permission, maximum delay, current civil day, current offset and quiet hours at delivery. The schedule callback validates the current plan (legacy or alpha17) and completion history; no notification for a removed, moved-away, completed, paused, or free date. Its daily callback does not post on days without an eligible appointment. Notification body, intents and preferences contain no profile, target amounts, supplement names, or other diary content. Lock-screen notification visibility is secret. The app simply opens the applicable screen. The running workout skips optional prompts.
+
+## Shared file wiring (root)
+
+1. MainActivity profile-ready branch: call Motivation23Binding(vm.data) next to SupplementReminderBinding21. It listens for legacy/alpha17 schedule changes and resumes; when a workout starts it clears optional cards without stopping current workout or supplement alarms.
+2. Settings page: call Motivation23Settings(openSupplements = { open the existing Supplements21 route }). Required if no prior settings screen displays it. Handle MOTIVATION_23_NUTRITION_LINK in onCreate/onNewIntent like supplemental deep-link, selecting Nutrition without modifying any records or opening supplements; literal has no user data.
+3. Manifest: add non-exported receiver .Motivation23Receiver with BOOT_COMPLETED, TIME_SET, TIMEZONE_CHANGED, MY_PACKAGE_REPLACED. Existing boot and POST_NOTIFICATIONS permissions suffice.
+4. Extend Journal clearLocalRemindersAfterRestore to call Motivation23.disableAfterRestore(app) in the same existing hook. This deliberately does not import activation from archives. When the pre-existing supplement UI changes quiet hours, call Motivation23.clearVisible(c) and Motivation23.refresh(c) after that change, outside the supplement object's lock, to rearm now rather than waiting for app resume. Quiet hours are shared via SupplementReminders21.
+5. Optional schedule cards use the existing TRAIN intent, which navigates only; it never starts a workout.
+
+## Acceptance
+
+- Domain unit checks: midnight-spanning quiet hours, DST gap and overlap, changed zone/time, duplicates and stale callbacks, permission revoked, overlap with active workout, and local clock parsing.
+- App unit checks: real legacy schedule moves/deletions/completions, compatible schedule and malformed ticket rejection.
+- On a disposable Android 16 profile: fresh install has no optional alarms; deny launch permission while enabling water, confirm no alarm and diary works. Grant on explicit enable and schedule within a few minutes; verify one notification and private category. Set quiet hours around the same time and confirm no notification. Move/remove calendar date and verify no outdated schedule prompt; switch timezone/clock and reboot, inspect one alarm per enabled category. During a workout, optional notifications do not interrupt logging and rest alert is unchanged. Repeat with restore; optional alarms are canceled. Physical HyperOS behavior remains a separate beta02 check. No emulator ran in this lane.
